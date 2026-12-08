@@ -30,7 +30,7 @@ python experiments/scripts/plot_experimental_screening.py $xlsx --output-dir res
 
 ## 数据与模型权重
 
-论文 DFT 数据和两种 ARSNet 主干的六折检查点可从 [GitHub Release v1.0.0](https://github.com/JinlinYY/ARSNet/releases/tag/v1.0.0) 下载。将数据包解压到仓库根目录，使用包内随数据校验值配套的六折计划。EquiformerV2 检查点见 S14 权重包，DPA 检查点见 DPA 六折权重包。重新训练所需的主干原始预训练权重由上游项目提供，实验绘图需要另行提供实验表格。训练入口可通过 `CV_DATASET`、`CV_EQ_CHECKPOINT` 和 `CV_DPA_CHECKPOINT` 指定外部文件。
+论文 DFT 数据和两种 ARSNet 主干的六折检查点可从 [GitHub Release v1.0.0](https://github.com/JinlinYY/ARSNet/releases/tag/v1.0.0) 下载。将数据包解压到仓库根目录，使用包内随数据校验值配套的六折计划。EquiformerV2–ARSNet 检查点见 [EquiformerV2–ARSNet 六折权重包](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-EquiformerV2-weights.zip)，DPA 检查点见 DPA 六折权重包。重新训练所需的主干原始预训练权重由上游项目提供，实验绘图需要另行提供实验表格。训练入口可通过 `CV_DATASET`、`CV_EQ_CHECKPOINT` 和 `CV_DPA_CHECKPOINT` 指定外部文件。
 
 完整训练从项目根目录运行，并将 src 加入 PYTHONPATH。通用依赖包括 NumPy、ASE 和 PyTorch，基线模型还使用 scikit-learn。FairChem 与 DeePMD 环境应与各自模型检查点匹配。
 
