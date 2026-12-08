@@ -8,8 +8,6 @@
 | 按组成分组的六折划分 | results/cross_validation/fold_*/split.json |
 | DPA、EquiformerV2 微调与 ARSNet | src/cv_training/experiment.py |
 | Ridge、PaiNN 与 GemNet-OC 对照 | experiments/scripts/run_energy_baselines.py |
-| 模型归因与局部位点分析 | experiments/eq_explainability/、experiments/local_center_importance/ |
-| 机理假设与匹配 DFT 计算 | experiments/ml_dft_mechanism/ |
 | 实验筛选 | data/experimental/、experiments/scripts/plot_experimental_screening.py |
 
 ## 交叉验证
@@ -36,3 +34,4 @@ python experiments/scripts/plot_experimental_screening.py $xlsx --output-dir res
 
 完整训练从项目根目录运行，并将 src 加入 PYTHONPATH。通用依赖包括 NumPy、ASE 和 PyTorch，基线模型还使用 scikit-learn。FairChem 与 DeePMD 环境应与各自模型检查点匹配。
 
+中文方法推导见 [ARSNet 方法说明](ARSNet方法说明.md)。

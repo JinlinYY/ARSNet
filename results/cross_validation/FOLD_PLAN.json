@@ -1,0 +1,497 @@
+{
+  "seed": 20261004,
+  "training_seed": 101,
+  "dataset_hash": "d0c5cf2b7c370dec8ffaeb5e3a7a03e30bc99ecdd04b8175362e9fbf361ec1c2",
+  "frames": 22379,
+  "families": {
+    "75553118b2ba21d2": [
+      "AlCo_111"
+    ],
+    "e9d58d86d380979c": [
+      "AlNi3_110"
+    ],
+    "f3594a89914d25b5": [
+      "Au_100"
+    ],
+    "65f467dfbb722be7": [
+      "AuGa2_111"
+    ],
+    "03c0929aca2d8112": [
+      "Co3Ti_100"
+    ],
+    "08ed1b92e9342c1e": [
+      "CoGa3_101"
+    ],
+    "01f21498ef220856": [
+      "Cu3Ga_100"
+    ],
+    "193a57681cf37e0e": [
+      "Cu_fcc_100",
+      "Cu_fcc_111"
+    ],
+    "692228c6fa7c2d09": [
+      "CuPd_110"
+    ],
+    "cfa4aa1997ea2301": [
+      "GaMo3_100"
+    ],
+    "10357cee76d3c534": [
+      "GaPd3_111"
+    ],
+    "c05d3854443af993": [
+      "GaPt3_100"
+    ],
+    "86717d251b9c2df3": [
+      "InNi_110"
+    ],
+    "c6d36609c4fa96aa": [
+      "Mn2Ti_101"
+    ],
+    "ba9998a0d1ab23b4": [
+      "Mo3Pd_100"
+    ],
+    "04b4ec7513a40b9b": [
+      "Ni3Sn_hex_110"
+    ],
+    "dea313639a5bccc2": [
+      "Ni3Zn_100"
+    ],
+    "e0342ee11d42537b": [
+      "Rh_111"
+    ]
+  },
+  "grouping": "composition family; all facets/states/restarts stay together",
+  "fold_count": 6,
+  "fold_groups": [
+    [
+      "193a57681cf37e0e",
+      "65f467dfbb722be7",
+      "03c0929aca2d8112"
+    ],
+    [
+      "c6d36609c4fa96aa",
+      "10357cee76d3c534",
+      "692228c6fa7c2d09"
+    ],
+    [
+      "75553118b2ba21d2",
+      "dea313639a5bccc2",
+      "e0342ee11d42537b"
+    ],
+    [
+      "01f21498ef220856",
+      "f3594a89914d25b5",
+      "e9d58d86d380979c"
+    ],
+    [
+      "c05d3854443af993",
+      "cfa4aa1997ea2301",
+      "86717d251b9c2df3"
+    ],
+    [
+      "04b4ec7513a40b9b",
+      "08ed1b92e9342c1e",
+      "ba9998a0d1ab23b4"
+    ]
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "assignments": {
+        "AlCo_111": "train",
+        "AlNi3_110": "train",
+        "Au_100": "train",
+        "AuGa2_111": "test",
+        "Co3Ti_100": "test",
+        "CoGa3_101": "train",
+        "Cu3Ga_100": "train",
+        "Cu_fcc_100": "test",
+        "Cu_fcc_111": "test",
+        "CuPd_110": "val",
+        "GaMo3_100": "train",
+        "GaPd3_111": "val",
+        "GaPt3_100": "train",
+        "InNi_110": "train",
+        "Mn2Ti_101": "val",
+        "Mo3Pd_100": "train",
+        "Ni3Sn_hex_110": "train",
+        "Ni3Zn_100": "train",
+        "Rh_111": "train"
+      },
+      "stats": {
+        "train": {
+          "surfaces": [
+            "AlCo_111",
+            "AlNi3_110",
+            "Au_100",
+            "CoGa3_101",
+            "Cu3Ga_100",
+            "GaMo3_100",
+            "GaPt3_100",
+            "InNi_110",
+            "Mo3Pd_100",
+            "Ni3Sn_hex_110",
+            "Ni3Zn_100",
+            "Rh_111"
+          ],
+          "frames": 14774,
+          "family_count": 12
+        },
+        "val": {
+          "surfaces": [
+            "CuPd_110",
+            "GaPd3_111",
+            "Mn2Ti_101"
+          ],
+          "frames": 3625,
+          "family_count": 3
+        },
+        "test": {
+          "surfaces": [
+            "AuGa2_111",
+            "Co3Ti_100",
+            "Cu_fcc_100",
+            "Cu_fcc_111"
+          ],
+          "frames": 3980,
+          "family_count": 3
+        }
+      },
+      "split_hash": "c7984a6bf65097d75efaca2ff02675fb341d45b0f8de76b8cba33157176f9ccf"
+    },
+    {
+      "fold": 2,
+      "assignments": {
+        "AlCo_111": "val",
+        "AlNi3_110": "train",
+        "Au_100": "train",
+        "AuGa2_111": "train",
+        "Co3Ti_100": "train",
+        "CoGa3_101": "train",
+        "Cu3Ga_100": "train",
+        "Cu_fcc_100": "train",
+        "Cu_fcc_111": "train",
+        "CuPd_110": "test",
+        "GaMo3_100": "train",
+        "GaPd3_111": "test",
+        "GaPt3_100": "train",
+        "InNi_110": "train",
+        "Mn2Ti_101": "test",
+        "Mo3Pd_100": "train",
+        "Ni3Sn_hex_110": "train",
+        "Ni3Zn_100": "val",
+        "Rh_111": "val"
+      },
+      "stats": {
+        "train": {
+          "surfaces": [
+            "AlNi3_110",
+            "AuGa2_111",
+            "Au_100",
+            "Co3Ti_100",
+            "CoGa3_101",
+            "Cu3Ga_100",
+            "Cu_fcc_100",
+            "Cu_fcc_111",
+            "GaMo3_100",
+            "GaPt3_100",
+            "InNi_110",
+            "Mo3Pd_100",
+            "Ni3Sn_hex_110"
+          ],
+          "frames": 15113,
+          "family_count": 12
+        },
+        "val": {
+          "surfaces": [
+            "AlCo_111",
+            "Ni3Zn_100",
+            "Rh_111"
+          ],
+          "frames": 3641,
+          "family_count": 3
+        },
+        "test": {
+          "surfaces": [
+            "CuPd_110",
+            "GaPd3_111",
+            "Mn2Ti_101"
+          ],
+          "frames": 3625,
+          "family_count": 3
+        }
+      },
+      "split_hash": "8639cd53ee8a2b0c04e1f9be26d3af88691f1200d9051f012838c2bbdff8dd5e"
+    },
+    {
+      "fold": 3,
+      "assignments": {
+        "AlCo_111": "test",
+        "AlNi3_110": "val",
+        "Au_100": "val",
+        "AuGa2_111": "train",
+        "Co3Ti_100": "train",
+        "CoGa3_101": "train",
+        "Cu3Ga_100": "val",
+        "Cu_fcc_100": "train",
+        "Cu_fcc_111": "train",
+        "CuPd_110": "train",
+        "GaMo3_100": "train",
+        "GaPd3_111": "train",
+        "GaPt3_100": "train",
+        "InNi_110": "train",
+        "Mn2Ti_101": "train",
+        "Mo3Pd_100": "train",
+        "Ni3Sn_hex_110": "train",
+        "Ni3Zn_100": "test",
+        "Rh_111": "test"
+      },
+      "stats": {
+        "train": {
+          "surfaces": [
+            "AuGa2_111",
+            "Co3Ti_100",
+            "CoGa3_101",
+            "CuPd_110",
+            "Cu_fcc_100",
+            "Cu_fcc_111",
+            "GaMo3_100",
+            "GaPd3_111",
+            "GaPt3_100",
+            "InNi_110",
+            "Mn2Ti_101",
+            "Mo3Pd_100",
+            "Ni3Sn_hex_110"
+          ],
+          "frames": 14991,
+          "family_count": 12
+        },
+        "val": {
+          "surfaces": [
+            "AlNi3_110",
+            "Au_100",
+            "Cu3Ga_100"
+          ],
+          "frames": 3747,
+          "family_count": 3
+        },
+        "test": {
+          "surfaces": [
+            "AlCo_111",
+            "Ni3Zn_100",
+            "Rh_111"
+          ],
+          "frames": 3641,
+          "family_count": 3
+        }
+      },
+      "split_hash": "43635c42056af1672cb0a3ebdf06b213844a41541aa379d9be033854f7e9bb61"
+    },
+    {
+      "fold": 4,
+      "assignments": {
+        "AlCo_111": "train",
+        "AlNi3_110": "test",
+        "Au_100": "test",
+        "AuGa2_111": "train",
+        "Co3Ti_100": "train",
+        "CoGa3_101": "train",
+        "Cu3Ga_100": "test",
+        "Cu_fcc_100": "train",
+        "Cu_fcc_111": "train",
+        "CuPd_110": "train",
+        "GaMo3_100": "val",
+        "GaPd3_111": "train",
+        "GaPt3_100": "val",
+        "InNi_110": "val",
+        "Mn2Ti_101": "train",
+        "Mo3Pd_100": "train",
+        "Ni3Sn_hex_110": "train",
+        "Ni3Zn_100": "train",
+        "Rh_111": "train"
+      },
+      "stats": {
+        "train": {
+          "surfaces": [
+            "AlCo_111",
+            "AuGa2_111",
+            "Co3Ti_100",
+            "CoGa3_101",
+            "CuPd_110",
+            "Cu_fcc_100",
+            "Cu_fcc_111",
+            "GaPd3_111",
+            "Mn2Ti_101",
+            "Mo3Pd_100",
+            "Ni3Sn_hex_110",
+            "Ni3Zn_100",
+            "Rh_111"
+          ],
+          "frames": 15044,
+          "family_count": 12
+        },
+        "val": {
+          "surfaces": [
+            "GaMo3_100",
+            "GaPt3_100",
+            "InNi_110"
+          ],
+          "frames": 3588,
+          "family_count": 3
+        },
+        "test": {
+          "surfaces": [
+            "AlNi3_110",
+            "Au_100",
+            "Cu3Ga_100"
+          ],
+          "frames": 3747,
+          "family_count": 3
+        }
+      },
+      "split_hash": "6ee30373dbf74cf5987966cc7e8f06ce7bfe741bea436fdae9e66eed2e7819b1"
+    },
+    {
+      "fold": 5,
+      "assignments": {
+        "AlCo_111": "train",
+        "AlNi3_110": "train",
+        "Au_100": "train",
+        "AuGa2_111": "train",
+        "Co3Ti_100": "train",
+        "CoGa3_101": "val",
+        "Cu3Ga_100": "train",
+        "Cu_fcc_100": "train",
+        "Cu_fcc_111": "train",
+        "CuPd_110": "train",
+        "GaMo3_100": "test",
+        "GaPd3_111": "train",
+        "GaPt3_100": "test",
+        "InNi_110": "test",
+        "Mn2Ti_101": "train",
+        "Mo3Pd_100": "val",
+        "Ni3Sn_hex_110": "val",
+        "Ni3Zn_100": "train",
+        "Rh_111": "train"
+      },
+      "stats": {
+        "train": {
+          "surfaces": [
+            "AlCo_111",
+            "AlNi3_110",
+            "AuGa2_111",
+            "Au_100",
+            "Co3Ti_100",
+            "Cu3Ga_100",
+            "CuPd_110",
+            "Cu_fcc_100",
+            "Cu_fcc_111",
+            "GaPd3_111",
+            "Mn2Ti_101",
+            "Ni3Zn_100",
+            "Rh_111"
+          ],
+          "frames": 14993,
+          "family_count": 12
+        },
+        "val": {
+          "surfaces": [
+            "CoGa3_101",
+            "Mo3Pd_100",
+            "Ni3Sn_hex_110"
+          ],
+          "frames": 3798,
+          "family_count": 3
+        },
+        "test": {
+          "surfaces": [
+            "GaMo3_100",
+            "GaPt3_100",
+            "InNi_110"
+          ],
+          "frames": 3588,
+          "family_count": 3
+        }
+      },
+      "split_hash": "2cf1201071c3d01bef73db4edc18193f7e5e5ab877fdbecd5c788c458daf03ac"
+    },
+    {
+      "fold": 6,
+      "assignments": {
+        "AlCo_111": "train",
+        "AlNi3_110": "train",
+        "Au_100": "train",
+        "AuGa2_111": "val",
+        "Co3Ti_100": "val",
+        "CoGa3_101": "test",
+        "Cu3Ga_100": "train",
+        "Cu_fcc_100": "val",
+        "Cu_fcc_111": "val",
+        "CuPd_110": "train",
+        "GaMo3_100": "train",
+        "GaPd3_111": "train",
+        "GaPt3_100": "train",
+        "InNi_110": "train",
+        "Mn2Ti_101": "train",
+        "Mo3Pd_100": "test",
+        "Ni3Sn_hex_110": "test",
+        "Ni3Zn_100": "train",
+        "Rh_111": "train"
+      },
+      "stats": {
+        "train": {
+          "surfaces": [
+            "AlCo_111",
+            "AlNi3_110",
+            "Au_100",
+            "Cu3Ga_100",
+            "CuPd_110",
+            "GaMo3_100",
+            "GaPd3_111",
+            "GaPt3_100",
+            "InNi_110",
+            "Mn2Ti_101",
+            "Ni3Zn_100",
+            "Rh_111"
+          ],
+          "frames": 14601,
+          "family_count": 12
+        },
+        "val": {
+          "surfaces": [
+            "AuGa2_111",
+            "Co3Ti_100",
+            "Cu_fcc_100",
+            "Cu_fcc_111"
+          ],
+          "frames": 3980,
+          "family_count": 3
+        },
+        "test": {
+          "surfaces": [
+            "CoGa3_101",
+            "Mo3Pd_100",
+            "Ni3Sn_hex_110"
+          ],
+          "frames": 3798,
+          "family_count": 3
+        }
+      },
+      "split_hash": "5752f8f9f5211f37d65286ba7300c22642ae0d4c8fc10d79e3560be49e13d9f2"
+    }
+  ],
+  "epochs": 30,
+  "experiments": [
+    "equiformer_plain",
+    "equiformer_improved",
+    "dpa_plain",
+    "dpa_improved"
+  ],
+  "selection": "validation surface-macro native-reference energy MAE + 10*surface-macro force-component MAE",
+  "energy_loss": "Equiformer native referenced TOTEN; DPA raw TOTEN. Same numerical E/F loss weights; not identical learning targets or FLOPs.",
+  "fresh_foundation_per_fold": true,
+  "test_used_for_selection": false,
+  "evaluation": "Out-of-fold raw/display energy, forces, native and both clean-policy endpoint reference errors; surface macro and frame micro",
+  "note": "Cross-validation after exploratory tests, not a never-seen independent final blind test.",
+  "plan_hash": "a141339787054875ffc8c34ee48c76141b53eaedba86bb8b1f420c551dde1c18"
+}
