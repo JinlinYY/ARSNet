@@ -15,3 +15,9 @@ The script calculates the table from the released result files. Both ARSNet colu
 | EquiformerV2, last two blocks | Predicted clean surface | 0.769 ± 0.051 | 0.768 ± 0.051 |
 
 The manuscript image above preserves the published values. The downloadable JSON files preserve the archived evaluation values used by the script.
+
+## Download formats
+
+[PNG](figure.png) · [SVG](figure.svg) · [PDF](figure.pdf)
+
+The SVG and PDF embed the paper raster artwork at its original pixel dimensions.
