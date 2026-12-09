@@ -1,0 +1,326 @@
+[
+  {
+    "fold": 1,
+    "backbone": "dpa",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 12.169522578237528,
+    "force_mae_eV_A": 0.03571089431389245,
+    "endpoint_dft_clean_mae_eV": 12.762946221980785,
+    "endpoint_predicted_clean_mae_eV": 1.1722400810103268
+  },
+  {
+    "fold": 1,
+    "backbone": "dpa",
+    "configuration": "plain",
+    "total_energy_mae_eV": 1.1791880377243718,
+    "force_mae_eV_A": 0.03385221937343778,
+    "endpoint_dft_clean_mae_eV": 1.5702567147247952,
+    "endpoint_predicted_clean_mae_eV": 0.06287037491675193
+  },
+  {
+    "fold": 1,
+    "backbone": "dpa",
+    "configuration": "improved",
+    "total_energy_mae_eV": 1.2341465243155996,
+    "force_mae_eV_A": 0.035571565627537445,
+    "endpoint_dft_clean_mae_eV": 1.6941375278880244,
+    "endpoint_predicted_clean_mae_eV": 0.2839002546334242
+  },
+  {
+    "fold": 1,
+    "backbone": "equiformer",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 1.3569552318913867,
+    "force_mae_eV_A": 0.012703430241538914,
+    "endpoint_dft_clean_mae_eV": 1.1973886024932658,
+    "endpoint_predicted_clean_mae_eV": 1.9473345571278602
+  },
+  {
+    "fold": 1,
+    "backbone": "equiformer",
+    "configuration": "plain",
+    "total_energy_mae_eV": 0.06948415432820217,
+    "force_mae_eV_A": 0.01252237423356939,
+    "endpoint_dft_clean_mae_eV": 0.05925548813027822,
+    "endpoint_predicted_clean_mae_eV": 0.8211950882562301
+  },
+  {
+    "fold": 1,
+    "backbone": "equiformer",
+    "configuration": "improved",
+    "total_energy_mae_eV": 0.050165751428984634,
+    "force_mae_eV_A": 0.013200215974674844,
+    "endpoint_dft_clean_mae_eV": 0.039851987747130564,
+    "endpoint_predicted_clean_mae_eV": 0.3087774669187796
+  },
+  {
+    "fold": 2,
+    "backbone": "dpa",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 15.127319979927293,
+    "force_mae_eV_A": 0.062529152824056,
+    "endpoint_dft_clean_mae_eV": 15.376160241881657,
+    "endpoint_predicted_clean_mae_eV": 1.1648135375609134
+  },
+  {
+    "fold": 2,
+    "backbone": "dpa",
+    "configuration": "plain",
+    "total_energy_mae_eV": 6.6841129798616565,
+    "force_mae_eV_A": 0.054375944552162846,
+    "endpoint_dft_clean_mae_eV": 4.9321629340718625,
+    "endpoint_predicted_clean_mae_eV": 0.07957977570861265
+  },
+  {
+    "fold": 2,
+    "backbone": "dpa",
+    "configuration": "improved",
+    "total_energy_mae_eV": 7.163435557374638,
+    "force_mae_eV_A": 0.06168997521826888,
+    "endpoint_dft_clean_mae_eV": 5.186263849590407,
+    "endpoint_predicted_clean_mae_eV": 0.1335477604453667
+  },
+  {
+    "fold": 2,
+    "backbone": "equiformer",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 1.260113150607054,
+    "force_mae_eV_A": 0.01687382705195306,
+    "endpoint_dft_clean_mae_eV": 1.2168466054131701,
+    "endpoint_predicted_clean_mae_eV": 1.9752492046419228
+  },
+  {
+    "fold": 2,
+    "backbone": "equiformer",
+    "configuration": "plain",
+    "total_energy_mae_eV": 0.08204500391945019,
+    "force_mae_eV_A": 0.017592975825999724,
+    "endpoint_dft_clean_mae_eV": 0.058073095208066486,
+    "endpoint_predicted_clean_mae_eV": 0.7851469701591577
+  },
+  {
+    "fold": 2,
+    "backbone": "equiformer",
+    "configuration": "improved",
+    "total_energy_mae_eV": 0.0649809760666471,
+    "force_mae_eV_A": 0.017450041113547834,
+    "endpoint_dft_clean_mae_eV": 0.04401957549189698,
+    "endpoint_predicted_clean_mae_eV": 0.3583051647805617
+  },
+  {
+    "fold": 3,
+    "backbone": "dpa",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 20.109834769663316,
+    "force_mae_eV_A": 0.03566877727062611,
+    "endpoint_dft_clean_mae_eV": 21.01116329521836,
+    "endpoint_predicted_clean_mae_eV": 1.1483280631145045
+  },
+  {
+    "fold": 3,
+    "backbone": "dpa",
+    "configuration": "plain",
+    "total_energy_mae_eV": 8.78589438631221,
+    "force_mae_eV_A": 0.031336306399655595,
+    "endpoint_dft_clean_mae_eV": 10.205313320132818,
+    "endpoint_predicted_clean_mae_eV": 0.14674957450734105
+  },
+  {
+    "fold": 3,
+    "backbone": "dpa",
+    "configuration": "improved",
+    "total_energy_mae_eV": 8.840267904380658,
+    "force_mae_eV_A": 0.04084551755912798,
+    "endpoint_dft_clean_mae_eV": 10.072729446162274,
+    "endpoint_predicted_clean_mae_eV": 0.1842274979857818
+  },
+  {
+    "fold": 3,
+    "backbone": "equiformer",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 1.3732934785842221,
+    "force_mae_eV_A": 0.013021487467566881,
+    "endpoint_dft_clean_mae_eV": 1.193108884471948,
+    "endpoint_predicted_clean_mae_eV": 1.932451951482196
+  },
+  {
+    "fold": 3,
+    "backbone": "equiformer",
+    "configuration": "plain",
+    "total_energy_mae_eV": 0.03274866909681513,
+    "force_mae_eV_A": 0.012400285791369741,
+    "endpoint_dft_clean_mae_eV": 0.02655905929060509,
+    "endpoint_predicted_clean_mae_eV": 0.7815396056073188
+  },
+  {
+    "fold": 3,
+    "backbone": "equiformer",
+    "configuration": "improved",
+    "total_energy_mae_eV": 0.056986634639949636,
+    "force_mae_eV_A": 0.012348347513858627,
+    "endpoint_dft_clean_mae_eV": 0.04971266081003023,
+    "endpoint_predicted_clean_mae_eV": 0.3949827188146215
+  },
+  {
+    "fold": 4,
+    "backbone": "dpa",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 19.27545013749313,
+    "force_mae_eV_A": 0.03391798499403748,
+    "endpoint_dft_clean_mae_eV": 19.581906332651325,
+    "endpoint_predicted_clean_mae_eV": 1.1492338779907179
+  },
+  {
+    "fold": 4,
+    "backbone": "dpa",
+    "configuration": "plain",
+    "total_energy_mae_eV": 2.055489274630841,
+    "force_mae_eV_A": 0.03197903428003002,
+    "endpoint_dft_clean_mae_eV": 2.538991500241294,
+    "endpoint_predicted_clean_mae_eV": 0.11176514361563814
+  },
+  {
+    "fold": 4,
+    "backbone": "dpa",
+    "configuration": "improved",
+    "total_energy_mae_eV": 2.321548736655468,
+    "force_mae_eV_A": 0.03221994771054932,
+    "endpoint_dft_clean_mae_eV": 2.7696681642250227,
+    "endpoint_predicted_clean_mae_eV": 0.2686340674773529
+  },
+  {
+    "fold": 4,
+    "backbone": "equiformer",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 1.3700841425930834,
+    "force_mae_eV_A": 0.013947487502631183,
+    "endpoint_dft_clean_mae_eV": 1.1555170346084016,
+    "endpoint_predicted_clean_mae_eV": 1.9140440907754044
+  },
+  {
+    "fold": 4,
+    "backbone": "equiformer",
+    "configuration": "plain",
+    "total_energy_mae_eV": 0.04841341605713185,
+    "force_mae_eV_A": 0.016383490281066993,
+    "endpoint_dft_clean_mae_eV": 0.02641424653978151,
+    "endpoint_predicted_clean_mae_eV": 0.7519802066677141
+  },
+  {
+    "fold": 4,
+    "backbone": "equiformer",
+    "configuration": "improved",
+    "total_energy_mae_eV": 0.047173990948027274,
+    "force_mae_eV_A": 0.015103364187162256,
+    "endpoint_dft_clean_mae_eV": 0.027522892600066785,
+    "endpoint_predicted_clean_mae_eV": 0.23257749229322747
+  },
+  {
+    "fold": 5,
+    "backbone": "dpa",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 20.675692074952956,
+    "force_mae_eV_A": 0.037999485501420696,
+    "endpoint_dft_clean_mae_eV": 20.785448925340948,
+    "endpoint_predicted_clean_mae_eV": 1.1653771777137765
+  },
+  {
+    "fold": 5,
+    "backbone": "dpa",
+    "configuration": "plain",
+    "total_energy_mae_eV": 14.427797357631787,
+    "force_mae_eV_A": 0.04280673075431497,
+    "endpoint_dft_clean_mae_eV": 14.334507537925884,
+    "endpoint_predicted_clean_mae_eV": 0.1814995756242393
+  },
+  {
+    "fold": 5,
+    "backbone": "dpa",
+    "configuration": "improved",
+    "total_energy_mae_eV": 14.65467674556694,
+    "force_mae_eV_A": 0.043152563902836366,
+    "endpoint_dft_clean_mae_eV": 14.51741685782226,
+    "endpoint_predicted_clean_mae_eV": 0.6118376637012878
+  },
+  {
+    "fold": 5,
+    "backbone": "equiformer",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 1.257934486478743,
+    "force_mae_eV_A": 0.01674862661494555,
+    "endpoint_dft_clean_mae_eV": 1.1724947214389412,
+    "endpoint_predicted_clean_mae_eV": 1.9333369056646623
+  },
+  {
+    "fold": 5,
+    "backbone": "equiformer",
+    "configuration": "plain",
+    "total_energy_mae_eV": 0.07098609654057106,
+    "force_mae_eV_A": 0.016371303942098278,
+    "endpoint_dft_clean_mae_eV": 0.041955376389317206,
+    "endpoint_predicted_clean_mae_eV": 0.7959884921972549
+  },
+  {
+    "fold": 5,
+    "backbone": "equiformer",
+    "configuration": "improved",
+    "total_energy_mae_eV": 0.05087809291706827,
+    "force_mae_eV_A": 0.01628938478070793,
+    "endpoint_dft_clean_mae_eV": 0.039847749475971264,
+    "endpoint_predicted_clean_mae_eV": 0.3450708329940434
+  },
+  {
+    "fold": 6,
+    "backbone": "dpa",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 20.97917955528766,
+    "force_mae_eV_A": 0.059604697480943665,
+    "endpoint_dft_clean_mae_eV": 20.884280542363605,
+    "endpoint_predicted_clean_mae_eV": 1.1181224864037973
+  },
+  {
+    "fold": 6,
+    "backbone": "dpa",
+    "configuration": "plain",
+    "total_energy_mae_eV": 2.827742660642045,
+    "force_mae_eV_A": 0.050601249861105056,
+    "endpoint_dft_clean_mae_eV": 2.764667677359989,
+    "endpoint_predicted_clean_mae_eV": 0.08722612591427917
+  },
+  {
+    "fold": 6,
+    "backbone": "dpa",
+    "configuration": "improved",
+    "total_energy_mae_eV": 3.2501610427450833,
+    "force_mae_eV_A": 0.06043143953320324,
+    "endpoint_dft_clean_mae_eV": 3.1575856273813203,
+    "endpoint_predicted_clean_mae_eV": 0.39749769348325553
+  },
+  {
+    "fold": 6,
+    "backbone": "equiformer",
+    "configuration": "zero_shot",
+    "total_energy_mae_eV": 1.2871423876316224,
+    "force_mae_eV_A": 0.011585188889135317,
+    "endpoint_dft_clean_mae_eV": 1.1915730156483277,
+    "endpoint_predicted_clean_mae_eV": 1.9446036972584397
+  },
+  {
+    "fold": 6,
+    "backbone": "equiformer",
+    "configuration": "plain",
+    "total_energy_mae_eV": 0.06785346362015124,
+    "force_mae_eV_A": 0.016219356663891574,
+    "endpoint_dft_clean_mae_eV": 0.056678752765697026,
+    "endpoint_predicted_clean_mae_eV": 0.675300253230539
+  },
+  {
+    "fold": 6,
+    "backbone": "equiformer",
+    "configuration": "improved",
+    "total_energy_mae_eV": 0.05388799176654241,
+    "force_mae_eV_A": 0.013414788679378124,
+    "endpoint_dft_clean_mae_eV": 0.05533255400889061,
+    "endpoint_predicted_clean_mae_eV": 0.32630523522516797
+  }
+]
