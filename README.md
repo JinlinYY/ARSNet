@@ -20,6 +20,21 @@ ARSNet combines three operations:
 
 ARSNet supports EquiformerV2 and DPA backbones. The benchmark uses six composition-grouped folds, keeping facets, states, and trajectory frames from the same composition family together. This evaluates transfer to held-out compositions.
 
+## Surface reaction pathways
+
+The study compares two routes for forming a C–N bond on a catalyst surface. They share adsorbed NH₂ as the nitrogen-containing intermediate and differ in the carbon-containing intermediate. An asterisk denotes a surface-bound state; parentheses indicate two fragments coadsorbed on the same surface.
+
+| Route | Separate adsorption states | Coadsorbed state | C–N-bonded endpoint |
+|---|---|---|---|
+| CO route | CO\* and NH₂\* | (CO + NH₂)\* | CONH₂\* |
+| CHO route | CHO\* and NH₂\* | (CHO + NH₂)\* | HCONH₂\* |
+
+For each route, the **coadsorption energy difference** compares the coadsorbed state plus a clean surface with the two separate adsorption states. The clean-surface term balances the number of surface slabs. The **C–N coupling energy difference** compares the bonded endpoint directly with the coadsorbed state at the same composition. A negative difference indicates energetic stabilization in the corresponding comparison. These quantities describe endpoint energetics; determining an activation barrier requires a transition-state calculation.
+
+The two contrasts address different stages of screening. A surface can stabilize the coadsorbed pair while leaving the bonded endpoint less favorable relative to it. ARSNet evaluates both contrasts from independently predicted state energies. During training, the atom-alignment module tracks how the local environments of matched atoms change between the relevant endpoints.
+
+See [Methods](docs/METHODS.md#balanced-reaction-relations) for the energy expressions and [Figure 5](figures/05-cn-coupling/README.md) for the analysis of local structural factors in C–N coupling.
+
 ## Downloads
 
 | Resource | Download | Use |
