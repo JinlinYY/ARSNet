@@ -2,12 +2,18 @@
 
 ARSNet predicts the energies and atomic forces of surface structures. It uses role-aware local attention, atom-aligned changes across reaction states, and stoichiometrically balanced supervision. The DFT dataset contains 22,379 configurations across 19 metal and intermetallic surfaces.
 
-## Data and trained models
+## Repository layout
 
-Download the [DFT dataset](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-DFT-dataset.zip),
-[EquiformerV2–ARSNet checkpoints](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-EquiformerV2-weights.zip), and
-[DPA–ARSNet checkpoints](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-dpa-CV-weights.zip)
-from [Release v1.0.0](https://github.com/JinlinYY/ARSNet/releases/tag/v1.0.0). Each checkpoint archive contains six trained models, one per composition-grouped test fold. Verify the archives with the release's SHA-256 manifest. Extract the dataset at the repository root to install the configurations and their matching evaluation plan.
+| Directory | Contents |
+|---|---|
+| [`docs/`](docs/) | ARSNet methods and benchmark protocol |
+| [`data/`](data/) | DFT dataset download, verification, and extraction |
+| [`models/`](models/) | Trained checkpoint downloads and pretrained backbone locations |
+| [`src/`](src/) | ARSNet, backbone adapters, and cross-validation training |
+| [`experiments/`](experiments/) | Baseline evaluation and experimental screening scripts |
+| [`results/cross_validation/`](results/cross_validation/) | Six-fold split definitions and evaluation plan |
+
+Start with the [DFT dataset guide](data/README.md) or the [model weights guide](models/README.md). Both link to the versioned assets in [Release v1.0.0](https://github.com/JinlinYY/ARSNet/releases/tag/v1.0.0).
 
 ## Training and evaluation
 
@@ -20,4 +26,4 @@ python -m cv_training.experiment --backbone equiformer --mode improved --fold 1
 
 Use `--backbone dpa` for DPA and `--mode plain` for conventional partial fine-tuning. Select folds 1–6 with `--fold`. The training procedure uses the validation set to select a checkpoint and reports the selected model's held-out test metrics.
 
-[Methods](METHODS.md) describes the architecture, supervision, and evaluation. [Benchmark protocol](BASELINE_COMPARISON.md) specifies the baseline configurations and metrics. `experiments/scripts/run_energy_baselines.py` implements the additional energy baselines. The experimental screening plot script takes an experimental spreadsheet as input.
+[Methods](docs/METHODS.md) describes the architecture, supervision, and evaluation. [Benchmark protocol](docs/BASELINE_COMPARISON.md) specifies the baseline configurations and metrics. `experiments/scripts/run_energy_baselines.py` implements the additional energy baselines. The experimental screening plot script takes an experimental spreadsheet as input.

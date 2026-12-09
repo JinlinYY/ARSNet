@@ -2,5 +2,7 @@ __pycache__/
 *.py[cod]
 *.pt
 *.npz
-/data/
-/models/
+/data/*
+!/data/README.md
+/models/*
+!/models/README.md

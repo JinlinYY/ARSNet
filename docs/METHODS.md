@@ -55,4 +55,4 @@ The six folds group data by material composition. Checkpoint selection uses the 
 
 ## Implementation
 
-The [local and cross-state modules](src/reaction_state_learning/model.py) consume [geometric features](src/reaction_state_learning/features.py). The [EquiformerV2](src/reaction_state_learning/online_model.py) and [DPA](src/dpa_reaction/model.py) adapters define the prediction paths. The [cross-validation entry point](src/cv_training/experiment.py) defines optimization, checkpoint selection, and metrics.
+The [local and cross-state modules](../src/reaction_state_learning/model.py) consume [geometric features](../src/reaction_state_learning/features.py). The [EquiformerV2](../src/reaction_state_learning/online_model.py) and [DPA](../src/dpa_reaction/model.py) adapters define the prediction paths. The [cross-validation entry point](../src/cv_training/experiment.py) defines optimization, checkpoint selection, and metrics.
