@@ -1,0 +1,361 @@
+catalyst,electrolyte,applied_potential_V,formamide_FE_percent,status,source_sheet,source_row
+Co,H2O,-2.3,,N.A.,Sheet1,19
+Co,H2O,-2.2,,N.A.,Sheet1,18
+Co,H2O,-2.1,,N.A.,Sheet1,17
+Co,H2O,-2.0,,N.A.,Sheet1,16
+Co,H2O,-1.9,,N.A.,Sheet1,15
+Co,H2O,-1.8,,N.A.,Sheet1,14
+Co,H2O,-1.7,,N.A.,Sheet1,13
+Co,H2O,-1.6,0.58,recorded,Sheet1,12
+Co,H2O,-1.5,1.12,recorded,Sheet1,11
+Co,H2O,-1.4,0.74,recorded,Sheet1,10
+Co,H2O,-1.3,0.37,recorded,Sheet1,9
+Co,H2O,-1.2,0.07,recorded,Sheet1,8
+Co,H2O,-1.1,,N.A.,Sheet1,7
+Co,H2O,-1.0,,N.A.,Sheet1,6
+Co,H2O,-0.9,,N.A.,Sheet1,5
+Co,H2O,-0.8,,N.A.,Sheet1,4
+Co,H2O,-0.7,,N.A.,Sheet1,3
+Co,H2O,-0.6,,N.A.,Sheet1,2
+Co,0.1 M KOH,-2.3,,N.A.,Sheet1,37
+Co,0.1 M KOH,-2.2,,N.A.,Sheet1,36
+Co,0.1 M KOH,-2.1,,N.A.,Sheet1,35
+Co,0.1 M KOH,-2.0,,N.A.,Sheet1,34
+Co,0.1 M KOH,-1.9,,N.A.,Sheet1,33
+Co,0.1 M KOH,-1.8,,N.A.,Sheet1,32
+Co,0.1 M KOH,-1.7,,N.A.,Sheet1,31
+Co,0.1 M KOH,-1.6,,N.A.,Sheet1,30
+Co,0.1 M KOH,-1.5,,N.A.,Sheet1,29
+Co,0.1 M KOH,-1.4,,N.A.,Sheet1,28
+Co,0.1 M KOH,-1.3,,N.A.,Sheet1,27
+Co,0.1 M KOH,-1.2,0.24,recorded,Sheet1,26
+Co,0.1 M KOH,-1.1,0.39,recorded,Sheet1,25
+Co,0.1 M KOH,-1.0,0.13,recorded,Sheet1,24
+Co,0.1 M KOH,-0.9,0.06,recorded,Sheet1,23
+Co,0.1 M KOH,-0.8,,N.A.,Sheet1,22
+Co,0.1 M KOH,-0.7,,N.A.,Sheet1,21
+Co,0.1 M KOH,-0.6,,N.A.,Sheet1,20
+Co,0.5 M KOH,-2.3,,N.A.,Sheet1,55
+Co,0.5 M KOH,-2.2,,N.A.,Sheet1,54
+Co,0.5 M KOH,-2.1,,N.A.,Sheet1,53
+Co,0.5 M KOH,-2.0,,N.A.,Sheet1,52
+Co,0.5 M KOH,-1.9,,N.A.,Sheet1,51
+Co,0.5 M KOH,-1.8,,N.A.,Sheet1,50
+Co,0.5 M KOH,-1.7,,N.A.,Sheet1,49
+Co,0.5 M KOH,-1.6,,N.A.,Sheet1,48
+Co,0.5 M KOH,-1.5,,N.A.,Sheet1,47
+Co,0.5 M KOH,-1.4,,N.A.,Sheet1,46
+Co,0.5 M KOH,-1.3,,N.A.,Sheet1,45
+Co,0.5 M KOH,-1.2,,N.A.,Sheet1,44
+Co,0.5 M KOH,-1.1,,N.A.,Sheet1,43
+Co,0.5 M KOH,-1.0,,N.A.,Sheet1,42
+Co,0.5 M KOH,-0.9,,N.A.,Sheet1,41
+Co,0.5 M KOH,-0.8,,N.A.,Sheet1,40
+Co,0.5 M KOH,-0.7,,N.A.,Sheet1,39
+Co,0.5 M KOH,-0.6,,N.A.,Sheet1,38
+Co,1.0 M KOH,-2.3,,N.A.,Sheet1,73
+Co,1.0 M KOH,-2.2,,N.A.,Sheet1,72
+Co,1.0 M KOH,-2.1,,N.A.,Sheet1,71
+Co,1.0 M KOH,-2.0,,N.A.,Sheet1,70
+Co,1.0 M KOH,-1.9,,N.A.,Sheet1,69
+Co,1.0 M KOH,-1.8,,N.A.,Sheet1,68
+Co,1.0 M KOH,-1.7,,N.A.,Sheet1,67
+Co,1.0 M KOH,-1.6,,N.A.,Sheet1,66
+Co,1.0 M KOH,-1.5,,N.A.,Sheet1,65
+Co,1.0 M KOH,-1.4,,N.A.,Sheet1,64
+Co,1.0 M KOH,-1.3,,N.A.,Sheet1,63
+Co,1.0 M KOH,-1.2,,N.A.,Sheet1,62
+Co,1.0 M KOH,-1.1,,N.A.,Sheet1,61
+Co,1.0 M KOH,-1.0,,N.A.,Sheet1,60
+Co,1.0 M KOH,-0.9,,N.A.,Sheet1,59
+Co,1.0 M KOH,-0.8,,N.A.,Sheet1,58
+Co,1.0 M KOH,-0.7,,N.A.,Sheet1,57
+Co,1.0 M KOH,-0.6,,N.A.,Sheet1,56
+FeSb,H2O,-2.3,,N.A.,Sheet1,91
+FeSb,H2O,-2.2,,N.A.,Sheet1,90
+FeSb,H2O,-2.1,,N.A.,Sheet1,89
+FeSb,H2O,-2.0,,N.A.,Sheet1,88
+FeSb,H2O,-1.9,,N.A.,Sheet1,87
+FeSb,H2O,-1.8,,N.A.,Sheet1,86
+FeSb,H2O,-1.7,,N.A.,Sheet1,85
+FeSb,H2O,-1.6,,N.A.,Sheet1,84
+FeSb,H2O,-1.5,0.22,recorded,Sheet1,83
+FeSb,H2O,-1.4,1.58,recorded,Sheet1,82
+FeSb,H2O,-1.3,0.84,recorded,Sheet1,81
+FeSb,H2O,-1.2,0.33,recorded,Sheet1,80
+FeSb,H2O,-1.1,0.27,recorded,Sheet1,79
+FeSb,H2O,-1.0,,N.A.,Sheet1,78
+FeSb,H2O,-0.9,,N.A.,Sheet1,77
+FeSb,H2O,-0.8,,N.A.,Sheet1,76
+FeSb,H2O,-0.7,,N.A.,Sheet1,75
+FeSb,H2O,-0.6,,N.A.,Sheet1,74
+FeSb,0.1 M KOH,-2.3,,N.A.,Sheet1,109
+FeSb,0.1 M KOH,-2.2,,N.A.,Sheet1,108
+FeSb,0.1 M KOH,-2.1,,N.A.,Sheet1,107
+FeSb,0.1 M KOH,-2.0,,N.A.,Sheet1,106
+FeSb,0.1 M KOH,-1.9,,N.A.,Sheet1,105
+FeSb,0.1 M KOH,-1.8,,N.A.,Sheet1,104
+FeSb,0.1 M KOH,-1.7,,N.A.,Sheet1,103
+FeSb,0.1 M KOH,-1.6,,N.A.,Sheet1,102
+FeSb,0.1 M KOH,-1.5,,N.A.,Sheet1,101
+FeSb,0.1 M KOH,-1.4,,N.A.,Sheet1,100
+FeSb,0.1 M KOH,-1.3,,N.A.,Sheet1,99
+FeSb,0.1 M KOH,-1.2,,N.A.,Sheet1,98
+FeSb,0.1 M KOH,-1.1,,N.A.,Sheet1,97
+FeSb,0.1 M KOH,-1.0,,N.A.,Sheet1,96
+FeSb,0.1 M KOH,-0.9,,N.A.,Sheet1,95
+FeSb,0.1 M KOH,-0.8,,N.A.,Sheet1,94
+FeSb,0.1 M KOH,-0.7,,N.A.,Sheet1,93
+FeSb,0.1 M KOH,-0.6,,N.A.,Sheet1,92
+FeSb,0.5 M KOH,-2.3,,N.A.,Sheet1,127
+FeSb,0.5 M KOH,-2.2,,N.A.,Sheet1,126
+FeSb,0.5 M KOH,-2.1,,N.A.,Sheet1,125
+FeSb,0.5 M KOH,-2.0,,N.A.,Sheet1,124
+FeSb,0.5 M KOH,-1.9,,N.A.,Sheet1,123
+FeSb,0.5 M KOH,-1.8,,N.A.,Sheet1,122
+FeSb,0.5 M KOH,-1.7,,N.A.,Sheet1,121
+FeSb,0.5 M KOH,-1.6,,N.A.,Sheet1,120
+FeSb,0.5 M KOH,-1.5,,N.A.,Sheet1,119
+FeSb,0.5 M KOH,-1.4,,N.A.,Sheet1,118
+FeSb,0.5 M KOH,-1.3,,N.A.,Sheet1,117
+FeSb,0.5 M KOH,-1.2,,N.A.,Sheet1,116
+FeSb,0.5 M KOH,-1.1,,N.A.,Sheet1,115
+FeSb,0.5 M KOH,-1.0,,N.A.,Sheet1,114
+FeSb,0.5 M KOH,-0.9,,N.A.,Sheet1,113
+FeSb,0.5 M KOH,-0.8,,N.A.,Sheet1,112
+FeSb,0.5 M KOH,-0.7,,N.A.,Sheet1,111
+FeSb,0.5 M KOH,-0.6,,N.A.,Sheet1,110
+FeSb,1.0 M KOH,-2.3,,N.A.,Sheet1,145
+FeSb,1.0 M KOH,-2.2,,N.A.,Sheet1,144
+FeSb,1.0 M KOH,-2.1,,N.A.,Sheet1,143
+FeSb,1.0 M KOH,-2.0,,N.A.,Sheet1,142
+FeSb,1.0 M KOH,-1.9,,N.A.,Sheet1,141
+FeSb,1.0 M KOH,-1.8,,N.A.,Sheet1,140
+FeSb,1.0 M KOH,-1.7,,N.A.,Sheet1,139
+FeSb,1.0 M KOH,-1.6,,N.A.,Sheet1,138
+FeSb,1.0 M KOH,-1.5,,N.A.,Sheet1,137
+FeSb,1.0 M KOH,-1.4,,N.A.,Sheet1,136
+FeSb,1.0 M KOH,-1.3,,N.A.,Sheet1,135
+FeSb,1.0 M KOH,-1.2,,N.A.,Sheet1,134
+FeSb,1.0 M KOH,-1.1,,N.A.,Sheet1,133
+FeSb,1.0 M KOH,-1.0,,N.A.,Sheet1,132
+FeSb,1.0 M KOH,-0.9,,N.A.,Sheet1,131
+FeSb,1.0 M KOH,-0.8,,N.A.,Sheet1,130
+FeSb,1.0 M KOH,-0.7,,N.A.,Sheet1,129
+FeSb,1.0 M KOH,-0.6,,N.A.,Sheet1,128
+FeCo,H2O,-2.3,,N.A.,Sheet1,163
+FeCo,H2O,-2.2,,N.A.,Sheet1,162
+FeCo,H2O,-2.1,,N.A.,Sheet1,161
+FeCo,H2O,-2.0,,N.A.,Sheet1,160
+FeCo,H2O,-1.9,,N.A.,Sheet1,159
+FeCo,H2O,-1.8,,N.A.,Sheet1,158
+FeCo,H2O,-1.7,,N.A.,Sheet1,157
+FeCo,H2O,-1.6,,N.A.,Sheet1,156
+FeCo,H2O,-1.5,,N.A.,Sheet1,155
+FeCo,H2O,-1.4,,N.A.,Sheet1,154
+FeCo,H2O,-1.3,,N.A.,Sheet1,153
+FeCo,H2O,-1.2,,N.A.,Sheet1,152
+FeCo,H2O,-1.1,,N.A.,Sheet1,151
+FeCo,H2O,-1.0,,N.A.,Sheet1,150
+FeCo,H2O,-0.9,,N.A.,Sheet1,149
+FeCo,H2O,-0.8,,N.A.,Sheet1,148
+FeCo,H2O,-0.7,,N.A.,Sheet1,147
+FeCo,H2O,-0.6,,N.A.,Sheet1,146
+FeCo,0.1 M KOH,-2.3,,N.A.,Sheet1,181
+FeCo,0.1 M KOH,-2.2,,N.A.,Sheet1,180
+FeCo,0.1 M KOH,-2.1,,N.A.,Sheet1,179
+FeCo,0.1 M KOH,-2.0,,N.A.,Sheet1,178
+FeCo,0.1 M KOH,-1.9,,N.A.,Sheet1,177
+FeCo,0.1 M KOH,-1.8,,N.A.,Sheet1,176
+FeCo,0.1 M KOH,-1.7,,N.A.,Sheet1,175
+FeCo,0.1 M KOH,-1.6,,N.A.,Sheet1,174
+FeCo,0.1 M KOH,-1.5,,N.A.,Sheet1,173
+FeCo,0.1 M KOH,-1.4,,N.A.,Sheet1,172
+FeCo,0.1 M KOH,-1.3,,N.A.,Sheet1,171
+FeCo,0.1 M KOH,-1.2,,N.A.,Sheet1,170
+FeCo,0.1 M KOH,-1.1,,N.A.,Sheet1,169
+FeCo,0.1 M KOH,-1.0,,N.A.,Sheet1,168
+FeCo,0.1 M KOH,-0.9,,N.A.,Sheet1,167
+FeCo,0.1 M KOH,-0.8,,N.A.,Sheet1,166
+FeCo,0.1 M KOH,-0.7,,N.A.,Sheet1,165
+FeCo,0.1 M KOH,-0.6,,N.A.,Sheet1,164
+FeCo,0.5 M KOH,-2.3,,N.A.,Sheet1,199
+FeCo,0.5 M KOH,-2.2,,N.A.,Sheet1,198
+FeCo,0.5 M KOH,-2.1,,N.A.,Sheet1,197
+FeCo,0.5 M KOH,-2.0,,N.A.,Sheet1,196
+FeCo,0.5 M KOH,-1.9,,N.A.,Sheet1,195
+FeCo,0.5 M KOH,-1.8,,N.A.,Sheet1,194
+FeCo,0.5 M KOH,-1.7,,N.A.,Sheet1,193
+FeCo,0.5 M KOH,-1.6,,N.A.,Sheet1,192
+FeCo,0.5 M KOH,-1.5,,N.A.,Sheet1,191
+FeCo,0.5 M KOH,-1.4,,N.A.,Sheet1,190
+FeCo,0.5 M KOH,-1.3,,N.A.,Sheet1,189
+FeCo,0.5 M KOH,-1.2,,N.A.,Sheet1,188
+FeCo,0.5 M KOH,-1.1,,N.A.,Sheet1,187
+FeCo,0.5 M KOH,-1.0,,N.A.,Sheet1,186
+FeCo,0.5 M KOH,-0.9,,N.A.,Sheet1,185
+FeCo,0.5 M KOH,-0.8,,N.A.,Sheet1,184
+FeCo,0.5 M KOH,-0.7,,N.A.,Sheet1,183
+FeCo,0.5 M KOH,-0.6,,N.A.,Sheet1,182
+FeCo,1.0 M KOH,-2.3,,N.A.,Sheet1,217
+FeCo,1.0 M KOH,-2.2,,N.A.,Sheet1,216
+FeCo,1.0 M KOH,-2.1,,N.A.,Sheet1,215
+FeCo,1.0 M KOH,-2.0,,N.A.,Sheet1,214
+FeCo,1.0 M KOH,-1.9,,N.A.,Sheet1,213
+FeCo,1.0 M KOH,-1.8,,N.A.,Sheet1,212
+FeCo,1.0 M KOH,-1.7,,N.A.,Sheet1,211
+FeCo,1.0 M KOH,-1.6,,N.A.,Sheet1,210
+FeCo,1.0 M KOH,-1.5,,N.A.,Sheet1,209
+FeCo,1.0 M KOH,-1.4,,N.A.,Sheet1,208
+FeCo,1.0 M KOH,-1.3,,N.A.,Sheet1,207
+FeCo,1.0 M KOH,-1.2,,N.A.,Sheet1,206
+FeCo,1.0 M KOH,-1.1,,N.A.,Sheet1,205
+FeCo,1.0 M KOH,-1.0,,N.A.,Sheet1,204
+FeCo,1.0 M KOH,-0.9,,N.A.,Sheet1,203
+FeCo,1.0 M KOH,-0.8,,N.A.,Sheet1,202
+FeCo,1.0 M KOH,-0.7,,N.A.,Sheet1,201
+FeCo,1.0 M KOH,-0.6,,N.A.,Sheet1,200
+NiSb,H2O,-2.3,,N.A.,Sheet1,235
+NiSb,H2O,-2.2,,N.A.,Sheet1,234
+NiSb,H2O,-2.1,,N.A.,Sheet1,233
+NiSb,H2O,-2.0,,N.A.,Sheet1,232
+NiSb,H2O,-1.9,,N.A.,Sheet1,231
+NiSb,H2O,-1.8,,N.A.,Sheet1,230
+NiSb,H2O,-1.7,,N.A.,Sheet1,229
+NiSb,H2O,-1.6,,N.A.,Sheet1,228
+NiSb,H2O,-1.5,,N.A.,Sheet1,227
+NiSb,H2O,-1.4,,N.A.,Sheet1,226
+NiSb,H2O,-1.3,,N.A.,Sheet1,225
+NiSb,H2O,-1.2,,N.A.,Sheet1,224
+NiSb,H2O,-1.1,,N.A.,Sheet1,223
+NiSb,H2O,-1.0,,N.A.,Sheet1,222
+NiSb,H2O,-0.9,,N.A.,Sheet1,221
+NiSb,H2O,-0.8,,N.A.,Sheet1,220
+NiSb,H2O,-0.7,,N.A.,Sheet1,219
+NiSb,H2O,-0.6,,N.A.,Sheet1,218
+NiSb,0.1 M KOH,-2.3,,N.A.,Sheet1,253
+NiSb,0.1 M KOH,-2.2,,N.A.,Sheet1,252
+NiSb,0.1 M KOH,-2.1,,N.A.,Sheet1,251
+NiSb,0.1 M KOH,-2.0,,N.A.,Sheet1,250
+NiSb,0.1 M KOH,-1.9,,N.A.,Sheet1,249
+NiSb,0.1 M KOH,-1.8,,N.A.,Sheet1,248
+NiSb,0.1 M KOH,-1.7,,N.A.,Sheet1,247
+NiSb,0.1 M KOH,-1.6,,N.A.,Sheet1,246
+NiSb,0.1 M KOH,-1.5,,N.A.,Sheet1,245
+NiSb,0.1 M KOH,-1.4,,N.A.,Sheet1,244
+NiSb,0.1 M KOH,-1.3,,N.A.,Sheet1,243
+NiSb,0.1 M KOH,-1.2,,N.A.,Sheet1,242
+NiSb,0.1 M KOH,-1.1,,N.A.,Sheet1,241
+NiSb,0.1 M KOH,-1.0,,N.A.,Sheet1,240
+NiSb,0.1 M KOH,-0.9,,N.A.,Sheet1,239
+NiSb,0.1 M KOH,-0.8,,N.A.,Sheet1,238
+NiSb,0.1 M KOH,-0.7,,N.A.,Sheet1,237
+NiSb,0.1 M KOH,-0.6,,N.A.,Sheet1,236
+NiSb,0.5 M KOH,-2.3,,N.A.,Sheet1,271
+NiSb,0.5 M KOH,-2.2,,N.A.,Sheet1,270
+NiSb,0.5 M KOH,-2.1,,N.A.,Sheet1,269
+NiSb,0.5 M KOH,-2.0,,N.A.,Sheet1,268
+NiSb,0.5 M KOH,-1.9,,N.A.,Sheet1,267
+NiSb,0.5 M KOH,-1.8,,N.A.,Sheet1,266
+NiSb,0.5 M KOH,-1.7,,N.A.,Sheet1,265
+NiSb,0.5 M KOH,-1.6,,N.A.,Sheet1,264
+NiSb,0.5 M KOH,-1.5,,N.A.,Sheet1,263
+NiSb,0.5 M KOH,-1.4,,N.A.,Sheet1,262
+NiSb,0.5 M KOH,-1.3,,N.A.,Sheet1,261
+NiSb,0.5 M KOH,-1.2,,N.A.,Sheet1,260
+NiSb,0.5 M KOH,-1.1,,N.A.,Sheet1,259
+NiSb,0.5 M KOH,-1.0,,N.A.,Sheet1,258
+NiSb,0.5 M KOH,-0.9,,N.A.,Sheet1,257
+NiSb,0.5 M KOH,-0.8,,N.A.,Sheet1,256
+NiSb,0.5 M KOH,-0.7,,N.A.,Sheet1,255
+NiSb,0.5 M KOH,-0.6,,N.A.,Sheet1,254
+NiSb,1.0 M KOH,-2.3,,N.A.,Sheet1,289
+NiSb,1.0 M KOH,-2.2,,N.A.,Sheet1,288
+NiSb,1.0 M KOH,-2.1,,N.A.,Sheet1,287
+NiSb,1.0 M KOH,-2.0,,N.A.,Sheet1,286
+NiSb,1.0 M KOH,-1.9,,N.A.,Sheet1,285
+NiSb,1.0 M KOH,-1.8,,N.A.,Sheet1,284
+NiSb,1.0 M KOH,-1.7,,N.A.,Sheet1,283
+NiSb,1.0 M KOH,-1.6,,N.A.,Sheet1,282
+NiSb,1.0 M KOH,-1.5,,N.A.,Sheet1,281
+NiSb,1.0 M KOH,-1.4,,N.A.,Sheet1,280
+NiSb,1.0 M KOH,-1.3,,N.A.,Sheet1,279
+NiSb,1.0 M KOH,-1.2,,N.A.,Sheet1,278
+NiSb,1.0 M KOH,-1.1,,N.A.,Sheet1,277
+NiSb,1.0 M KOH,-1.0,,N.A.,Sheet1,276
+NiSb,1.0 M KOH,-0.9,,N.A.,Sheet1,275
+NiSb,1.0 M KOH,-0.8,,N.A.,Sheet1,274
+NiSb,1.0 M KOH,-0.7,,N.A.,Sheet1,273
+NiSb,1.0 M KOH,-0.6,,N.A.,Sheet1,272
+ZnSb,H2O,-2.3,,N.A.,Sheet1,307
+ZnSb,H2O,-2.2,,N.A.,Sheet1,306
+ZnSb,H2O,-2.1,,N.A.,Sheet1,305
+ZnSb,H2O,-2.0,,N.A.,Sheet1,304
+ZnSb,H2O,-1.9,,N.A.,Sheet1,303
+ZnSb,H2O,-1.8,,N.A.,Sheet1,302
+ZnSb,H2O,-1.7,,N.A.,Sheet1,301
+ZnSb,H2O,-1.6,,N.A.,Sheet1,300
+ZnSb,H2O,-1.5,,N.A.,Sheet1,299
+ZnSb,H2O,-1.4,,N.A.,Sheet1,298
+ZnSb,H2O,-1.3,,N.A.,Sheet1,297
+ZnSb,H2O,-1.2,,N.A.,Sheet1,296
+ZnSb,H2O,-1.1,,N.A.,Sheet1,295
+ZnSb,H2O,-1.0,,N.A.,Sheet1,294
+ZnSb,H2O,-0.9,,N.A.,Sheet1,293
+ZnSb,H2O,-0.8,,N.A.,Sheet1,292
+ZnSb,H2O,-0.7,,N.A.,Sheet1,291
+ZnSb,H2O,-0.6,,N.A.,Sheet1,290
+ZnSb,0.1 M KOH,-2.3,,N.A.,Sheet1,325
+ZnSb,0.1 M KOH,-2.2,,N.A.,Sheet1,324
+ZnSb,0.1 M KOH,-2.1,,N.A.,Sheet1,323
+ZnSb,0.1 M KOH,-2.0,,N.A.,Sheet1,322
+ZnSb,0.1 M KOH,-1.9,,N.A.,Sheet1,321
+ZnSb,0.1 M KOH,-1.8,,N.A.,Sheet1,320
+ZnSb,0.1 M KOH,-1.7,,N.A.,Sheet1,319
+ZnSb,0.1 M KOH,-1.6,,N.A.,Sheet1,318
+ZnSb,0.1 M KOH,-1.5,,N.A.,Sheet1,317
+ZnSb,0.1 M KOH,-1.4,,N.A.,Sheet1,316
+ZnSb,0.1 M KOH,-1.3,,N.A.,Sheet1,315
+ZnSb,0.1 M KOH,-1.2,,N.A.,Sheet1,314
+ZnSb,0.1 M KOH,-1.1,,N.A.,Sheet1,313
+ZnSb,0.1 M KOH,-1.0,,N.A.,Sheet1,312
+ZnSb,0.1 M KOH,-0.9,,N.A.,Sheet1,311
+ZnSb,0.1 M KOH,-0.8,,N.A.,Sheet1,310
+ZnSb,0.1 M KOH,-0.7,,N.A.,Sheet1,309
+ZnSb,0.1 M KOH,-0.6,,N.A.,Sheet1,308
+ZnSb,0.5 M KOH,-2.3,,N.A.,Sheet1,343
+ZnSb,0.5 M KOH,-2.2,,N.A.,Sheet1,342
+ZnSb,0.5 M KOH,-2.1,,N.A.,Sheet1,341
+ZnSb,0.5 M KOH,-2.0,,N.A.,Sheet1,340
+ZnSb,0.5 M KOH,-1.9,,N.A.,Sheet1,339
+ZnSb,0.5 M KOH,-1.8,,N.A.,Sheet1,338
+ZnSb,0.5 M KOH,-1.7,,N.A.,Sheet1,337
+ZnSb,0.5 M KOH,-1.6,,N.A.,Sheet1,336
+ZnSb,0.5 M KOH,-1.5,,N.A.,Sheet1,335
+ZnSb,0.5 M KOH,-1.4,,N.A.,Sheet1,334
+ZnSb,0.5 M KOH,-1.3,,N.A.,Sheet1,333
+ZnSb,0.5 M KOH,-1.2,,N.A.,Sheet1,332
+ZnSb,0.5 M KOH,-1.1,,N.A.,Sheet1,331
+ZnSb,0.5 M KOH,-1.0,,N.A.,Sheet1,330
+ZnSb,0.5 M KOH,-0.9,,N.A.,Sheet1,329
+ZnSb,0.5 M KOH,-0.8,,N.A.,Sheet1,328
+ZnSb,0.5 M KOH,-0.7,,N.A.,Sheet1,327
+ZnSb,0.5 M KOH,-0.6,,N.A.,Sheet1,326
+ZnSb,1.0 M KOH,-2.3,,N.A.,Sheet1,361
+ZnSb,1.0 M KOH,-2.2,,N.A.,Sheet1,360
+ZnSb,1.0 M KOH,-2.1,,N.A.,Sheet1,359
+ZnSb,1.0 M KOH,-2.0,,N.A.,Sheet1,358
+ZnSb,1.0 M KOH,-1.9,,N.A.,Sheet1,357
+ZnSb,1.0 M KOH,-1.8,,N.A.,Sheet1,356
+ZnSb,1.0 M KOH,-1.7,,N.A.,Sheet1,355
+ZnSb,1.0 M KOH,-1.6,,N.A.,Sheet1,354
+ZnSb,1.0 M KOH,-1.5,,N.A.,Sheet1,353
+ZnSb,1.0 M KOH,-1.4,,N.A.,Sheet1,352
+ZnSb,1.0 M KOH,-1.3,,N.A.,Sheet1,351
+ZnSb,1.0 M KOH,-1.2,,N.A.,Sheet1,350
+ZnSb,1.0 M KOH,-1.1,,N.A.,Sheet1,349
+ZnSb,1.0 M KOH,-1.0,,N.A.,Sheet1,348
+ZnSb,1.0 M KOH,-0.9,,N.A.,Sheet1,347
+ZnSb,1.0 M KOH,-0.8,,N.A.,Sheet1,346
+ZnSb,1.0 M KOH,-0.7,,N.A.,Sheet1,345
+ZnSb,1.0 M KOH,-0.6,,N.A.,Sheet1,344

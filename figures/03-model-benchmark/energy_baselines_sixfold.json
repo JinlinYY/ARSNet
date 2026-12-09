@@ -1,0 +1,442 @@
+{
+  "ridge": {
+    "completed_folds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "metrics": {
+      "total_or_restored_energy_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.2128911526591328,
+        "sample_sd_eV": 1.0941598389943619,
+        "pooled_n": 22379,
+        "pooled_mae_eV": 1.214877988375601
+      },
+      "endpoint_DFT_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.1663183185466532,
+        "sample_sd_eV": 0.9037472869540711,
+        "pooled_n": 119,
+        "pooled_mae_eV": 1.1522977296647021
+      },
+      "endpoint_predicted_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.0295124610032578,
+        "sample_sd_eV": 0.833782424288532,
+        "pooled_n": 119,
+        "pooled_mae_eV": 1.0053250563730534
+      },
+      "CO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.508196953589196,
+        "sample_sd_eV": 0.2969871275662467,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.5880659077794375
+      },
+      "CHO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.7349840928002661,
+        "sample_sd_eV": 0.5063871794616184,
+        "pooled_n": 15,
+        "pooled_mae_eV": 0.6954022317076257
+      },
+      "CO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.5923294502512255,
+        "sample_sd_eV": 0.3108625211001631,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.5123185189069112
+      },
+      "CHO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.6426214226556665,
+        "sample_sd_eV": 0.3579365024288101,
+        "pooled_n": 12,
+        "pooled_mae_eV": 0.5701962876830832
+      }
+    }
+  },
+  "painn": {
+    "completed_folds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "metrics": {
+      "total_or_restored_energy_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.5886294523996412,
+        "sample_sd_eV": 0.2187093551521265,
+        "pooled_n": 22379,
+        "pooled_mae_eV": 0.5875445519388842
+      },
+      "endpoint_DFT_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.6330922826609897,
+        "sample_sd_eV": 0.20682204131993856,
+        "pooled_n": 119,
+        "pooled_mae_eV": 0.6093839534217437
+      },
+      "endpoint_predicted_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.5305572776970449,
+        "sample_sd_eV": 0.185813434010427,
+        "pooled_n": 119,
+        "pooled_mae_eV": 0.5135057748593934
+      },
+      "CO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.24605833154050474,
+        "sample_sd_eV": 0.15622354781101655,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.28620772324309307
+      },
+      "CHO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.5725121724233335,
+        "sample_sd_eV": 0.22040260582738877,
+        "pooled_n": 15,
+        "pooled_mae_eV": 0.5379981513830653
+      },
+      "CO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.8062281956625511,
+        "sample_sd_eV": 0.3451474266935723,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.8078568330475928
+      },
+      "CHO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.4426801643094562,
+        "sample_sd_eV": 0.17888010691086528,
+        "pooled_n": 12,
+        "pooled_mae_eV": 0.42489956165868864
+      }
+    }
+  },
+  "gemnet_oc": {
+    "completed_folds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "metrics": {
+      "total_or_restored_energy_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.285936256978449,
+        "sample_sd_eV": 0.07618567257083725,
+        "pooled_n": 22379,
+        "pooled_mae_eV": 1.2866290195859933
+      },
+      "endpoint_DFT_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.1637791587845125,
+        "sample_sd_eV": 0.029916449964780704,
+        "pooled_n": 119,
+        "pooled_mae_eV": 1.1639213479922275
+      },
+      "endpoint_predicted_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.9169568147235565,
+        "sample_sd_eV": 0.028493158596493033,
+        "pooled_n": 119,
+        "pooled_mae_eV": 1.917325301636638
+      },
+      "CO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.7392431449349736,
+        "sample_sd_eV": 0.061193859832937327,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.740799314140121
+      },
+      "CHO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.6031780700496717,
+        "sample_sd_eV": 0.08822584910149416,
+        "pooled_n": 15,
+        "pooled_mae_eV": 0.5938303784036199
+      },
+      "CO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.18118302046619267,
+        "sample_sd_eV": 0.06180095293585387,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.18526186062752892
+      },
+      "CHO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.14008234589355972,
+        "sample_sd_eV": 0.06151515135434002,
+        "pooled_n": 12,
+        "pooled_mae_eV": 0.1350155360802058
+      }
+    }
+  },
+  "gemnet_oc_last_layer": {
+    "completed_folds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "metrics": {
+      "total_or_restored_energy_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.5290367801670381,
+        "sample_sd_eV": 0.19050000776083897,
+        "pooled_n": 22379,
+        "pooled_mae_eV": 0.5263641934856519
+      },
+      "endpoint_DFT_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.47622350401859553,
+        "sample_sd_eV": 0.19890393911892648,
+        "pooled_n": 119,
+        "pooled_mae_eV": 0.4557245129040062
+      },
+      "endpoint_predicted_clean_MAE_eV": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 1.113259475880947,
+        "sample_sd_eV": 0.2188201858111387,
+        "pooled_n": 119,
+        "pooled_mae_eV": 1.093169226922378
+      },
+      "CO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.8333569802753189,
+        "sample_sd_eV": 0.27829925124365085,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.8437373425415604
+      },
+      "CHO_coadsorption": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.9942532798843489,
+        "sample_sd_eV": 0.17336807809141905,
+        "pooled_n": 15,
+        "pooled_mae_eV": 0.9811559576000358
+      },
+      "CO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.271845446210698,
+        "sample_sd_eV": 0.06091467433811925,
+        "pooled_n": 16,
+        "pooled_mae_eV": 0.27532405168125074
+      },
+      "CHO_coupling": {
+        "folds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "mean_eV": 0.26630442453302394,
+        "sample_sd_eV": 0.10631413718501716,
+        "pooled_n": 12,
+        "pooled_mae_eV": 0.2583056953568601
+      }
+    }
+  }
+}

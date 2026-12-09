@@ -1,5 +1,7 @@
 # Paper results
 
+Browse the [figure directories](../figures/) for the paper images, plotting data, and scripts in the repository.
+
 This index follows Sections 2.1–2.6 and Figures 1–6 of *Atom-aligned reaction-state learning for formamide electrocatalyst screening*. The previews below are taken from the figures in the December 8 manuscript. Download the [results data archive](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-results-data.zip) and extract it at the repository root to install the plotting inputs under `results/`. The [dataset guide](../data/README.md) and [model guide](../models/README.md) cover structures, training labels, and checkpoints.
 
 | Section | Result | Code and source data |
@@ -16,41 +18,41 @@ The public archive supplies selected figure inputs and derived numerical results
 <details>
 <summary>Figure 1. Dataset construction and coverage</summary>
 
-![Dataset construction and coverage](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/figure-1.png)
+![Dataset construction and coverage](../figures/01-dataset-coverage/figure.png)
 
 </details>
 
 <details>
 <summary>Figure 2. ARSNet architecture</summary>
 
-![ARSNet architecture](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/figure-2.png)
+![ARSNet architecture](../figures/02-arsnet-architecture/figure.png)
 
 </details>
 
 <details>
 <summary>Figure 3. Energy and force benchmark</summary>
 
-![Energy and force benchmark](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/figure-3.png)
+![Energy and force benchmark](../figures/03-model-benchmark/figure.png)
 
 </details>
 
 <details>
 <summary>Figure 4. Local atomic contributions</summary>
 
-![Local atomic contributions](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/figure-4.png)
+![Local atomic contributions](../figures/04-local-attribution/figure.png)
 
 </details>
 
 <details>
 <summary>Figure 5. Local structural factors in C–N coupling</summary>
 
-![Local structural factors in C–N coupling](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/figure-5.png)
+![Local structural factors in C–N coupling](../figures/05-cn-coupling/figure.png)
 
 </details>
 
 <details>
 <summary>Figure 6. Catalyst screening and experimental validation</summary>
 
-![Catalyst screening and experimental validation](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/figure-6.png)
+![Catalyst screening and experimental validation](../figures/06-experimental-screening/figure.png)
 
 </details>

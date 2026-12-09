@@ -11,7 +11,8 @@ ARSNet predicts the energies and atomic forces of surface structures. It uses ro
 | [`models/`](models/) | Trained checkpoint downloads and pretrained backbone locations |
 | [`src/`](src/) | ARSNet, backbone adapters, and cross-validation training |
 | [`experiments/`](experiments/) | Baseline evaluation and experimental screening scripts |
-| [`results/`](results/) | Paper figures, figure source data, and six-fold metrics |
+| [igures/](figures/) | Paper images, plotting data, and per-figure instructions |
+| [esults/](results/) | Results by paper section and six-fold metrics |
 
 Start with the [DFT dataset guide](data/README.md) or the [model weights guide](models/README.md). Both link to the versioned assets in [Release v1.0.0](https://github.com/JinlinYY/ARSNet/releases/tag/v1.0.0).
 
