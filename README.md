@@ -18,7 +18,7 @@ ARSNet combines three operations:
 2. **Atom-aligned state comparisons** track changes in the features and local geometries of matched atoms across reaction endpoints.
 3. **Stoichiometrically balanced supervision** constrains coadsorption and C–N coupling energy differences during training. A trained model can evaluate each endpoint structure independently.
 
-ARSNet supports EquiformerV2 and DPA backbones. The benchmark uses six composition-grouped folds, keeping facets, states, and trajectory frames from the same composition family together. This evaluates transfer to held-out compositions.
+The paper uses EquiformerV2 as the ARSNet backbone. The benchmark uses six composition-grouped folds, keeping facets, states, and trajectory frames from the same composition family together. This evaluates transfer to held-out compositions.
 
 ## Surface reaction pathways
 
@@ -41,7 +41,6 @@ See [Methods](docs/METHODS.md#balanced-reaction-relations) for the energy expres
 |---|---|---|
 | DFT dataset | [Dataset ZIP](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-DFT-dataset.zip) | Train or evaluate on the DFT configurations. The archive includes the matching six-fold plan. |
 | EquiformerV2–ARSNet | [Checkpoint ZIP](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-EquiformerV2-weights.zip) | Six trained checkpoints used for the EquiformerV2–ARSNet benchmark column. |
-| DPA–ARSNet | [Checkpoint ZIP](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-dpa-CV-weights.zip) | Six trained checkpoints used for the DPA–ARSNet benchmark column. |
 | Results source data | [Results ZIP](https://github.com/JinlinYY/ARSNet/releases/download/v1.0.0/ARSNet-results-data.zip) | Selected benchmark, attribution, matched-DFT, and screening results. |
 | Publication figures | [Figure downloads](figures/README.md) | Figures 1–6 in PNG, SVG, and PDF, with per-figure source data and scripts. |
 
@@ -60,13 +59,12 @@ unzip /path/to/ARSNet-DFT-dataset.zip -d .
 export PYTHONPATH="$PWD/src"
 ```
 
-Training requires NumPy, ASE, and CUDA-enabled PyTorch. Use a FairChem environment compatible with the EquiformerV2 foundation checkpoint or a DeePMD environment compatible with the DPA checkpoint. Obtain the upstream pretrained weights before training. The released ARSNet checkpoints are the outputs of fine-tuning.
+Training requires NumPy, ASE, and CUDA-enabled PyTorch. Use a FairChem environment compatible with the EquiformerV2 foundation checkpoint. Obtain the upstream pretrained weights before training. The released EquiformerV2–ARSNet checkpoints are the outputs of fine-tuning.
 
 | Environment variable | Purpose |
 |---|---|
 | `CV_DATASET` | Override the extracted training dataset directory. |
 | `CV_EQ_CHECKPOINT` | Specify the original EquiformerV2 checkpoint. |
-| `CV_DPA_CHECKPOINT` | Specify the original DPA checkpoint. |
 | `CV_CAMPAIGN` | Override the evaluation-plan and run-output directory. Supply the matching fold files when using a custom directory. |
 
 ### Train one fold
@@ -75,7 +73,7 @@ Training requires NumPy, ASE, and CUDA-enabled PyTorch. Use a FairChem environme
 python -m cv_training.experiment --backbone equiformer --mode improved --fold 1
 ```
 
-Use `--fold` 1–6 to select the held-out fold, `--backbone dpa` for the DPA variant, and `--mode plain` for conventional partial fine-tuning. Add `--smoke` to exercise a short training path once the dataset, backbone, and CUDA environment are available. The full run selects its checkpoint on the validation subset and writes `best_test.json` with the held-out metrics. With the default paths and seed, the command above writes to `results/cross_validation/fold_01/equiformer_improved_seed101/`.
+Use `--fold` 1–6 to select the held-out fold and `--mode plain` for conventional partial fine-tuning of EquiformerV2. Add `--smoke` to exercise a short training path once the dataset, backbone, and CUDA environment are available. The full run selects its checkpoint on the validation subset and writes `best_test.json` with the held-out metrics. With the default paths and seed, the command above writes to `results/cross_validation/fold_01/equiformer_improved_seed101/`.
 
 The [benchmark protocol](docs/BASELINE_COMPARISON.md) defines the energy references, free-force component masks, baseline settings, and six-fold aggregation. The [baseline runner](experiments/scripts/run_energy_baselines.py) implements Ridge, PaiNN, and GemNet-OC comparisons.
 
@@ -83,12 +81,12 @@ The [benchmark protocol](docs/BASELINE_COMPARISON.md) defines the energy referen
 
 The table reports the mean test MAE ± sample standard deviation across six folds. Each score uses the fold-specific trained checkpoint.
 
-| Metric | DPA–ARSNet | EquiformerV2–ARSNet |
-|---|---:|---:|
-| Total energy (eV) | 6.244 ± 5.055 | 0.054 ± 0.006 |
-| Atomic force (eV/Å) | 0.046 ± 0.013 | 0.015 ± 0.002 |
-| Endpoint adsorption energy, DFT clean-surface reference (eV) | 6.233 ± 5.030 | 0.043 ± 0.010 |
-| Endpoint adsorption energy, predicted clean-surface reference (eV) | 0.313 ± 0.172 | 0.328 ± 0.055 |
+| Metric | EquiformerV2–ARSNet |
+|---|---:|
+| Total energy (eV) | 0.054 ± 0.006 |
+| Atomic force (eV/Å) | 0.015 ± 0.002 |
+| Endpoint adsorption energy, DFT clean-surface reference (eV) | 0.043 ± 0.010 |
+| Endpoint adsorption energy, predicted clean-surface reference (eV) | 0.328 ± 0.055 |
 
 See the [full benchmark](figures/03-model-benchmark/README.md) for pretrained and partially fine-tuned backbones and additional baselines. [Fold-level metrics](results/cross_validation/backbone_fold_metrics.json) are available in the repository.
 
