@@ -1,0 +1,54 @@
+{
+  "protocol": {
+    "version": 1,
+    "training": false,
+    "DFT_submission": false,
+    "source": "current successful-segments dataset; no failed trajectories",
+    "source_max_free_force_eV_A": 0.3,
+    "max_frames_per_segment": 12,
+    "state_population": [
+      "CO_NH2",
+      "CHO_NH2"
+    ],
+    "minimum_CN_A": 2.5,
+    "initial_N_metal_max_A": 2.6,
+    "minimum_horizontal_CN_A": 1.0,
+    "lift_heights_A": [
+      0.15,
+      0.3
+    ],
+    "minimum_contact_ratio": 0.65,
+    "release_minimum_weighted_coordination": 0.15,
+    "maximum_control_coordination_change_fraction": 0.5,
+    "geometry": "NH2 rigid rotation about C; C-N length, C/O/slab positions and intrafragment bonds fixed",
+    "control": "two opposite rotations about surface normal through C; same N displacement magnitude and unchanged N height",
+    "target": "P(delta)=E(lift_delta)-mean(E(yaw_plus_delta),E(yaw_minus_delta))",
+    "hypothesis": "selective N-contact weakening has a positive energy penalty relative to matched lateral motion",
+    "ML_support_rule": "at delta=0.30 A, >=70% of eligible surface-route segment-median penalties >0.05 eV, >=8 surfaces and >=12 surface-routes; otherwise mixed or unavailable",
+    "DFT_support_rule": "both representative primary penalties >0.05 eV and same sign as ML; numerical precision remains qualified until convergence checks",
+    "DFT_representatives": [
+      [
+        "Ni3Zn_100",
+        "CO_NH2"
+      ],
+      [
+        "AlNi3_110",
+        "CHO_NH2"
+      ]
+    ],
+    "independent_count": "one hypothesis family; not one mechanism per frame, metal or plot",
+    "limitation": "rigid NH2 rotation changes orientation and lateral geometry; not an isolated bond energy or a barrier"
+  },
+  "protocol_hash": "7b81025e1f903a791f095cbf564b134d414be5356e4ddb934d552e2ce1bece68",
+  "dataset_hash": "d0c5cf2b7c370dec8ffaeb5e3a7a03e30bc99ecdd04b8175362e9fbf361ec1c2",
+  "original_coadsorbate_frames": 8199,
+  "low_force_unflagged_frames": 4554,
+  "sampled_frames": 664,
+  "geometric_cases": 664,
+  "surfaces": 19,
+  "segments": 58,
+  "primary_eligible": 498,
+  "source_code_sha256": "00104dca2a8e9f2bf0062d3f6c8fd863db8a25346ade8159a8ed00e627b76f29",
+  "created_before_inference": true,
+  "exclusion_counts": {}
+}

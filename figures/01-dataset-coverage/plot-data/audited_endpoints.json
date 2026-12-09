@@ -1,0 +1,2410 @@
+[
+  {
+    "surface": "AlCo_111",
+    "state": "clean",
+    "static_energy_eV": -263.18796124,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "CO",
+    "static_energy_eV": -279.02594322,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.3519819799999944,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "CHO",
+    "static_energy_eV": -283.9986067,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.8476454599999883,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "NH2",
+    "static_energy_eV": -280.58133528,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.356374040000027,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "CO_NH2",
+    "static_energy_eV": -296.30741689,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.596455650000017,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "CHO_NH2",
+    "static_energy_eV": -299.67749442,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.4895331800000235,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "CONH2",
+    "static_energy_eV": -295.30327771,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.592316469999979,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlCo_111",
+    "state": "HCONH2",
+    "static_energy_eV": -299.93465855,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.746697310000002,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "clean",
+    "static_energy_eV": -318.71911778,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "CO",
+    "static_energy_eV": -334.18952284,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.984405060000018,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "CHO",
+    "static_energy_eV": -338.64655517,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.9644373900000218,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "NH2",
+    "static_energy_eV": -334.87424333,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.1181255500000375,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "CO_NH2",
+    "static_energy_eV": -350.23460196,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.9924841800000408,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "CHO_NH2",
+    "static_energy_eV": -353.18599762,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.466879840000047,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "CONH2",
+    "static_energy_eV": -350.28709805,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.0449802700000177,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AlNi3_110",
+    "state": "HCONH2",
+    "static_energy_eV": -355.09986206,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.3807442800000445,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "clean",
+    "static_energy_eV": -104.48874241,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "CO",
+    "static_energy_eV": -120.08704711,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.1123046999999993,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "CHO",
+    "static_energy_eV": -123.33626904,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.8845266300000034,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "NH2",
+    "static_energy_eV": -119.4166829,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": 0.10905951000000158,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -135.14573569,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.1339932800000057,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -140.2276246,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "adsorbate_connectivity_changed"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "CONH2",
+    "static_energy_eV": -136.3930509,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.381308489999988,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Au_100",
+    "state": "HCONH2",
+    "static_energy_eV": -140.59981754,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "clean",
+    "static_energy_eV": -109.51013778,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "CO",
+    "static_energy_eV": -124.81279228,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.8166545000000021,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "CHO",
+    "static_energy_eV": -128.46774479,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.9946070100000171,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "NH2",
+    "static_energy_eV": -125.56745803,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.0203202500000046,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "CO_NH2",
+    "static_energy_eV": -140.93717714,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.9040393599999916,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "CHO_NH2",
+    "static_energy_eV": -144.60818593,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.098048149999997,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "CONH2",
+    "static_energy_eV": -141.61786225,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.5847244700000047,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "AuGa2_111",
+    "state": "HCONH2",
+    "static_energy_eV": -145.66091082,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.1507730400000042,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "clean",
+    "static_energy_eV": -434.86444824,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "CO",
+    "static_energy_eV": -451.91072777,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.560279529999992,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "CHO",
+    "static_energy_eV": -455.25669247,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.429244230000016,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "NH2",
+    "static_energy_eV": -451.91248722,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.011038980000002,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -469.31029543,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -4.922847189999992,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -473.51814106,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "adsorbate_connectivity_changed"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "CONH2",
+    "static_energy_eV": -467.51402541,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.126577169999983,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Co3Ti_100",
+    "state": "HCONH2",
+    "static_energy_eV": -471.41110727,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.5466590300000007,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "clean",
+    "static_energy_eV": -244.1396535,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "CO",
+    "static_energy_eV": -261.33506134,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.7094078399999724,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "CHO",
+    "static_energy_eV": -263.75045515,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.647801649999984,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "NH2",
+    "static_energy_eV": -260.17237835,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.9957248499999665,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "CO_NH2",
+    "static_energy_eV": -277.54803925,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.885385749999976,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "CHO_NH2",
+    "static_energy_eV": -280.00302646,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.8633729599999924,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "CONH2",
+    "static_energy_eV": -276.66613626,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.0034827599999616,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CoGa3_101",
+    "state": "HCONH2",
+    "static_energy_eV": -280.56632882,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.4266753200000153,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "clean",
+    "static_energy_eV": -228.55456716,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "CO",
+    "static_energy_eV": -244.31721317,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.2766460099999968,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "CHO",
+    "static_energy_eV": -247.53108506,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.0135179000000036,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "NH2",
+    "static_energy_eV": -243.99411024,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.40254307999999384,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -260.72283339,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.645266229999997,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -263.90696665,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.3523994900000105,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "CONH2",
+    "static_energy_eV": -260.34865121,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.271084050000006,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "state": "HCONH2",
+    "static_energy_eV": -264.65738827,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.102821110000008,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "clean",
+    "static_energy_eV": -116.92201713,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "CO",
+    "static_energy_eV": -132.83713769,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.4291205599999905,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "CHO",
+    "static_energy_eV": -135.69376309,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.8087459600000031,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "NH2",
+    "static_energy_eV": -132.49239557,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.5333784400000141,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -148.19053306,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.7455159300000034,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -152.05852312,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.136505989999989,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "CONH2",
+    "static_energy_eV": -149.1356144,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.690597270000005,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "state": "HCONH2",
+    "static_energy_eV": -153.03951891,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.117501779999998,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "clean",
+    "static_energy_eV": -119.01672239,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "CO",
+    "static_energy_eV": -134.8598448,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.3571224099999917,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "CHO",
+    "static_energy_eV": -137.68641757,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.7066951800000041,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "NH2",
+    "static_energy_eV": -134.44855942,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.39483703000001213,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "CO_NH2",
+    "static_energy_eV": -150.26104456,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.7213221699999863,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "CHO_NH2",
+    "static_energy_eV": -153.71924475,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.7025223600000032,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "CONH2",
+    "static_energy_eV": -151.01522782,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.4755054300000054,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "state": "HCONH2",
+    "static_energy_eV": -155.15048503,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "clean",
+    "static_energy_eV": -198.26465324,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "CO",
+    "static_energy_eV": -214.22777629,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.4771230500000065,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "CHO",
+    "static_energy_eV": -217.7058446,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.4781913600000038,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "NH2",
+    "static_energy_eV": -213.52483227,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.22317902999999006,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "CO_NH2",
+    "static_energy_eV": -229.4447003,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.6570470599999894,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "CHO_NH2",
+    "static_energy_eV": -232.46042468,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.1957714399999873,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "CONH2",
+    "static_energy_eV": -230.19882182,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.411168580000002,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "CuPd_110",
+    "state": "HCONH2",
+    "static_energy_eV": -234.39343308,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.128779839999993,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "clean",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "CO",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "OPT_geometry_not_converged",
+      "OPT_final_SCF_not_converged",
+      "OPT_force_above_threshold",
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "CHO",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "OPT_geometry_not_converged",
+      "OPT_final_SCF_not_converged",
+      "OPT_force_above_threshold",
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "NH2",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "CO_NH2",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "OPT_geometry_not_converged",
+      "OPT_final_SCF_not_converged",
+      "OPT_force_above_threshold",
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "CHO_NH2",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "OPT_geometry_not_converged",
+      "OPT_final_SCF_not_converged",
+      "OPT_force_above_threshold",
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "CONH2",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "OPT_geometry_not_converged",
+      "OPT_final_SCF_not_converged",
+      "OPT_force_above_threshold",
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "FePd3_111",
+    "state": "HCONH2",
+    "static_energy_eV": null,
+    "adsorbate_composition": {},
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [
+      "OPT_geometry_not_converged",
+      "OPT_final_SCF_not_converged",
+      "OPT_force_above_threshold",
+      "STATIC_output_missing"
+    ],
+    "geometry_reasons": [],
+    "pair_reasons": [
+      "invalid_clean_reference"
+    ]
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "clean",
+    "static_energy_eV": -534.4615246,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "CO",
+    "static_energy_eV": -549.82778533,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "CHO",
+    "static_energy_eV": -554.61054395,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.1860193500000022,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "NH2",
+    "static_energy_eV": -551.09600277,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.5974781700000804,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -566.55410921,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -572.18794926,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -4.726424660000021,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "CONH2",
+    "static_energy_eV": -566.68399826,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.6994736599999882,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaMo3_100",
+    "state": "HCONH2",
+    "static_energy_eV": -570.56848304,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "clean",
+    "static_energy_eV": -223.555739,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "CO",
+    "static_energy_eV": -238.92052549,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "CHO",
+    "static_energy_eV": -242.70526837,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.1865293700000095,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "NH2",
+    "static_energy_eV": -240.060431,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.4676920000000067,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "CO_NH2",
+    "static_energy_eV": -255.07525237,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "CHO_NH2",
+    "static_energy_eV": -258.41348672,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.8577477199999919,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "CONH2",
+    "static_energy_eV": -255.59162863,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.5128896300000108,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPd3_111",
+    "state": "HCONH2",
+    "static_energy_eV": -259.88851276,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.3327737600000376,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "clean",
+    "static_energy_eV": -370.85553142,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "CO",
+    "static_energy_eV": -387.69269981,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.351168390000044,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "CHO",
+    "static_energy_eV": -390.65443616,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.8359047400000108,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "NH2",
+    "static_energy_eV": -387.45506738,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.5625359600000266,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -404.33758471,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.959053290000007,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -407.30735626,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.451824840000029,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "CONH2",
+    "static_energy_eV": -403.51399965,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.1354682300000363,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "GaPt3_100",
+    "state": "HCONH2",
+    "static_energy_eV": -407.14707704,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.291545620000022,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "clean",
+    "static_energy_eV": -181.19398757,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "CO",
+    "static_energy_eV": -196.54608701,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "CHO",
+    "static_energy_eV": -200.11356421,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.9565766400000015,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "NH2",
+    "static_energy_eV": -196.54616281,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.3151752400000092,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "CO_NH2",
+    "static_energy_eV": -211.88424723,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "CHO_NH2",
+    "static_energy_eV": -214.89293232,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.6989447500000097,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "CONH2",
+    "static_energy_eV": -212.7152783,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.9982907300000008,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "InNi_110",
+    "state": "HCONH2",
+    "static_energy_eV": -217.31606187,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "fragment_detached_distance_gt_3A"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "clean",
+    "static_energy_eV": -382.10787715,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "CO",
+    "static_energy_eV": -399.7124456,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.118568450000044,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "CHO",
+    "static_energy_eV": -403.22161143,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.150734280000016,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "NH2",
+    "static_energy_eV": -399.37392039,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.2290432400000455,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "CO_NH2",
+    "static_energy_eV": -417.48919581,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -5.85831866000003,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "CHO_NH2",
+    "static_energy_eV": -421.56397322,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "adsorbate_connectivity_changed"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "CONH2",
+    "static_energy_eV": -415.63580812,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -4.004930969999997,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "state": "HCONH2",
+    "static_energy_eV": -418.89292154,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.785044389999996,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "clean",
+    "static_energy_eV": -613.44371763,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "CO",
+    "static_energy_eV": -630.10637427,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.1766566399999085,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "CHO",
+    "static_energy_eV": -633.46679179,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.0600741599999637,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "NH2",
+    "static_energy_eV": -629.39272909,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.9120114599999525,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -646.88162343,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.91490579999995,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -650.5694931,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": false,
+    "eads_OC20_reference_eV": null,
+    "calculation_reasons": [],
+    "geometry_reasons": [
+      "adsorbate_connectivity_changed"
+    ],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "CONH2",
+    "static_energy_eV": -645.99369799,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.0269803599999463,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "state": "HCONH2",
+    "static_energy_eV": -649.94044141,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.496723779999911,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "clean",
+    "static_energy_eV": -310.35912102,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "CO",
+    "static_energy_eV": -326.89090967,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.0457886500000093,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "CHO",
+    "static_energy_eV": -329.55331856,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.2311975400000037,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "NH2",
+    "static_energy_eV": -326.41513692,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.019015900000035,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "CO_NH2",
+    "static_energy_eV": -342.45076849,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.568647469999995,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "CHO_NH2",
+    "static_energy_eV": -345.29057199,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.9314509700000144,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "CONH2",
+    "static_energy_eV": -342.53242218,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.6503011600000477,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "state": "HCONH2",
+    "static_energy_eV": -346.64680401,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.2876829900000075,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "clean",
+    "static_energy_eV": -290.59025186,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "CO",
+    "static_energy_eV": -307.36597822,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.289726359999964,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "CHO",
+    "static_energy_eV": -309.84400413,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.290752269999949,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "NH2",
+    "static_energy_eV": -306.29373838,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -0.6664865199999568,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "CO_NH2",
+    "static_energy_eV": -323.09125931,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.9780074499999714,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "CHO_NH2",
+    "static_energy_eV": -325.57099366,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.9807417999999757,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "CONH2",
+    "static_energy_eV": -322.76535773,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.6521058699999784,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "state": "HCONH2",
+    "static_energy_eV": -326.88438993,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.294138069999974,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "clean",
+    "static_energy_eV": -363.9948954,
+    "adsorbate_composition": {},
+    "valid": true,
+    "eads_OC20_reference_eV": 0.0,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "CO",
+    "static_energy_eV": -380.9252681,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -2.4443726999999633,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "CHO",
+    "static_energy_eV": -383.71561039,
+    "adsorbate_composition": {
+      "C": 1,
+      "H": 1,
+      "O": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.7577149899999753,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "NH2",
+    "static_energy_eV": -380.32553636,
+    "adsorbate_composition": {
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -1.2936409599999834,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "CO_NH2",
+    "static_energy_eV": -396.642105,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.1242095999999933,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "CHO_NH2",
+    "static_energy_eV": -400.10956425,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "H": 3,
+      "N": 1
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.114668849999987,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "CONH2",
+    "static_energy_eV": -396.79713584,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 2
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.279240439999988,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  },
+  {
+    "surface": "Rh_111",
+    "state": "HCONH2",
+    "static_energy_eV": -400.206177,
+    "adsorbate_composition": {
+      "C": 1,
+      "O": 1,
+      "N": 1,
+      "H": 3
+    },
+    "valid": true,
+    "eads_OC20_reference_eV": -3.2112816000000066,
+    "calculation_reasons": [],
+    "geometry_reasons": [],
+    "pair_reasons": []
+  }
+]

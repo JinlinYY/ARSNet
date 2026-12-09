@@ -1,0 +1,642 @@
+[
+  {
+    "surface": "AlCo_111",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.7083560200000214,
+      -3.596455650000017,
+      -2.592316469999979,
+      -3.746697310000002
+    ],
+    "complete": true
+  },
+  {
+    "surface": "AlNi3_110",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.1025306100000556,
+      -1.9924841800000408,
+      -2.0449802700000177,
+      -3.3807442800000445
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Au_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.0032451899999977,
+      -1.1339932800000057,
+      -2.381308489999988,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "AuGa2_111",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.8369747500000067,
+      -1.9040393599999916,
+      -2.5847244700000047,
+      -3.1507730400000042
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Co3Ti_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -4.571318509999994,
+      -4.922847189999992,
+      -3.126577169999983,
+      -3.5466590300000007
+    ],
+    "complete": true
+  },
+  {
+    "surface": "CoGa3_101",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.705132689999939,
+      -3.885385749999976,
+      -3.0034827599999616,
+      -3.4266753200000153
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.6791890899999906,
+      -2.645266229999997,
+      -2.271084050000006,
+      -3.102821110000008
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.9624990000000047,
+      -1.7455159300000034,
+      -2.690597270000005,
+      -3.117501779999998
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.7519594400000038,
+      -1.7213221699999863,
+      -2.4755054300000054,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "CuPd_110",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.7003020799999966,
+      -1.6570470599999894,
+      -2.411168580000002,
+      -3.128779839999993
+    ],
+    "complete": true
+  },
+  {
+    "surface": "FePd3_111",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "GaMo3_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      null,
+      null,
+      -2.6994736599999882,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "GaPd3_111",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      null,
+      null,
+      -2.5128896300000108,
+      -3.3327737600000376
+    ],
+    "complete": false
+  },
+  {
+    "surface": "GaPt3_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.9137043500000708,
+      -3.959053290000007,
+      -3.1354682300000363,
+      -3.291545620000022
+    ],
+    "complete": true
+  },
+  {
+    "surface": "InNi_110",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      null,
+      null,
+      -1.9982907300000008,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -5.34761169000009,
+      -5.85831866000003,
+      -4.004930969999997,
+      -3.785044389999996
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.088668099999861,
+      -3.91490579999995,
+      -3.0269803599999463,
+      -3.496723779999911
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.0648045500000443,
+      -2.568647469999995,
+      -2.6503011600000477,
+      -3.2876829900000075
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.9562128799999208,
+      -2.9780074499999714,
+      -2.6521058699999784,
+      -3.294138069999974
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Rh_111",
+    "route": "CO",
+    "states": [
+      "CO + NH2",
+      "CO_NH2",
+      "CONH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.7380136599999467,
+      -3.1242095999999933,
+      -3.279240439999988,
+      -3.2112816000000066
+    ],
+    "complete": true
+  },
+  {
+    "surface": "AlCo_111",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -5.204019500000015,
+      -3.4895331800000235,
+      -3.746697310000002
+    ],
+    "complete": true
+  },
+  {
+    "surface": "AlNi3_110",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.0825629400000594,
+      -1.466879840000047,
+      -3.3807442800000445
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Au_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -0.7754671200000018,
+      null,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "AuGa2_111",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.0149272600000216,
+      -2.098048149999997,
+      -3.1507730400000042
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Co3Ti_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -4.440283210000018,
+      null,
+      -3.5466590300000007
+    ],
+    "complete": false
+  },
+  {
+    "surface": "CoGa3_101",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.6435264999999504,
+      -2.8633729599999924,
+      -3.4266753200000153
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Cu3Ga_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.4160609799999975,
+      -2.3523994900000105,
+      -3.102821110000008
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Cu_fcc_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.3421244000000172,
+      -2.136505989999989,
+      -3.117501779999998
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Cu_fcc_111",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.1015322100000162,
+      -1.7025223600000032,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "CuPd_110",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.701370389999994,
+      -1.1957714399999873,
+      -3.128779839999993
+    ],
+    "complete": true
+  },
+  {
+    "surface": "FePd3_111",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      null,
+      null,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "GaMo3_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.7834975200000827,
+      -4.726424660000021,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "GaPd3_111",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.654221370000016,
+      -1.8577477199999919,
+      -3.3327737600000376
+    ],
+    "complete": true
+  },
+  {
+    "surface": "GaPt3_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.3984407000000374,
+      -3.451824840000029,
+      -3.291545620000022
+    ],
+    "complete": true
+  },
+  {
+    "surface": "InNi_110",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.2717518800000107,
+      -0.6989447500000097,
+      null
+    ],
+    "complete": false
+  },
+  {
+    "surface": "Mn2Ti_101",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -5.3797775200000615,
+      null,
+      -3.785044389999996
+    ],
+    "complete": false
+  },
+  {
+    "surface": "Mo3Pd_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.972085619999916,
+      null,
+      -3.496723779999911
+    ],
+    "complete": false
+  },
+  {
+    "surface": "Ni3Sn_hex_110",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -2.2502134400000386,
+      -1.9314509700000144,
+      -3.2876829900000075
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Ni3Zn_100",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -1.9572387899999057,
+      -1.9807417999999757,
+      -3.294138069999974
+    ],
+    "complete": true
+  },
+  {
+    "surface": "Rh_111",
+    "route": "CHO",
+    "states": [
+      "CHO + NH2",
+      "CHO_NH2",
+      "HCONH2"
+    ],
+    "E_ads_eV": [
+      -3.0513559499999587,
+      -3.114668849999987,
+      -3.2112816000000066
+    ],
+    "complete": true
+  }
+]

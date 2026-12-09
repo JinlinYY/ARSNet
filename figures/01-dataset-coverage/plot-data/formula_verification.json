@@ -1,0 +1,15 @@
+{
+  "reference_file": "[omitted source metadata]",
+  "reference_file_sha256": "65664b49579b5f825267ec54fc70dd00b56d9aebff496a6019112fd24ecc71b7",
+  "reference_values": {
+    "C": -7.282,
+    "H": -3.477,
+    "N": -8.083,
+    "O": -7.204
+  },
+  "valid_energies": 119,
+  "max_difference_from_previous_energy_table_eV": 0.0,
+  "origin_subtracted": false,
+  "raw_DFT_modified": false,
+  "formula_source": "[omitted source metadata]"
+}

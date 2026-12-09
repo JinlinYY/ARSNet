@@ -1,11 +1,9 @@
 # Figure 1. Dataset construction and coverage
 
-The [coverage counts](coverage.json) describe dataset occupancy by surface and reaction state. Run `python figures/01-dataset-coverage/plot_coverage.py` from the repository root to render the coverage heatmap. The [dataset-based plotting program](../../experiments/dataset/plot_coverage.py) derives coverage from the training archive.
+The current composite shows dataset construction, coverage and held-out composition groups, force distributions, and the CO and CHO endpoint energy comparisons.
 
-![Dataset construction and coverage](figure.png)
-
-## Download formats
+Extract the [DFT dataset](../../data/README.md) at the repository root, then run `python figures/01-dataset-coverage/code/plot_dataset_isolated_states.py`. The full rendering uses NumPy and Matplotlib. The audited endpoint energies and layout reference are in [plot-data](plot-data/). The original coverage heatmap remains available through [plot_coverage.py](plot_coverage.py).
 
 [PNG](figure.png) · [SVG](figure.svg) · [PDF](figure.pdf)
 
-The SVG and PDF embed the paper raster artwork at its original pixel dimensions.
+![Dataset construction and coverage](figure.png)

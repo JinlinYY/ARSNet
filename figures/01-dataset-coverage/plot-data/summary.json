@@ -1,0 +1,18 @@
+{
+  "source_audit": "[omitted source metadata]",
+  "numerically_valid_states": 152,
+  "valid_adsorption_labels": 119,
+  "geometry_flagged_adsorption_states": 14,
+  "complete_paths": {
+    "CO": 14,
+    "CHO": 12
+  },
+  "reference": {
+    "C": -7.282,
+    "H": -3.477,
+    "N": -8.083,
+    "O": -7.204
+  },
+  "reference_semantics": "Project CHON reservoir linear sum; not independently computed isolated molecules",
+  "origin_subtracted": false
+}

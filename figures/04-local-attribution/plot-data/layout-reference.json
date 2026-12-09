@@ -1,0 +1,2126 @@
+{
+  "page_mm": [
+    183.0,
+    208.0
+  ],
+  "output_files": {
+    "pdf": "[omitted source metadata]",
+    "svg": "[omitted source metadata]",
+    "png": "[omitted source metadata]"
+  },
+  "inputs": {
+    "attributions": {
+      "path": "[omitted source metadata]",
+      "sha256": "79a990b010ab161084e92e799721af49e6b80bd1b07256df742b6d59a7bbbbe8"
+    },
+    "statistics": {
+      "path": "[omitted source metadata]",
+      "sha256": "aa8bd57eea3224fd9832aeb922201cc9bd01b8de0db038ed0293a75508fa05c9"
+    }
+  },
+  "provenance": [
+    {
+      "fold": 2,
+      "mode": "improved",
+      "checkpoint": "[omitted source metadata]",
+      "checkpoint_sha256": "aac064e0ac81e41bc3874e713bbd24370ece7c1e0da97b0c051c5dcebbc820dd",
+      "source_signature": "7ec54a2ec61ab5a986487701877fe4400351ca5f4f3de26e4d611f495ba5fbf9",
+      "best_epoch": 1,
+      "dataset_hash": "d0c5cf2b7c370dec8ffaeb5e3a7a03e30bc99ecdd04b8175362e9fbf361ec1c2",
+      "split_hash": "8639cd53ee8a2b0c04e1f9be26d3af88691f1200d9051f012838c2bbdff8dd5e",
+      "parameters_unchanged": true,
+      "training": false,
+      "baseline_training_surfaces": [
+        "AlNi3_110",
+        "Co3Ti_100",
+        "Cu_fcc_100",
+        "GaPt3_100"
+      ]
+    },
+    {
+      "fold": 3,
+      "mode": "improved",
+      "checkpoint": "[omitted source metadata]",
+      "checkpoint_sha256": "d1ed532a9d05ed984e4e0023f126519b168990d269a279a30aca5ea8ed2f7ac8",
+      "source_signature": "7378e542381c76d3bd791b32e30aa4570c4cd1ac7ff26c751bf01b7a2ad3a512",
+      "best_epoch": 1,
+      "dataset_hash": "d0c5cf2b7c370dec8ffaeb5e3a7a03e30bc99ecdd04b8175362e9fbf361ec1c2",
+      "split_hash": "43635c42056af1672cb0a3ebdf06b213844a41541aa379d9be033854f7e9bb61",
+      "parameters_unchanged": true,
+      "training": false,
+      "baseline_training_surfaces": [
+        "AuGa2_111",
+        "CuPd_110",
+        "GaMo3_100",
+        "InNi_110"
+      ]
+    },
+    {
+      "fold": 5,
+      "mode": "improved",
+      "checkpoint": "[omitted source metadata]",
+      "checkpoint_sha256": "74fe93a99622a56711895f1b76d6c2667aaa3c051bad7fdcb9e2c250b88bd976",
+      "source_signature": "01343eab33fbb81b6b87596a4da665d8bf20d74d07282652a65ec8625148555b",
+      "best_epoch": 1,
+      "dataset_hash": "d0c5cf2b7c370dec8ffaeb5e3a7a03e30bc99ecdd04b8175362e9fbf361ec1c2",
+      "split_hash": "2cf1201071c3d01bef73db4edc18193f7e5e5ab877fdbecd5c788c458daf03ac",
+      "parameters_unchanged": true,
+      "training": false,
+      "baseline_training_surfaces": [
+        "AlCo_111",
+        "Au_100",
+        "CuPd_110",
+        "GaPd3_111"
+      ]
+    }
+  ],
+  "selection": "CuPd retained from user example; Ni3Zn and GaPt3 complete seven-state alloys previously used in interpretation; selected before supplemental attribution",
+  "structures": {
+    "structures": [
+      {
+        "surface": "CuPd_110",
+        "state": "CHO",
+        "shown_pairs": [
+          {
+            "pair": [
+              15,
+              34
+            ],
+            "pair_absolute_IG_eV": 0.00635308725759387
+          },
+          {
+            "pair": [
+              15,
+              26
+            ],
+            "pair_absolute_IG_eV": 0.006327120354399085
+          },
+          {
+            "pair": [
+              11,
+              34
+            ],
+            "pair_absolute_IG_eV": 0.006003188900649548
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "CuPd_110",
+        "state": "NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              26,
+              48
+            ],
+            "pair_absolute_IG_eV": 0.08407556539168581
+          },
+          {
+            "pair": [
+              26,
+              49
+            ],
+            "pair_absolute_IG_eV": 0.003852131456369534
+          },
+          {
+            "pair": [
+              26,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.003829370893072337
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "CuPd_110",
+        "state": "CO",
+        "shown_pairs": [
+          {
+            "pair": [
+              48,
+              49
+            ],
+            "pair_absolute_IG_eV": 0.01651460910215974
+          },
+          {
+            "pair": [
+              3,
+              48
+            ],
+            "pair_absolute_IG_eV": 7.778137296554632e-05
+          },
+          {
+            "pair": [
+              3,
+              49
+            ],
+            "pair_absolute_IG_eV": 3.0179559871612582e-05
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "CuPd_110",
+        "state": "CO_NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              3,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.03651392077154014
+          },
+          {
+            "pair": [
+              49,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.03267141088144854
+          },
+          {
+            "pair": [
+              7,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.02943052283808356
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "CuPd_110",
+        "state": "CHO_NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              3,
+              51
+            ],
+            "pair_absolute_IG_eV": 0.033345799456583336
+          },
+          {
+            "pair": [
+              7,
+              51
+            ],
+            "pair_absolute_IG_eV": 0.028736180585838156
+          },
+          {
+            "pair": [
+              50,
+              51
+            ],
+            "pair_absolute_IG_eV": 0.027239156188443303
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "CuPd_110",
+        "state": "CONH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              49,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.02056017576251179
+          },
+          {
+            "pair": [
+              19,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.01826812350191176
+          },
+          {
+            "pair": [
+              49,
+              51
+            ],
+            "pair_absolute_IG_eV": 0.015085897408425808
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "CuPd_110",
+        "state": "HCONH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              3,
+              50
+            ],
+            "pair_absolute_IG_eV": 0.02355273743160069
+          },
+          {
+            "pair": [
+              50,
+              53
+            ],
+            "pair_absolute_IG_eV": 0.02247291011735797
+          },
+          {
+            "pair": [
+              51,
+              53
+            ],
+            "pair_absolute_IG_eV": 0.014095279038883746
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.049999775798617,
+            13.039543658980344
+          ],
+          [
+            6.409377033656148,
+            21.569230623218473
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "CHO",
+        "shown_pairs": [
+          {
+            "pair": [
+              7,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.017675975570455194
+          },
+          {
+            "pair": [
+              21,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.01368855161126703
+          },
+          {
+            "pair": [
+              7,
+              21
+            ],
+            "pair_absolute_IG_eV": 0.008967245928943157
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              21,
+              72
+            ],
+            "pair_absolute_IG_eV": 0.04862496629357338
+          },
+          {
+            "pair": [
+              21,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.011933061934541911
+          },
+          {
+            "pair": [
+              21,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.011855151678901166
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "CO",
+        "shown_pairs": [
+          {
+            "pair": [
+              21,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.01390239573083818
+          },
+          {
+            "pair": [
+              72,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.01312906201928854
+          },
+          {
+            "pair": [
+              21,
+              72
+            ],
+            "pair_absolute_IG_eV": 0.004770758096128702
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "CO_NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              69,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.0588478846475482
+          },
+          {
+            "pair": [
+              72,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.04386993367734249
+          },
+          {
+            "pair": [
+              73,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.01722377707483247
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "CHO_NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              69,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.03841083776205778
+          },
+          {
+            "pair": [
+              7,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.018495374359190464
+          },
+          {
+            "pair": [
+              74,
+              76
+            ],
+            "pair_absolute_IG_eV": 0.01823289174353704
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "CONH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              73,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.026151629514060915
+          },
+          {
+            "pair": [
+              21,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.022419804241508245
+          },
+          {
+            "pair": [
+              73,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.015764269046485424
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "Ni3Zn_100",
+        "state": "HCONH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              74,
+              77
+            ],
+            "pair_absolute_IG_eV": 0.0218291002092883
+          },
+          {
+            "pair": [
+              39,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.018814189359545708
+          },
+          {
+            "pair": [
+              39,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.01716257000225596
+          }
+        ],
+        "geometry_limits": [
+          [
+            -1.033005327715724,
+            16.068831667128084
+          ],
+          [
+            5.961771905331811,
+            20.30168408924102
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "CHO",
+        "shown_pairs": [
+          {
+            "pair": [
+              72,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.017557074781507254
+          },
+          {
+            "pair": [
+              73,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.010440678801387548
+          },
+          {
+            "pair": [
+              72,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.00748522492358461
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              72,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.006620775704504922
+          },
+          {
+            "pair": [
+              72,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.006415568204829469
+          },
+          {
+            "pair": [
+              19,
+              72
+            ],
+            "pair_absolute_IG_eV": 0.005665201577357948
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "CO",
+        "shown_pairs": [
+          {
+            "pair": [
+              72,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.028010877780616283
+          },
+          {
+            "pair": [
+              19,
+              72
+            ],
+            "pair_absolute_IG_eV": 0.00026073588378494605
+          },
+          {
+            "pair": [
+              19,
+              73
+            ],
+            "pair_absolute_IG_eV": 0.00018902205920312554
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "CO_NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              72,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.04708702623611316
+          },
+          {
+            "pair": [
+              73,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.015189095167443156
+          },
+          {
+            "pair": [
+              73,
+              76
+            ],
+            "pair_absolute_IG_eV": 0.015080411511007696
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "CHO_NH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              73,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.04976745159365237
+          },
+          {
+            "pair": [
+              72,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.016353427316062152
+          },
+          {
+            "pair": [
+              73,
+              77
+            ],
+            "pair_absolute_IG_eV": 0.014735451462911442
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "CONH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              73,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.027792729571956443
+          },
+          {
+            "pair": [
+              73,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.01608368418601458
+          },
+          {
+            "pair": [
+              73,
+              76
+            ],
+            "pair_absolute_IG_eV": 0.014989021481596865
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      },
+      {
+        "surface": "GaPt3_100",
+        "state": "HCONH2",
+        "shown_pairs": [
+          {
+            "pair": [
+              73,
+              74
+            ],
+            "pair_absolute_IG_eV": 0.0308646559715271
+          },
+          {
+            "pair": [
+              73,
+              75
+            ],
+            "pair_absolute_IG_eV": 0.016055390355177224
+          },
+          {
+            "pair": [
+              73,
+              76
+            ],
+            "pair_absolute_IG_eV": 0.014052865968551487
+          }
+        ],
+        "geometry_limits": [
+          [
+            -0.7177837046567549,
+            16.728648569405667
+          ],
+          [
+            6.53646417951252,
+            21.78542446687821
+          ]
+        ]
+      }
+    ],
+    "node_max_eV": 1.2724401950836182,
+    "edge_max_eV": 0.08407556539168581,
+    "node_gamma": 0.22,
+    "edge_gamma": 0.32,
+    "element_encoding": "Outline only; sphere fill remains absolute node IG",
+    "element_colors": {
+      "Cu": "#AD792C",
+      "Pd": "#6D79A6",
+      "Ni": "#348069",
+      "Zn": "#9155A5",
+      "Ga": "#338EA4",
+      "Pt": "#747F8A",
+      "C": "#24272C",
+      "N": "#2454CD",
+      "O": "#C52C4A",
+      "H": "#B6BFC7"
+    },
+    "letters_inside_spheres": false,
+    "camera_preserved": true
+  },
+  "role_enrichment": [
+    {
+      "role": 0,
+      "family_values_log2": [
+        4.28271782874482,
+        3.786096723102569,
+        3.3462404134795056,
+        3.6822393934594597,
+        3.3725405626942337,
+        2.333660340825496,
+        3.2595182621428336,
+        2.4820567513612795,
+        2.3402811621928015,
+        3.1007497014478704,
+        4.50171028845961,
+        4.254859674570932,
+        3.154753034221979,
+        2.4239324120474675,
+        3.94104380947595,
+        3.818269382522175,
+        3.8229660778426435,
+        2.1430416091000604
+      ],
+      "summary": {
+        "mean": 3.3359265237606497,
+        "lo": 3.0049602280634398,
+        "hi": 3.6682072294205934,
+        "families": 18,
+        "records": 31
+      },
+      "geometric_mean_fold": 10.097501979558551
+    },
+    {
+      "role": 1,
+      "family_values_log2": [
+        2.0957015754904282,
+        2.726279246162491,
+        3.5318284471468626,
+        2.2974374400240904,
+        2.2645508070514264,
+        2.2788702266979546,
+        2.212868867486226,
+        3.4409714424802806,
+        3.2185922172390207,
+        2.9822235886202635,
+        1.386758386979069,
+        1.611389227713508,
+        2.156808308630834,
+        3.2819792300421096,
+        3.153908281656757,
+        1.8477685170765668,
+        2.755945623877125,
+        3.2602098416967937
+      ],
+      "summary": {
+        "mean": 2.5835606264484334,
+        "lo": 2.2955680705581933,
+        "hi": 2.8758642340579526,
+        "families": 18,
+        "records": 31
+      },
+      "geometric_mean_fold": 5.9941726005178895
+    },
+    {
+      "role": 2,
+      "family_values_log2": [
+        0.6478021793172144,
+        2.2357585770760373,
+        1.6196178246300734,
+        2.487112164495929,
+        1.2301332519821135,
+        0.7005015364334941,
+        0.045230023421092225,
+        0.10110729424713272,
+        1.623649684924615,
+        0.7534807852225484,
+        2.7576957891675984,
+        2.637625837718836,
+        2.2922801768205434,
+        2.1905766389189716,
+        2.004287780489701,
+        1.8215831275492729,
+        1.9724742793265995,
+        0.487896379035917
+      ],
+      "summary": {
+        "mean": 1.5338229628209827,
+        "lo": 1.1286331404227936,
+        "hi": 1.9190439835240518,
+        "families": 18,
+        "records": 31
+      },
+      "geometric_mean_fold": 2.8955210054049596
+    },
+    {
+      "role": 3,
+      "family_values_log2": [
+        -2.9849922664771826,
+        -4.465012922561961,
+        -4.417619914380418,
+        -3.185769752317202,
+        -3.589253927807174,
+        -4.923513467789494,
+        -4.778590052114854,
+        -4.7596828823840225,
+        -4.3335346850841105,
+        -5.277139906330403,
+        -4.2777357000442615,
+        -4.659632155619592,
+        -4.310627984654373,
+        -4.95970726748446,
+        -4.5013421261592885,
+        -5.000529009217837,
+        -4.072493364349104,
+        -5.782512634579981
+      ],
+      "summary": {
+        "mean": -4.459982778853096,
+        "lo": -4.763087559870843,
+        "hi": -4.130126167858039,
+        "families": 18,
+        "records": 31
+      },
+      "geometric_mean_fold": 0.04543718353711445
+    }
+  ],
+  "state_matrix": [
+    {
+      "surface": "CuPd_110",
+      "state": "CHO",
+      "role": 0,
+      "present": true,
+      "share": 0.728876948338345,
+      "frame_id": "bb09f44fd508f3a09ead:90",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "NH2",
+      "role": 0,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "a5da200b65897b087838:25",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO",
+      "role": 0,
+      "present": true,
+      "share": 0.8008102542090892,
+      "frame_id": "0df7a14233881e6c3e76:57",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO_NH2",
+      "role": 0,
+      "present": true,
+      "share": 0.1424942448905132,
+      "frame_id": "5d62e6746cfd680f9318:66",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO_NH2",
+      "role": 0,
+      "present": true,
+      "share": 0.45923108704721655,
+      "frame_id": "25a0911b7f889d6c600a:137",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CONH2",
+      "role": 0,
+      "present": true,
+      "share": 0.7532241789485956,
+      "frame_id": "4c1f4da804215cbdb3a3:133",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "HCONH2",
+      "role": 0,
+      "present": true,
+      "share": 0.7773369686404709,
+      "frame_id": "5c5ee3f8b1c4f0d645ee:19",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO",
+      "role": 1,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "bb09f44fd508f3a09ead:90",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.9647495376036183,
+      "frame_id": "a5da200b65897b087838:25",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO",
+      "role": 1,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "0df7a14233881e6c3e76:57",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO_NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.7694361885536466,
+      "frame_id": "5d62e6746cfd680f9318:66",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO_NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.48202719593610166,
+      "frame_id": "25a0911b7f889d6c600a:137",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CONH2",
+      "role": 1,
+      "present": true,
+      "share": 0.104622395283661,
+      "frame_id": "4c1f4da804215cbdb3a3:133",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "HCONH2",
+      "role": 1,
+      "present": true,
+      "share": 0.1624505612410193,
+      "frame_id": "5c5ee3f8b1c4f0d645ee:19",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO",
+      "role": 2,
+      "present": true,
+      "share": 0.24121923242441068,
+      "frame_id": "bb09f44fd508f3a09ead:90",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.006559356520937113,
+      "frame_id": "a5da200b65897b087838:25",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO",
+      "role": 2,
+      "present": true,
+      "share": 0.11982705321383186,
+      "frame_id": "0df7a14233881e6c3e76:57",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO_NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.04700001814023877,
+      "frame_id": "5d62e6746cfd680f9318:66",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO_NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.03421093011738851,
+      "frame_id": "25a0911b7f889d6c600a:137",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CONH2",
+      "role": 2,
+      "present": true,
+      "share": 0.11163933538476901,
+      "frame_id": "4c1f4da804215cbdb3a3:133",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "HCONH2",
+      "role": 2,
+      "present": true,
+      "share": 0.041932050924819705,
+      "frame_id": "5c5ee3f8b1c4f0d645ee:19",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO",
+      "role": 3,
+      "present": true,
+      "share": 0.029903819237244254,
+      "frame_id": "bb09f44fd508f3a09ead:90",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.02869110587544462,
+      "frame_id": "a5da200b65897b087838:25",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO",
+      "role": 3,
+      "present": true,
+      "share": 0.07936269257707894,
+      "frame_id": "0df7a14233881e6c3e76:57",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CO_NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.04106954841560147,
+      "frame_id": "5d62e6746cfd680f9318:66",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CHO_NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.024530786899293288,
+      "frame_id": "25a0911b7f889d6c600a:137",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "CONH2",
+      "role": 3,
+      "present": true,
+      "share": 0.03051409038297438,
+      "frame_id": "4c1f4da804215cbdb3a3:133",
+      "fold": 2
+    },
+    {
+      "surface": "CuPd_110",
+      "state": "HCONH2",
+      "role": 3,
+      "present": true,
+      "share": 0.018280419193690108,
+      "frame_id": "5c5ee3f8b1c4f0d645ee:19",
+      "fold": 2
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO",
+      "role": 0,
+      "present": true,
+      "share": 0.718699704077449,
+      "frame_id": "0cb27e3656debfcee04b:17",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "NH2",
+      "role": 0,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "7300f247bcd9c033af6a:34",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO",
+      "role": 0,
+      "present": true,
+      "share": 0.7159479192138333,
+      "frame_id": "6bc6f878cc62361719c7:53",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO_NH2",
+      "role": 0,
+      "present": true,
+      "share": 0.5247125336231335,
+      "frame_id": "90f8ad4eb626be62bc5d:160",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO_NH2",
+      "role": 0,
+      "present": true,
+      "share": 0.44914780965876466,
+      "frame_id": "422ca10216cf3df4de31:62",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CONH2",
+      "role": 0,
+      "present": true,
+      "share": 0.787085444785425,
+      "frame_id": "546c2e50012af1075d18:96",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "HCONH2",
+      "role": 0,
+      "present": true,
+      "share": 0.6422829403642101,
+      "frame_id": "dd3eb9c29ffdfe3fbbeb:147",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO",
+      "role": 1,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "0cb27e3656debfcee04b:17",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.9242005598193678,
+      "frame_id": "7300f247bcd9c033af6a:34",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO",
+      "role": 1,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "6bc6f878cc62361719c7:53",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO_NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.3125012445760333,
+      "frame_id": "90f8ad4eb626be62bc5d:160",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO_NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.37988086913631747,
+      "frame_id": "422ca10216cf3df4de31:62",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CONH2",
+      "role": 1,
+      "present": true,
+      "share": 0.10350800255090488,
+      "frame_id": "546c2e50012af1075d18:96",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "HCONH2",
+      "role": 1,
+      "present": true,
+      "share": 0.22279073127503207,
+      "frame_id": "dd3eb9c29ffdfe3fbbeb:147",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO",
+      "role": 2,
+      "present": true,
+      "share": 0.2296686150619836,
+      "frame_id": "0cb27e3656debfcee04b:17",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.004917827818139985,
+      "frame_id": "7300f247bcd9c033af6a:34",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO",
+      "role": 2,
+      "present": true,
+      "share": 0.25477864822172797,
+      "frame_id": "6bc6f878cc62361719c7:53",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO_NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.12880573809333734,
+      "frame_id": "90f8ad4eb626be62bc5d:160",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO_NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.12483380138708709,
+      "frame_id": "422ca10216cf3df4de31:62",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CONH2",
+      "role": 2,
+      "present": true,
+      "share": 0.06841666508873122,
+      "frame_id": "546c2e50012af1075d18:96",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "HCONH2",
+      "role": 2,
+      "present": true,
+      "share": 0.10336817150004644,
+      "frame_id": "dd3eb9c29ffdfe3fbbeb:147",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO",
+      "role": 3,
+      "present": true,
+      "share": 0.05163168086056739,
+      "frame_id": "0cb27e3656debfcee04b:17",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.07088161236249221,
+      "frame_id": "7300f247bcd9c033af6a:34",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO",
+      "role": 3,
+      "present": true,
+      "share": 0.0292734325644388,
+      "frame_id": "6bc6f878cc62361719c7:53",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CO_NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.03398048370749583,
+      "frame_id": "90f8ad4eb626be62bc5d:160",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CHO_NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.046137519817830784,
+      "frame_id": "422ca10216cf3df4de31:62",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "CONH2",
+      "role": 3,
+      "present": true,
+      "share": 0.04098988757493893,
+      "frame_id": "546c2e50012af1075d18:96",
+      "fold": 3
+    },
+    {
+      "surface": "Ni3Zn_100",
+      "state": "HCONH2",
+      "role": 3,
+      "present": true,
+      "share": 0.03155815686071134,
+      "frame_id": "dd3eb9c29ffdfe3fbbeb:147",
+      "fold": 3
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO",
+      "role": 0,
+      "present": true,
+      "share": 0.759625577743299,
+      "frame_id": "58552f6bfd1e29505d17:147",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "NH2",
+      "role": 0,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "6347957a0736294b0d42:197",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO",
+      "role": 0,
+      "present": true,
+      "share": 0.5931254976402464,
+      "frame_id": "8ec0749f976df69b7528:58",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO_NH2",
+      "role": 0,
+      "present": true,
+      "share": 0.5907030035264477,
+      "frame_id": "15e8f4207788c60bafb9:74",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO_NH2",
+      "role": 0,
+      "present": true,
+      "share": 0.6164211369814859,
+      "frame_id": "7438fd8db665858edc16:13",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CONH2",
+      "role": 0,
+      "present": true,
+      "share": 0.7894150445982653,
+      "frame_id": "22e589dcf764bb71860f:95",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "HCONH2",
+      "role": 0,
+      "present": true,
+      "share": 0.7112521204048562,
+      "frame_id": "e4f5aaeaa88adb924065:141",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO",
+      "role": 1,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "58552f6bfd1e29505d17:147",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.6041381934755669,
+      "frame_id": "6347957a0736294b0d42:197",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO",
+      "role": 1,
+      "present": false,
+      "share": 0.0,
+      "frame_id": "8ec0749f976df69b7528:58",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO_NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.10614406077758655,
+      "frame_id": "15e8f4207788c60bafb9:74",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO_NH2",
+      "role": 1,
+      "present": true,
+      "share": 0.13179971389906028,
+      "frame_id": "7438fd8db665858edc16:13",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CONH2",
+      "role": 1,
+      "present": true,
+      "share": 0.0815434093812177,
+      "frame_id": "22e589dcf764bb71860f:95",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "HCONH2",
+      "role": 1,
+      "present": true,
+      "share": 0.20025913604140327,
+      "frame_id": "e4f5aaeaa88adb924065:141",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO",
+      "role": 2,
+      "present": true,
+      "share": 0.2058333798298413,
+      "frame_id": "58552f6bfd1e29505d17:147",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.2950906889455577,
+      "frame_id": "6347957a0736294b0d42:197",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO",
+      "role": 2,
+      "present": true,
+      "share": 0.3621577191247746,
+      "frame_id": "8ec0749f976df69b7528:58",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO_NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.26101883977306156,
+      "frame_id": "15e8f4207788c60bafb9:74",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO_NH2",
+      "role": 2,
+      "present": true,
+      "share": 0.22232807906451849,
+      "frame_id": "7438fd8db665858edc16:13",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CONH2",
+      "role": 2,
+      "present": true,
+      "share": 0.10834093020007,
+      "frame_id": "22e589dcf764bb71860f:95",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "HCONH2",
+      "role": 2,
+      "present": true,
+      "share": 0.06216379555631311,
+      "frame_id": "e4f5aaeaa88adb924065:141",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO",
+      "role": 3,
+      "present": true,
+      "share": 0.03454104242685974,
+      "frame_id": "58552f6bfd1e29505d17:147",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.10077111757887548,
+      "frame_id": "6347957a0736294b0d42:197",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO",
+      "role": 3,
+      "present": true,
+      "share": 0.044716783234978956,
+      "frame_id": "8ec0749f976df69b7528:58",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CO_NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.042134095922904166,
+      "frame_id": "15e8f4207788c60bafb9:74",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CHO_NH2",
+      "role": 3,
+      "present": true,
+      "share": 0.029451070054935264,
+      "frame_id": "7438fd8db665858edc16:13",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "CONH2",
+      "role": 3,
+      "present": true,
+      "share": 0.02070061582044699,
+      "frame_id": "22e589dcf764bb71860f:95",
+      "fold": 5
+    },
+    {
+      "surface": "GaPt3_100",
+      "state": "HCONH2",
+      "role": 3,
+      "present": true,
+      "share": 0.02632494799742747,
+      "frame_id": "e4f5aaeaa88adb924065:141",
+      "fold": 5
+    }
+  ],
+  "state_palette": {
+    "colors": [
+      "#F3FAF9",
+      "#CBE9E3",
+      "#88C9CA",
+      "#4F9DB7",
+      "#416E9F",
+      "#3F3B79"
+    ],
+    "normalization": "Linear, 0-100 percent"
+  },
+  "masking_tracks": {
+    "node": {
+      "paired_difference_curve": [
+        {
+          "fraction": 0,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "families": 18,
+          "family_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "fraction": 0.05,
+          "mean": 0.2130456501569266,
+          "lo": 0.14250566653503502,
+          "hi": 0.28713525394402617,
+          "families": 18,
+          "family_values": [
+            0.09491611187827603,
+            0.29739800888149376,
+            0.1248287790215053,
+            0.07361718073466317,
+            0.24995800100903043,
+            0.2682218136820264,
+            0.3366146518435945,
+            0.3556288166883238,
+            0.0950243650715974,
+            0.3766172275439613,
+            0.12614496125665708,
+            0.06570015493679177,
+            0.13779052692099497,
+            0.3903059280369652,
+            0.008999526750497866,
+            -0.055526669985994204,
+            0.30301096670227057,
+            0.5855713518520239
+          ]
+        },
+        {
+          "fraction": 0.1,
+          "mean": 0.10566053382792445,
+          "lo": 0.04537732348475362,
+          "hi": 0.17522147857002013,
+          "families": 18,
+          "family_values": [
+            0.0279649045394606,
+            0.17172797159369257,
+            -0.015094273308874806,
+            0.015599139518317817,
+            0.17688552771958244,
+            0.12113940592205696,
+            0.2190124562560054,
+            0.12247172686577124,
+            0.003525830192808721,
+            0.22676889041487813,
+            0.0,
+            -0.00489421473958318,
+            0.1436554433766195,
+            0.27431511949617615,
+            -0.11954208151759216,
+            -0.0007913009772715363,
+            0.03294562066070428,
+            0.5061994428898879
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "mean": 0.009118242421447752,
+          "lo": -0.0007329320723440676,
+          "hi": 0.018819411045963866,
+          "families": 18,
+          "family_values": [
+            0.049529247127198306,
+            -0.012739727706395199,
+            0.02627117188177097,
+            -0.030676274819003035,
+            0.04081222469320078,
+            0.03600280355897434,
+            0.0044459469508011384,
+            0.01170796918040784,
+            0.02083291482671623,
+            0.008541024389844276,
+            -0.013696072263395531,
+            -0.01347703443323367,
+            0.01717062467288033,
+            -0.01091355133715255,
+            0.003195839615497631,
+            -0.004065529215980357,
+            0.027624067050420642,
+            0.003562719413507387
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "mean": 0.0055254440157273725,
+          "lo": -0.002438716310782671,
+          "hi": 0.013835072820605821,
+          "families": 18,
+          "family_values": [
+            0.050888556599756773,
+            -0.008398048160107585,
+            0.018764827117215888,
+            -0.024652649577499575,
+            0.027975656962718642,
+            0.009597153067526398,
+            0.005795268693930211,
+            0.0072241416364021704,
+            0.012281206512829157,
+            0.011443342618959962,
+            -0.015128829710064351,
+            -0.014200889369177627,
+            0.009316698666638756,
+            -0.011583667425146604,
+            0.0019642135179117615,
+            -0.007901572963158021,
+            0.019901524868643272,
+            0.006171059225713482
+          ]
+        }
+      ],
+      "AUC": {
+        "mean": 0.04746532975378852,
+        "lo": 0.02774641317948097,
+        "hi": 0.06854798864040777,
+        "families": 18,
+        "records": 31
+      },
+      "response_definition": "|E_mask-E_full| / sum(abs(IG))",
+      "difference_definition": "High importance minus matched random"
+    },
+    "edge": {
+      "paired_difference_curve": [
+        {
+          "fraction": 0,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "families": 18,
+          "family_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "fraction": 0.05,
+          "mean": 0.045939491986740695,
+          "lo": 0.026628677824904644,
+          "hi": 0.06697892460071588,
+          "families": 18,
+          "family_values": [
+            0.025924387889035574,
+            0.03978260829691481,
+            0.02045628337464686,
+            0.04208899374041866,
+            0.0,
+            0.09016985551613443,
+            -0.011244669084007853,
+            0.08238129025646307,
+            0.04402891897673106,
+            0.12085057198031884,
+            0.0337142289010897,
+            0.007416491137923087,
+            0.13813053377332243,
+            0.02101800322246239,
+            0.016613273800710593,
+            0.12213654807617763,
+            0.033443535902991164,
+            0.0
+          ]
+        },
+        {
+          "fraction": 0.1,
+          "mean": 0.0684230368512292,
+          "lo": 0.03785346879604574,
+          "hi": 0.10403827640210891,
+          "families": 18,
+          "family_values": [
+            0.08491713942040732,
+            -0.017180771443697482,
+            0.005717082856410982,
+            0.06016689276528775,
+            0.06586202697587806,
+            0.11734264460224125,
+            -0.00370607108258688,
+            0.13756133405561677,
+            0.04603752344170764,
+            0.27995477867114216,
+            0.01430018799325411,
+            0.0,
+            0.12390030300666521,
+            0.05047301365556578,
+            0.026106814106569343,
+            0.17038401730357638,
+            0.06356799382672706,
+            0.006209753167360055
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "mean": 0.06342010465785547,
+          "lo": 0.038442709434427576,
+          "hi": 0.09171138325147977,
+          "families": 18,
+          "family_values": [
+            0.08259513019715947,
+            0.010970076392474756,
+            0.009302742530133024,
+            0.05894709235514073,
+            0.0,
+            0.16720984874128073,
+            0.11596354914459,
+            0.04115937144507398,
+            0.08537011588836635,
+            0.22335179236780994,
+            -0.008412499168983012,
+            0.010952103268634605,
+            0.0527321818749924,
+            0.01684765366745311,
+            0.07500144617006299,
+            0.08836979054509386,
+            0.06618563814387546,
+            0.045015850278240066
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "mean": 0.029174640330857062,
+          "lo": 0.008538382752625091,
+          "hi": 0.050872604298599376,
+          "families": 18,
+          "family_values": [
+            0.0323148436724946,
+            -0.06597794339561698,
+            -0.00829266776477311,
+            0.00890216541068467,
+            -0.0020519054037042572,
+            0.1428301821110074,
+            0.06431274490067915,
+            0.0,
+            0.105540673860686,
+            0.017071716952804294,
+            0.003981668801381288,
+            0.008419992422812328,
+            0.0018014423086767373,
+            0.0039325807754233555,
+            0.05140681168043171,
+            0.07025754619241942,
+            0.034637623759235625,
+            0.05605604967078481
+          ]
+        }
+      ],
+      "AUC": {
+        "mean": 0.05094025851477636,
+        "lo": 0.03168814981752003,
+        "hi": 0.07216039325478145,
+        "families": 18,
+        "records": 31
+      },
+      "response_definition": "|E_mask-E_full| / sum(abs(IG))",
+      "difference_definition": "High importance minus matched random"
+    }
+  },
+  "masking_axis_positions": [
+    {
+      "letter": "f",
+      "name": "Node response",
+      "axis_mm": [
+        14.5,
+        16.0,
+        32.0,
+        22.0
+      ]
+    },
+    {
+      "letter": "g",
+      "name": "Node contrast",
+      "axis_mm": [
+        59.0,
+        16.0,
+        32.0,
+        22.0
+      ]
+    },
+    {
+      "letter": "h",
+      "name": "Edge response",
+      "axis_mm": [
+        103.5,
+        16.0,
+        32.0,
+        22.0
+      ]
+    },
+    {
+      "letter": "i",
+      "name": "Edge contrast",
+      "axis_mm": [
+        148.0,
+        16.0,
+        32.0,
+        22.0
+      ]
+    }
+  ],
+  "new_training": false,
+  "new_inference": false,
+  "legend_contract": {
+    "sphere_fill": "Absolute conditional node IG, shared non-linear warm scale",
+    "sphere_outline": "Chemical element, categorical colors in separate legend",
+    "blue_lines": "Absolute directed-message IG summed over both directions",
+    "matrix_cells": "Within-structure absolute node IG share, linear cool scale"
+  },
+  "scope": {
+    "statistics": "31 coadsorption endpoints / 19 surfaces / 18 families",
+    "state_comparison": "21 structures / 3 surfaces / 7 states; descriptive only"
+  },
+  "claim": "Model-output dependence, not physical atomic energy or isolated retraining benefit"
+}

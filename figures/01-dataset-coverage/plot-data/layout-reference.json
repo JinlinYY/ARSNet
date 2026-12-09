@@ -1,0 +1,663 @@
+{
+  "figure_size_mm": [
+    180.0,
+    149.0
+  ],
+  "dpi": 600,
+  "font_weight": "normal",
+  "fontsize_range_pt": [
+    6.5,
+    9.2
+  ],
+  "layout_rows": 2,
+  "panels": {
+    "a": "Construction",
+    "b": "Coverage and sixfold groups",
+    "c": "Force distribution",
+    "d": "Isolated CO/NH2, coadsorbed CO+NH2, CONH2 and HCONH2",
+    "e": "Isolated CHO/NH2, coadsorbed CHO+NH2 and HCONH2"
+  },
+  "primary_inputs_modified": false,
+  "previous_outputs_preserved": true,
+  "source_hashes": {},
+  "ordered_surfaces": [
+    "Cu_fcc_100",
+    "Cu_fcc_111",
+    "AuGa2_111",
+    "Co3Ti_100",
+    "Mn2Ti_101",
+    "GaPd3_111",
+    "CuPd_110",
+    "AlCo_111",
+    "Ni3Zn_100",
+    "Rh_111",
+    "Cu3Ga_100",
+    "Au_100",
+    "AlNi3_110",
+    "GaPt3_100",
+    "GaMo3_100",
+    "InNi_110",
+    "Ni3Sn_hex_110",
+    "CoGa3_101",
+    "Mo3Pd_100"
+  ],
+  "matrix": [
+    [
+      3,
+      68,
+      166,
+      36,
+      149,
+      517,
+      240,
+      203
+    ],
+    [
+      3,
+      58,
+      6,
+      46,
+      14,
+      362,
+      242,
+      204
+    ],
+    [
+      7,
+      119,
+      178,
+      48,
+      323,
+      102,
+      49,
+      209
+    ],
+    [
+      9,
+      75,
+      142,
+      165,
+      29,
+      63,
+      4,
+      141
+    ],
+    [
+      22,
+      337,
+      199,
+      131,
+      203,
+      278,
+      227,
+      396
+    ],
+    [
+      13,
+      189,
+      275,
+      112,
+      80,
+      110,
+      105,
+      217
+    ],
+    [
+      5,
+      57,
+      90,
+      25,
+      66,
+      137,
+      133,
+      218
+    ],
+    [
+      6,
+      35,
+      44,
+      152,
+      479,
+      583,
+      87,
+      392
+    ],
+    [
+      6,
+      53,
+      192,
+      34,
+      160,
+      325,
+      96,
+      247
+    ],
+    [
+      4,
+      47,
+      71,
+      68,
+      37,
+      114,
+      111,
+      298
+    ],
+    [
+      5,
+      64,
+      209,
+      64,
+      379,
+      600,
+      107,
+      207
+    ],
+    [
+      2,
+      40,
+      68,
+      68,
+      70,
+      587,
+      147,
+      186
+    ],
+    [
+      5,
+      25,
+      296,
+      53,
+      32,
+      153,
+      121,
+      259
+    ],
+    [
+      17,
+      58,
+      346,
+      396,
+      273,
+      13,
+      95,
+      340
+    ],
+    [
+      13,
+      153,
+      98,
+      34,
+      308,
+      230,
+      252,
+      177
+    ],
+    [
+      5,
+      34,
+      68,
+      44,
+      190,
+      105,
+      203,
+      136
+    ],
+    [
+      10,
+      167,
+      210,
+      123,
+      212,
+      195,
+      161,
+      409
+    ],
+    [
+      25,
+      118,
+      176,
+      137,
+      206,
+      163,
+      134,
+      338
+    ],
+    [
+      12,
+      132,
+      149,
+      81,
+      150,
+      202,
+      163,
+      125
+    ]
+  ],
+  "coverage_sum": 22379,
+  "held_out_fold_groups": [
+    [
+      "Cu_fcc_100",
+      "Cu_fcc_111",
+      "AuGa2_111",
+      "Co3Ti_100"
+    ],
+    [
+      "Mn2Ti_101",
+      "GaPd3_111",
+      "CuPd_110"
+    ],
+    [
+      "AlCo_111",
+      "Ni3Zn_100",
+      "Rh_111"
+    ],
+    [
+      "Cu3Ga_100",
+      "Au_100",
+      "AlNi3_110"
+    ],
+    [
+      "GaPt3_100",
+      "GaMo3_100",
+      "InNi_110"
+    ],
+    [
+      "Ni3Sn_hex_110",
+      "CoGa3_101",
+      "Mo3Pd_100"
+    ]
+  ],
+  "energy_points_unchanged": 66,
+  "removed_display_column": "Independent adsorption energy sum in d and e",
+  "removed_sum_display_points": 26,
+  "source_energies_deleted": false,
+  "new_isolated_display_points": 52,
+  "total_display_points": 118,
+  "unique_added_surface_state_pairs": 41,
+  "added_points": [
+    {
+      "route": "CO",
+      "surface": "AlCo_111",
+      "state": "CO",
+      "referenced_energy_eV": -1.3519819799999944,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "AlCo_111",
+      "state": "NH2",
+      "referenced_energy_eV": -2.356374040000027,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "AlNi3_110",
+      "state": "CO",
+      "referenced_energy_eV": -0.984405060000018,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "AlNi3_110",
+      "state": "NH2",
+      "referenced_energy_eV": -1.1181255500000375,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "AuGa2_111",
+      "state": "CO",
+      "referenced_energy_eV": -0.8166545000000021,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "AuGa2_111",
+      "state": "NH2",
+      "referenced_energy_eV": -1.0203202500000046,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Co3Ti_100",
+      "state": "CO",
+      "referenced_energy_eV": -2.560279529999992,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Co3Ti_100",
+      "state": "NH2",
+      "referenced_energy_eV": -2.011038980000002,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "CoGa3_101",
+      "state": "CO",
+      "referenced_energy_eV": -2.7094078399999724,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "CoGa3_101",
+      "state": "NH2",
+      "referenced_energy_eV": -0.9957248499999665,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Cu3Ga_100",
+      "state": "CO",
+      "referenced_energy_eV": -1.2766460099999968,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Cu3Ga_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.40254307999999384,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Cu_fcc_100",
+      "state": "CO",
+      "referenced_energy_eV": -1.4291205599999905,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Cu_fcc_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.5333784400000141,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "CuPd_110",
+      "state": "CO",
+      "referenced_energy_eV": -1.4771230500000065,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "CuPd_110",
+      "state": "NH2",
+      "referenced_energy_eV": -0.22317902999999006,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "GaPt3_100",
+      "state": "CO",
+      "referenced_energy_eV": -2.351168390000044,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "GaPt3_100",
+      "state": "NH2",
+      "referenced_energy_eV": -1.5625359600000266,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Mn2Ti_101",
+      "state": "CO",
+      "referenced_energy_eV": -3.118568450000044,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Mn2Ti_101",
+      "state": "NH2",
+      "referenced_energy_eV": -2.2290432400000455,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Mo3Pd_100",
+      "state": "CO",
+      "referenced_energy_eV": -2.1766566399999085,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Mo3Pd_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.9120114599999525,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Ni3Sn_hex_110",
+      "state": "CO",
+      "referenced_energy_eV": -2.0457886500000093,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Ni3Sn_hex_110",
+      "state": "NH2",
+      "referenced_energy_eV": -1.019015900000035,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Ni3Zn_100",
+      "state": "CO",
+      "referenced_energy_eV": -2.289726359999964,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Ni3Zn_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.6664865199999568,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Rh_111",
+      "state": "CO",
+      "referenced_energy_eV": -2.4443726999999633,
+      "valid": true
+    },
+    {
+      "route": "CO",
+      "surface": "Rh_111",
+      "state": "NH2",
+      "referenced_energy_eV": -1.2936409599999834,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "AlCo_111",
+      "state": "CHO",
+      "referenced_energy_eV": -2.8476454599999883,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "AlCo_111",
+      "state": "NH2",
+      "referenced_energy_eV": -2.356374040000027,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "AlNi3_110",
+      "state": "CHO",
+      "referenced_energy_eV": -1.9644373900000218,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "AlNi3_110",
+      "state": "NH2",
+      "referenced_energy_eV": -1.1181255500000375,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "AuGa2_111",
+      "state": "CHO",
+      "referenced_energy_eV": -0.9946070100000171,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "AuGa2_111",
+      "state": "NH2",
+      "referenced_energy_eV": -1.0203202500000046,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "CoGa3_101",
+      "state": "CHO",
+      "referenced_energy_eV": -1.647801649999984,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "CoGa3_101",
+      "state": "NH2",
+      "referenced_energy_eV": -0.9957248499999665,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Cu3Ga_100",
+      "state": "CHO",
+      "referenced_energy_eV": -1.0135179000000036,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Cu3Ga_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.40254307999999384,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Cu_fcc_100",
+      "state": "CHO",
+      "referenced_energy_eV": -0.8087459600000031,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Cu_fcc_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.5333784400000141,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "CuPd_110",
+      "state": "CHO",
+      "referenced_energy_eV": -1.4781913600000038,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "CuPd_110",
+      "state": "NH2",
+      "referenced_energy_eV": -0.22317902999999006,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "GaPd3_111",
+      "state": "CHO",
+      "referenced_energy_eV": -1.1865293700000095,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "GaPd3_111",
+      "state": "NH2",
+      "referenced_energy_eV": -1.4676920000000067,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "GaPt3_100",
+      "state": "CHO",
+      "referenced_energy_eV": -1.8359047400000108,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "GaPt3_100",
+      "state": "NH2",
+      "referenced_energy_eV": -1.5625359600000266,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Ni3Sn_hex_110",
+      "state": "CHO",
+      "referenced_energy_eV": -1.2311975400000037,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Ni3Sn_hex_110",
+      "state": "NH2",
+      "referenced_energy_eV": -1.019015900000035,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Ni3Zn_100",
+      "state": "CHO",
+      "referenced_energy_eV": -1.290752269999949,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Ni3Zn_100",
+      "state": "NH2",
+      "referenced_energy_eV": -0.6664865199999568,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Rh_111",
+      "state": "CHO",
+      "referenced_energy_eV": -1.7577149899999753,
+      "valid": true
+    },
+    {
+      "route": "CHO",
+      "surface": "Rh_111",
+      "state": "NH2",
+      "referenced_energy_eV": -1.2936409599999834,
+      "valid": true
+    }
+  ],
+  "complete_route_counts": {
+    "CO": 14,
+    "CHO": 12
+  },
+  "shared_energy_ylim_eV": [
+    -6.07831866000003,
+    0.07682097000000992
+  ],
+  "independent_sum_matches_isolated_energies_verified": true,
+  "csv_audited_endpoint_reference_recalculation_verified": true,
+  "single_states_connected_as_reaction_steps": false,
+  "reference_semantics": "STATIC sigma-to-zero electronic energy minus paired clean and CHON linear reference",
+  "text_bounds_outside_figure": [],
+  "svg_embedded_raster_images": 0,
+  "quality_notes": [
+    "SCF converged does not mean each frame is geometry converged.",
+    "FePd3 was user-paused; candidates were not activity Top-20.",
+    "STATIC endpoints use sigma->0 energies and a CHON reference, not OPT TOTEN.",
+    "CO final H addition uses mu_H; connectors are not barriers."
+  ]
+}

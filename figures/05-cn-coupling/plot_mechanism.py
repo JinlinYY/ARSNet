@@ -1,269 +1,390 @@
-# -*- coding: utf-8 -*-
-"""Compact, source-linked ML-to-DFT figure; no synthetic scientific results."""
+"""A reader-first evidence chain. Existing audited numbers only; no model calls."""
 import hashlib
 import json
 from pathlib import Path
+import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib.patches import Ellipse, FancyArrowPatch
 from matplotlib.lines import Line2D
-from matplotlib.patches import Circle, FancyBboxPatch
-import numpy as np
-from ase.geometry import find_mic
 
-ROOT=Path(__file__).resolve().parent
-OUT=ROOT/'rendered'; OUT.mkdir(exist_ok=True)
-D=json.loads((ROOT/'mechanism_figure_source.json').read_text(encoding='utf-8'))
-RAW=json.loads((ROOT/'matched_predictions.json').read_text(encoding='utf-8'))
-raw={(r['surface'],r['case'],r['state']):r for r in RAW['rows']}
-SURF=['AlNi3_110','CoGa3_101','Cu3Ga_100','CuPd_110','GaMo3_100',
-      'InNi_110','Mo3Pd_100','Ni3Sn_hex_110','Ni3Zn_100']
-TEXT={'AlNi3_110':r'AlNi$_3$(110)','CoGa3_101':r'CoGa$_3$(101)',
-      'Cu3Ga_100':r'Cu$_3$Ga(100)','CuPd_110':'CuPd(110)','GaMo3_100':r'GaMo$_3$(100)',
-      'InNi_110':'InNi(110)','Mo3Pd_100':r'Mo$_3$Pd(100)',
-      'Ni3Sn_hex_110':r'Ni$_3$Sn(110)','Ni3Zn_100':r'Ni$_3$Zn(100)'}
-BLUE='#0072B2'; ORANGE='#D55E00'; GREEN='#009E73'; INK='#111111'
-ROUTE={'CO_NH2':BLUE,'CHO_NH2':ORANGE}
-PALETTE={'Ni3Zn_100':BLUE,'CuPd_110':ORANGE}
-plt.rcParams.update({'font.family':'Arial','font.size':6.5,'font.weight':'normal',
-    'axes.labelweight':'normal','axes.titleweight':'normal','axes.titlesize':7,
-    'axes.labelsize':6.2,'xtick.labelsize':5.8,'ytick.labelsize':5.8,
-    'axes.linewidth':.55,'lines.linewidth':.85,'xtick.major.width':.5,
-    'ytick.major.width':.5,'xtick.major.size':2.2,'ytick.major.size':2.2,
-    'pdf.fonttype':42,'ps.fonttype':42,'svg.fonttype':'none',
-    'mathtext.default':'regular','text.color':INK,'axes.labelcolor':INK,
-    'xtick.color':INK,'ytick.color':INK})
+ROOT=Path(__file__).resolve().parent/'plot-data'
+ANALYSIS=ROOT
+OUT=ROOT.parent/'rendered'
+W,H=183.,157.
+PLUM = '#956784'
+PALE = '#EDF5F3'
+METAL_A='#C6E2D7';METAL_B='#F3D8A2'
+SURFACE={'Ni3Zn_100':r'Ni$_3$Zn(100)','CuPd_110':'CuPd(110)',
+    'CoGa3_101':r'CoGa$_3$(101)','AlNi3_110':r'AlNi$_3$(110)',
+    'AlCo_111':'AlCo(111)','AuGa2_111':r'AuGa$_2$(111)'}
+ORDER=['Ni3Zn_100','CuPd_110','CoGa3_101','AlNi3_110']
+def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def save(p,v):Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
 
-def panel(ax,letter,title):
-    ax.text(-.16,1.065,letter,transform=ax.transAxes,fontsize=8,fontweight='bold',va='bottom')
-    ax.set_title(title,loc='left',pad=9)
+INK = '#203843'
+TEAL = '#167B77'
+LIGHT = '#AFBFC4'
+SURFACE_FILL = '#DFE8E9'
+ELEMENTS = {'C': '#465863', 'N': '#6867A0', 'O': '#B65B52',
+            'H': '#FAFAF6', 'A': METAL_A, 'B': METAL_B,
+            'Ni': METAL_A, 'Al': METAL_B}
 
-def clean(ax):
-    ax.spines[['top','right']].set_visible(False);ax.tick_params(pad=2)
 
-fig=plt.figure(figsize=(183/25.4,170/25.4),facecolor='white')
-gs=fig.add_gridspec(3,4,left=.075,right=.985,bottom=.115,top=.94,
-    wspace=.64,hspace=.55,height_ratios=[1.15,1.,1.03])
-# a: denominators, exclusions and actual inference scale.
-ax=fig.add_subplot(gs[0,0]);panel(ax,'a','Evidence scale');ax.axis('off')
-levels=[('22,379','successful OPT frames'),('8,199','two coadsorbate states'),
-        ('6,841','without source geometry flags'),('3,120','time-quantile samples'),
-        ('1,335','eligible fixed-geometry tests')]
-for i,(number,label) in enumerate(levels):
-    y=.91-i*.143
-    ax.add_patch(FancyBboxPatch((0,y-.10),1,.115,boxstyle='round,pad=.008,rounding_size=.012',
-        transform=ax.transAxes,facecolor=['#F0F5F9','#E7F0F6','#DAE9F3','#C7DFED','#ACCEE3'][i],
-        edgecolor='none'))
-    ax.text(.045,y-.012,number,transform=ax.transAxes,fontsize=7,va='center')
-    ax.text(.045,y-.060,label,transform=ax.transAxes,fontsize=5.6,va='center')
-    if i<4:ax.annotate('',xy=(.5,y-.143),xytext=(.5,y-.105),xycoords='axes fraction',
-        arrowprops=dict(arrowstyle='-|>',lw=.55,color=INK,mutation_scale=5))
-ax.text(0,.075,'9 alloy surfaces · 25 segments\n5,914 unique forward evaluations',
-        transform=ax.transAxes,fontsize=6.1,linespacing=1.35)
-ax.text(0,-.055,'DFT: 2 alloys × 4 interventions\n× 2 states = 16 completed STATIC jobs',
-        transform=ax.transAxes,fontsize=5.9,linespacing=1.35)
+def atom(ax, x, y, symbol, radius=1.7, ghost=False):
+    dark = symbol in ('C', 'N', 'O')
+    face = 'white' if ghost else ELEMENTS[symbol]
+    ax.add_patch(plt.Circle((x, y), radius, facecolor=face,
+                 edgecolor=LIGHT if ghost else INK, lw=.55,
+                 linestyle='--' if ghost else '-', zorder=5))
+    ax.text(x, y, symbol, ha='center', va='center', fontsize=5,
+            color='white' if dark and not ghost else INK, zorder=6)
 
-# b: every eligible surface/route, not a selection of favorable cases.
-ax=fig.add_subplot(gs[0,1]);panel(ax,'b','C/N allocation preference')
-lookup={(r['surface'],r['state']):r for r in D['surface_routes']}
-mat=np.full((9,2),np.nan);labels=[]
-for i,s in enumerate(SURF):
-    first=next(r for r in D['surface_routes'] if r['surface']==s)
-    labels.append(TEXT[s]+'\n'+first['A']+' | '+first['B'])
-    for j,state in enumerate(['CO_NH2','CHO_NH2']):
-        if (s,state) in lookup:mat[i,j]=lookup[s,state]['score_eV']
-cmap=plt.get_cmap('PuOr_r').copy();cmap.set_bad('#F4F4F4')
-im=ax.imshow(mat,cmap=cmap,vmin=-3.2,vmax=3.2,aspect='auto')
-for i in range(9):
-    for j in range(2):
-        v=mat[i,j];ax.text(j,i,'—' if np.isnan(v) else '%+.2f'%v,
-            ha='center',va='center',fontsize=6,color='white' if abs(v)>2.25 else INK)
-ax.set(xticks=[0,1],xticklabels=['CO route','CHO route'],yticks=range(9),yticklabels=labels)
-ax.tick_params(length=0,pad=3,axis='y',labelsize=5.4)
-ax.tick_params(length=0,pad=3,axis='x')
-for sp in ax.spines.values():sp.set_visible(False)
-cax=ax.inset_axes([0,-.15,1,.035]);cb=fig.colorbar(im,cax=cax,orientation='horizontal',ticks=[-3,0,3]);cb.outline.set_linewidth(.4)
-cb.ax.tick_params(labelsize=5.5,pad=1,length=1.5)
-ax.text(.5,-.27,r'$S$ (eV); positive: $A_C/B_N$',transform=ax.transAxes,ha='center',fontsize=5.8)
 
-# c: segment-aware control, one point per independent calculation segment.
-ax=fig.add_subplot(gs[0,2]);panel(ax,'c','Local versus remote')
-control=[r for r in D['segments'] if r['absolute_remote_score_median_eV'] is not None]
-for r in control:
-    ax.scatter(max(r['absolute_remote_score_median_eV'],1e-4),r['absolute_local_score_median_eV'],
-        c=ROUTE[r['state']],marker='o' if r['state']=='CO_NH2' else '^',s=22,
-        edgecolor='white',linewidth=.3,zorder=4)
-ax.plot([1e-3,5],[1e-3,5],color=INK,lw=.6,ls=(0,(3,2)))
-ax.set(xscale='log',yscale='log',xlim=(.001,5),ylim=(.07,5),
-       xlabel=r'Median $|S_{remote}|$ (eV)',ylabel=r'Median $|S_{local}|$ (eV)')
-ax.text(.04,.96,'24/25 segments: local > remote',transform=ax.transAxes,va='top',fontsize=5.9)
-exception=next(r for r in control if r['absolute_local_score_median_eV']<r['absolute_remote_score_median_eV'])
-ax.annotate('GaMo$_3$ / CHO',xy=(exception['absolute_remote_score_median_eV'],exception['absolute_local_score_median_eV']),
-            xytext=(.045,.105),textcoords='data',fontsize=5.6,arrowprops=dict(arrowstyle='-',lw=.5))
-clean(ax)
+def bond(ax, start, end, ghost=False):
+    ax.plot(*zip(start, end), color=LIGHT if ghost else INK,
+            lw=.85, ls='--' if ghost else '-', zorder=3)
 
-# d: count-corrected feature dependence, no fabricated atomic energy partition.
-ax=fig.add_subplot(gs[0,3]);panel(ax,'d','Attribution localization')
-groups=['C/O fragment','N fragment','C-site metal','N-site metal','Other near metal','Remote donor','Other remote metal']
-short=['C/O fragment','N fragment','C-site metal','N-site metal','Other near M','Remote donor','Other remote M']
-for i,g in enumerate(groups):
-    values=[r['groups'][g]['enrichment'] for r in D['attributions'] if g in r['groups']]
-    offsets=np.linspace(-.15,.15,len(values))
-    ax.scatter(values,i+offsets,s=6,c=BLUE,alpha=.45,edgecolor='none',zorder=3)
-    ax.plot(np.median(values),i,'|',ms=8,color=INK,mew=1.25,zorder=5)
-ax.axvline(1,color=INK,lw=.6,ls=(0,(3,2)))
-ax.set(xscale='log',xlim=(.02,70),ylim=(6.6,-.65),yticks=range(7),yticklabels=short,
-       xlabel='Attribution / atom-count share')
-ax.set_xticks([.1,1,10],labels=['0.1','1','10']);ax.minorticks_off()
-clean(ax)
 
-# e: feature intervention fidelity, all cases, random order within-case median.
-ax=fig.add_subplot(gs[1,0]);panel(ax,'e','Attribution fidelity')
-fractions=[0,.1,.25,.5,.75,1]
-for group,label,color,ls in [('high','High IG',BLUE,'-'),('random','Random',INK,'--'),('low','Low IG',GREEN,'-')]:
-    rr=[[r['normalized_response'] for r in D['fidelity'] if r['group']==group and r['fraction']==f] for f in fractions]
-    median=[np.median(v) for v in rr];lo=[np.quantile(v,.25) for v in rr];hi=[np.quantile(v,.75) for v in rr]
-    ax.fill_between(fractions,lo,hi,color=color,alpha=.09,lw=0)
-    ax.plot(fractions,median,color=color,ls=ls,label=label)
-ax.set(xlim=(0,1),ylim=(-.025,1.5),xlabel='Fraction of atom features masked',
-       ylabel=r'$|S_{masked}-S|/|S-S_0|$')
-ax.set_xticks([0,.25,.5,.75,1],labels=['0','0.25','0.5','0.75','1'])
-ax.legend(frameon=False,fontsize=5.8,loc='upper right',handlelength=1.5)
-ax.text(.03,.05,'High > random: 12/14 at 25%\nShading: case IQR, not CI',transform=ax.transAxes,fontsize=5.8,linespacing=1.3)
-clean(ax)
+def motion(ax, start, end, double=False, rad=0):
+    ax.add_patch(FancyArrowPatch(start, end, arrowstyle='<->' if double else '-|>',
+                 connectionstyle=f'arc3,rad={rad}', mutation_scale=5,
+                 color=TEAL, lw=.85, shrinkA=0, shrinkB=0, zorder=4))
 
-# f: product-state dependence, including the one negative tradeoff and five flips.
-ax=fig.add_subplot(gs[1,1]);panel(ax,'f','Stability trade-off')
-for r in D['endpoint_pairs']:
-    x=r['oriented_coads_advantage_eV'];y=r['oriented_bonded_advantage_eV']
-    ax.scatter(x,y,s=27,c=ROUTE[r['state']],marker='o' if r['state']=='CO_NH2' else '^',
-               edgecolor='white',linewidth=.35,zorder=4)
-    if (r['surface'],r['state']) in [('Ni3Zn_100','CO_NH2'),('CuPd_110','CHO_NH2'),('CuPd_110','CO_NH2')]:
-        label={'Ni3Zn_100':'Ni$_3$Zn / CO','CuPd_110':'CuPd / '+('CO' if r['state']=='CO_NH2' else 'CHO')}[r['surface']]
-        target=(1.7,.91) if r['surface']=='Ni3Zn_100' else ((.13,1.36) if r['state']=='CO_NH2' else (.75,-.47))
-        ax.annotate(label,(x,y),xytext=target,textcoords='data',fontsize=5.4,
-            arrowprops=dict(arrowstyle='-',lw=.45,color=INK))
-ax.plot([0,3.3],[0,3.3],color=INK,lw=.6,ls=(0,(3,2)));ax.axhline(0,color=INK,lw=.5)
-ax.set(xlim=(0,3.4),ylim=(-1.25,3.35),xlabel='Coadsorbate advantage (eV)',
-       ylabel='Same allocation in bonded state (eV)')
-ax.text(.035,.965,'12/13 below equal-advantage line\n5/13 allocation reversals',transform=ax.transAxes,va='top',fontsize=5.8,linespacing=1.35)
-clean(ax)
 
-# g: actual representative DFT geometry, with chosen metal allocations, not a cartoon.
-parent=fig.add_subplot(gs[1,2:4]);panel(parent,'g','Representative matched DFT interventions');parent.axis('off')
-parent.texts[0].set_position((-.065,1.065))
-ELEMENT={1:'#FFFFFF',6:'#30343B',7:'#4671C3',8:'#CD494A',28:'#AAB8CC',30:'#E6C463',29:'#DAB48E',46:'#96BFC5'}
-def structure(ax,record,site_ids,title):
-    pos=np.asarray(record['positions']);z=np.asarray(record['numbers']);ids=np.asarray(record['atom_ids'])
-    def mic(v):return find_mic(v,np.asarray(record['cell']),record['pbc'])[0]
-    c=int(np.where(ids==10000)[0][0]);q=mic(pos-pos[c]);metal=z>8
-    top=pos[:,2]>pos[metal,2].max()-.75;q[:,2]+=pos[c,2]-pos[metal,2].max()
-    heavy=np.where(np.isin(z,[6,7,8]))[0]
-    for i in np.where(z==1)[0]:
-        parentid=int(heavy[np.argmin(np.linalg.norm(mic(pos[heavy]-pos[i]),axis=1))])
-        q[i]=q[parentid]+mic(pos[i]-pos[parentid])
-    def project(v):return np.array([v[0],.72*v[1]+.58*v[2]])
-    for i in np.where(metal&top)[0]:
-        ax.add_patch(Circle(project(q[i]),.44,facecolor=ELEMENT[int(z[i])],edgecolor='#59616D',lw=.35,zorder=1))
-    ads=np.where(~metal)[0]
-    for i in ads:
-        for j in ads:
-            if i>=j:continue
-            if np.linalg.norm(mic(pos[j]-pos[i]))<(1.23 if 1 in (z[i],z[j]) else 1.75):
-                x,y=project(q[i]),project(q[i]+mic(pos[j]-pos[i]));ax.plot([x[0],y[0]],[x[1],y[1]],color=INK,lw=.9,zorder=3)
-    for i in sorted(ads,key=lambda k:z[k],reverse=True):
-        p=project(q[i]);ax.add_patch(Circle(p,.16 if z[i]==1 else .28,facecolor=ELEMENT[int(z[i])],edgecolor=INK,lw=.4,zorder=4))
-        if z[i]!=1:ax.text(p[0]+(-.43 if z[i]==6 else .32),p[1]+.32,{6:'C',7:'N',8:'O'}[int(z[i])],fontsize=5.8,zorder=7,
-            bbox=dict(facecolor='white',edgecolor='none',pad=.1))
-    for label,identity in site_ids.items():
-        i=int(np.where(ids==identity)[0][0]);p=project(q[i]);symbol={28:'Ni',30:'Zn',29:'Cu',46:'Pd'}[int(z[i])]
-        ax.add_patch(Circle(p,.53,fill=False,edgecolor=INK,lw=.8,zorder=5))
-        ax.annotate(label+': '+symbol,p,xytext=(0,-8),textcoords='offset points',ha='center',va='top',fontsize=5.8,zorder=7,
-            bbox=dict(facecolor='white',edgecolor='none',pad=.15,alpha=.9))
-    extent=max(np.linalg.norm(record['cell'][0]),np.linalg.norm(record['cell'][1]))/2+.5
-    ax.set(xlim=(-extent,extent),ylim=(-extent*.82,extent*.98),aspect='equal');ax.axis('off');ax.set_title(title,fontsize=6.6,pad=2)
-for i,(s,case,state,ids,title) in enumerate([
-    ('Ni3Zn_100','N_exchange','CO_NH2',{'C21':21,'N69':69,'D15':15},r'Ni$_3$Zn(100): Ni$_C$/Zn$_N$'),
-    ('CuPd_110','C_exchange','CHO_NH2',{'C3':3,'N7':7,'D38':38},r'CuPd(110): Pd$_C$/Cu$_N$')]):
-    sub=parent.inset_axes([i*.51,.16,.49,.81]);structure(sub,raw[s,case,state],ids,title)
-parent.text(.015,.04,'Same composition and coordinates; C/N identity allocation only',transform=parent.transAxes,fontsize=6)
-parent.text(.015,-.025,'Original, C-site, N-site and far-site exchanges × two endpoint states',transform=parent.transAxes,fontsize=5.8)
+def note(ax, x, y, title, size=5.6, color=INK):
+    ax.text(x, y, title, ha='center', va='center', fontsize=size, color=color)
 
-# h: the newly hypothesized thermodynamic tradeoff tested by actual DFT.
-ax=fig.add_subplot(gs[2,0]);panel(ax,'h','DFT: two state contrasts')
-for r in D['DFT_tradeoffs']:
-    color=PALETTE[r['surface']]
-    yy=[r['DFT_coads_advantage_eV'],r['DFT_bonded_advantage_eV']]
-    mm=[r['ML_coads_advantage_eV'],r['ML_bonded_advantage_eV']]
-    ax.plot([0,1],yy,color=color,lw=1.2)
-    ax.plot([0,1],mm,color=color,lw=.8,ls='--')
-    for state,marker in enumerate(['o','s']):
-        ax.scatter(state,yy[state],c=color,s=23,marker=marker,zorder=4)
-        ax.scatter(state,mm[state],facecolor='white',edgecolor=color,s=22,marker=marker,lw=.8,zorder=5)
-    ax.text(.04,yy[0]+(.12 if r['surface']=='Ni3Zn_100' else -.22),
-        ('Ni$_3$Zn: ' if r['surface']=='Ni3Zn_100' else 'CuPd: ')+'loss %.3f eV'%r['DFT_tradeoff_eV'],fontsize=5.9,color=INK)
-ax.set(xticks=[0,1],xticklabels=['Coadsorbed','Bonded'],xlim=(-.12,1.15),ylim=(-.12,1.92),
-       ylabel='Preferred allocation advantage (eV)')
-ax.axhline(0,color=INK,lw=.5);clean(ax)
 
-# i: matched score parity, four state contrasts, no inflated n or regression p value.
-parent=fig.add_subplot(gs[2,1]);panel(parent,'i','Matched allocation accuracy');parent.axis('off')
-ax=parent.inset_axes([.02,.40,.97,.60]);ax.plot([-.75,1.85],[-.75,1.85],color=INK,lw=.6)
-for r in D['DFT_allocations']:
-    ax.scatter(r['DFT_score_eV'],r['ML_score_eV'],s=26,c=PALETTE[r['surface']],
-        marker='o' if r['stage']=='coads' else 's',edgecolor='white',linewidth=.3,zorder=5)
-    label=('Ni ' if r['surface']=='Ni3Zn_100' else 'Cu ')+('co' if r['stage']=='coads' else 'bd')
-    ax.annotate(label,(r['DFT_score_eV'],r['ML_score_eV']),xytext=(5,6),
-        textcoords='offset points',fontsize=5.5)
-ax.set(xlim=(-.78,1.92),ylim=(-.78,1.92),aspect='equal',xlabel=r'DFT $S$ (eV)',ylabel=r'Frozen Eq $S$ (eV)');clean(ax)
-parent.text(0,.14,'Allocation MAE: %.1f meV (n=4)'%(1000*D['metrics']['DFT_allocation_MAE_eV']),transform=parent.transAxes,fontsize=5.9)
-parent.text(0,.07,'Endpoint-response MAE: 23.0 meV (n=6)',transform=parent.transAxes,fontsize=5.4)
-parent.text(0,0,'Two alloys, shared original endpoints',transform=parent.transAxes,fontsize=5.6)
+def slab(ax, x, y, width):
+    # Neutral substrate atoms provide context. Only labelled sites encode identity.
+    for inset, dy, fill in [(1.8, -1.05, '#EDF2F2'), (0, 0, SURFACE_FILL)]:
+        for xx in np.arange(x+inset, x+width+.1, 3.6):
+            ax.add_patch(plt.Circle((xx, y+dy), 1.87, facecolor=fill,
+                                    edgecolor='white', lw=.45, zorder=1))
 
-# j: decomposition explains stabilization versus destabilization, all local controls.
-ax=fig.add_subplot(gs[2,2]);panel(ax,'j','Origin of endpoint shifts')
-diff={(r['surface'],r['case']):r for r in D['DFT_previous']['endpoint_differences']}
-labels=[]
-for i,(s,case) in enumerate([('Ni3Zn_100','C_exchange'),('Ni3Zn_100','N_exchange'),('CuPd_110','C_exchange'),('CuPd_110','N_exchange')]):
-    r=diff[s,case];color=PALETTE[s]
-    for stage,dy,marker in [('coads',-.13,'o'),('bonded',.13,'s')]:
-        x=r['DFT_'+stage+'_shift_eV'];xp=r['ML_'+stage+'_shift_eV']
-        ax.plot([0,x],[i+dy,i+dy],color=color,lw=.6)
-        ax.scatter(x,i+dy,c=color,marker=marker,s=19,zorder=4)
-        ax.scatter(xp,i+dy+.055,facecolor='white',edgecolor=color,marker=marker,s=18,lw=.8,zorder=5)
-    labels.append(('Ni ' if s=='Ni3Zn_100' else 'Cu ')+case[0])
-ax.axvline(0,color=INK,lw=.5);ax.set(yticks=range(4),yticklabels=labels,ylim=(3.65,-.65),xlim=(-.3,2.8),
-    xlabel=r'$E^{swap}-E^{original}$ (eV)')
-ax.text(.02,.035,'Fixed-geometry responses, not barriers',transform=ax.transAxes,fontsize=5.6);clean(ax)
 
-# k: essential validity boundary: the interventions are deliberately unrelaxed.
-ax=fig.add_subplot(gs[2,3]);panel(ax,'k','Relaxation boundary')
-for key,label,color,ls in [('original_DFT','Original DFT',INK,'-'),('ML_swapped','Allocated ML',BLUE,'-')]:
-    values=np.sort(D['force_distributions'][key]);y=np.arange(1,len(values)+1)/len(values)
-    ax.plot(values,y,color=color,ls=ls,label=label)
-ax.axvline(.03,color=INK,lw=.6,ls=(0,(3,2)))
-ax.text(.032,.77,'0.03',fontsize=5.5)
-ax.set(xscale='log',xlim=(.02,12),ylim=(0,1.03),xlabel=r'Max. free-atom force (eV Å$^{-1}$)',ylabel='Cumulative fraction')
-ax.set_xticks([.03,.1,1,10],labels=['0.03','0.1','1','10']);ax.minorticks_off()
-ax.legend(frameon=False,loc='upper left',fontsize=5.7,handlelength=1.3)
-ax.text(.03,.04,'ML median: 2.43 eV Å$^{-1}$\nUnrelaxed interventions',transform=ax.transAxes,fontsize=5.6,linespacing=1.35);clean(ax)
+def swap_schematic(ax):
+    for start, title, fragment in [(1, 'C-site swap', 'C'), (22, 'N-site swap', 'N'),
+                                    (43, 'Remote control', None)]:
+        note(ax, start+9, 23, title)
+        slab(ax, start+1, 10, 16)
+        left = start + (8 if fragment is None else 4)
+        right = start + 16
+        x_ads = start+1 if fragment is None else left
+        bond(ax, (x_ads, 10), (x_ads, 16))
+        if fragment:
+            atom(ax, x_ads, 17, fragment)
+        else:
+            ax.plot(x_ads, 17, 'o', color='white', mec=INK, ms=4, mew=.55, zorder=4)
+        for x, metal in [(left, 'A'), (right, 'B')]:
+            atom(ax, x, 10, metal, 2.15)
+        motion(ax, (left+1, 13), (right-1, 13), True, -.45)
+    note(ax, 32, 3, 'Exchange metal identities at fixed composition and coordinates')
 
-handles=[Line2D([],[],color=BLUE,label='CO route / Ni$_3$Zn'),
-    Line2D([],[],color=ORANGE,label='CHO route / CuPd'),
-    Line2D([],[],marker='o',color=INK,ls='none',ms=4,label='DFT (filled)'),
-    Line2D([],[],marker='o',color=INK,mfc='white',ls='none',ms=4,label='Frozen Eq (open)'),
-    Line2D([],[],marker='o',color=INK,ls='none',ms=4,label='Coadsorbate (h–j)'),
-    Line2D([],[],marker='s',color=INK,ls='none',ms=4,label='Bonded endpoint (h–j)')]
-fig.legend(handles=handles,loc='lower center',bbox_to_anchor=(.53,.006),ncol=3,
-    frameon=False,fontsize=6,handletextpad=.4,columnspacing=1.3,labelspacing=.65)
-base=OUT/'ML_DFT_mechanism_composite'
-for ext,opts in [('pdf',{}),('svg',{}),('png',{'dpi':600})]:fig.savefig(str(base)+'.'+ext,facecolor='white',**opts)
-plt.close(fig)
-meta=dict(size_mm=[183,170],panels=11,font='Arial',body_pt=6.5,min_pt=5.4,
-    bold='panel letters only',new_training=False,new_DFT=False,
-    source_sha256=hashlib.sha256((ROOT/'mechanism_figure_source.json').read_bytes()).hexdigest(),
-    claims='fixed-geometry metal allocation and state-dependent endpoint stabilization; not equilibrium or barrier',files={})
-for ext in ['pdf','svg','png']:
-    p=Path(str(base)+'.'+ext);meta['files'][ext]=dict(path=str(p),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
-(OUT/'FIGURE_METADATA.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
-print(json.dumps(meta,indent=2))
+
+def allocation_schematic(ax):
+    for x, bonded in [(16, False), (49, True)]:
+        note(ax, x, 23, r'HCONH$_2$*' if bonded else r'CHO* + NH$_2$*')
+        slab(ax, x-10.8, 9, 21.6)
+        for sign, element in [(-1, 'C'), (1, 'N')]:
+            mx = x+7*sign
+            xx = x+(3.7 if bonded else 7)*sign
+            bond(ax, (xx, 16), (mx, 9))
+            atom(ax, xx, 16, element)
+            atom(ax, mx, 9, 'Ni' if (sign < 0) != bonded else 'Al', 2.2)
+        if bonded:
+            bond(ax, (x-3.7, 16), (x+3.7, 16))
+    note(ax, 32, 3, r'AlNi$_3$(110) · CHO route · preferred site assignment reverses')
+
+
+def contact_schematic(ax):
+    note(ax, 15, 23, 'Side view · N lift')
+    note(ax, 48, 23, 'Top view · lateral controls')
+    slab(ax, 2, 8, 23)
+    c, n, raised = (6, 14), (19, 11.5), (19, 16.5)
+    for dest, ghost in [(n, False), (raised, True)]:
+        bond(ax, c, dest, ghost)
+        atom(ax, *dest, 'N', ghost=ghost)
+    atom(ax, *c, 'C')
+    motion(ax, (23, 12), (23, 17))
+    note(ax, 26, 19.5, '+0.30 Å', 5.1, TEAL)
+    c = np.array([38, 13])
+    for angle in [-23, 0, 23]:
+        t = np.deg2rad(angle)
+        pos = c+15*np.array([np.cos(t), np.sin(t)])
+        bond(ax, c, pos, bool(angle))
+        atom(ax, *pos, 'N', ghost=bool(angle))
+        if angle:
+            note(ax, pos[0]+3.7, pos[1], '+' if angle>0 else '−', 6)
+    atom(ax, *c, 'C')
+    note(ax, 32, 2, r'Fixed C–N length · rigid NH$_2$ fragment')
+
+
+def orientation_schematic(ax):
+    note(ax, 18, 23, r'NH$_2$ rotation about N')
+    note(ax, 49, 23, 'C–N approach')
+    n = np.array([14, 13])
+    for rotation in [-30, 30, 0]:
+        for theta in [-52, 52]:
+            t = np.deg2rad(theta+rotation)
+            pos = n+8*np.array([np.cos(t), np.sin(t)])
+            bond(ax, n, pos, bool(rotation))
+            atom(ax, *pos, 'H', 1.25, bool(rotation))
+    atom(ax, *n, 'N')
+    motion(ax, (11, 7.5), (11, 18.5), True, -.5)
+    note(ax, 5.5, 13, '±30°', 5.2, TEAL)
+    for start, end in [((36, 15), (41, 13)), ((54, 13), (58, 16)),
+                       ((54, 13), (58, 10))]:
+        bond(ax, start, end)
+    for x, y, name in [(36, 15, 'O'), (41, 13, 'C'), (54, 13, 'N'),
+                       (58, 16, 'H'), (58, 10, 'H')]:
+        atom(ax, x, y, name, 1.25 if name=='H' else 1.7)
+    motion(ax, (53, 7.5), (45, 7.5))
+    note(ax, 49, 5.4, '0.30 Å', 5, TEAL)
+    note(ax, 32, 1.3, '3 orientations × 2 distances = 6 geometries per DFT test')
+
+
+def label(fig,x,y,value,size=7,**kw):return fig.text(x/W,y/H,value,fontsize=size,color='black',**kw)
+def new_axis(fig,x,y,w,h):return fig.add_axes([x/W,y/H,w/W,h/H])
+def style(ax):
+    ax.spines[['top','right']].set_visible(False)
+    ax.tick_params(length=2,width=.5,pad=1.6)
+    ax.set_axisbelow(True)
+    ax.grid(False)
+def panel_title(fig,letter,x,y,title):
+    label(fig,x,y,letter,8,fontweight='bold',ha='left',va='bottom')
+    label(fig,x+3.8,y,title,5.5,ha='left',va='bottom')
+def swarm(ax, rows, key):
+    """Pack diamonds vertically at their measured x values on either scale."""
+    out = []
+    limits = ax.get_xlim()
+    scale = np.log10 if ax.get_xscale() == 'log' else np.asarray
+    marker_size = 3.15 if key == 'effect_eV' else 3.8
+    spacing = np.diff(scale(limits)).item() * .050 * marker_size / 3.8
+    ax.set_yticks([0, 1], ['CHO', 'CO'])
+    ax.set_ylim(-.65, 1.75)
+    for state, baseline in [('CO_NH2', 1), ('CHO_NH2', 0)]:
+        route = sorted((r for r in rows if r['state'] == state), key=lambda r: r[key])
+        ax.hlines(baseline, route[0][key], route[-1][key], color='#B7D9D3', lw=.7)
+        last_x = {}
+        for r in route:
+            x = scale(r[key])
+            lane = 0
+            while x - last_x.get(lane, -np.inf) < spacing:
+                lane = -lane if lane > 0 else 1-lane
+            last_x[lane] = x
+            y = baseline + lane*.17 * marker_size / 3.8
+            ax.plot(r[key], y, 'D', ms=marker_size, mfc=TEAL, mec='white', mew=.4, zorder=3)
+            out.append((r, y))
+    return out
+
+
+def pairs(ax, rows, key_ml, key_dft, labels, limits, ticks, unitlabel, df_labels=False):
+    # Separate the two series by a small vertical offset even when values agree.
+    offset = .11 if len(rows) > 4 else .075
+    for i, r in enumerate(rows):
+        y = len(rows)-1-i
+        dft = r[key_dft]
+        ax.barh(y-offset, dft, height=2*offset, color=PLUM, zorder=2)
+        ax.plot(dft, y-offset, '|', ms=2.7, color=PLUM, mew=.7, zorder=3)
+        ax.plot(r[key_ml], y+offset, 'D', ms=3.6, mfc=TEAL, mec='white', mew=.4, zorder=4)
+        if df_labels:
+            value = 0. if abs(dft) < .0005 else dft
+            label_x = min(dft, r[key_ml]) if value < 0 else max(dft, r[key_ml])
+            ax.annotate(f'{value:.3f}', (label_x, y-offset),
+                        xytext=(-3 if value < 0 else 3, 0), textcoords='offset points',
+                        ha='right' if value < 0 else 'left', va='center', fontsize=5.5)
+    ax.axvline(0, color='#75818A', lw=.55, zorder=1)
+    ax.set_yticks(range(len(rows)), labels[::-1])
+    ax.set_ylim(-.55, len(rows)-.4)
+    ax.set_xlim(*limits)
+    ax.set_xticks(ticks)
+    ax.set_xlabel(unitlabel, labelpad=2)
+    style(ax)
+
+
+def build():
+    sources=[ANALYSIS/'DFT_ANALYSIS.json',ROOT/'SUMMARY_SOURCE_DATA.json',ANALYSIS/'HYPOTHESIS_REGISTRY.json',
+             ROOT/'CONTACT_PROTOCOL.json',ROOT/'FROZEN_ML_PREDICTIONS.json']
+    hashes={p.name:sha(p) for p in sources}
+    a=read(sources[0]);prior=read(sources[1]);reg=read(sources[2])
+    assert reg['counts']['representative_fixed_geometry_DFT_supported_families']==3
+    assert reg['counts']['partially_supported_families']==1
+    assert len(a['audits'])==19 and all(r['status']=='CONVERGED_AUDITED' for r in a['audits'])
+    segments=[]
+    for r in prior['allocation']['segments']:
+        v=r['absolute_remote_score_median_eV']
+        if v is not None:
+            assert v>0
+            segments.append(dict(r,ratio=r['absolute_local_score_median_eV']/v))
+    assert len(segments)==25 and sum(r['ratio']>1 for r in segments)==24
+    endpoints=[dict(r,loss=r['coads_stabilization_tradeoff_eV']) for r in prior['allocation']['endpoint_pairs']]
+    assert len(endpoints)==13 and sum(r['loss']>0 for r in endpoints)==12
+    contacts=prior['contact']['primary']['surface_routes'];assert len(contacts)==26
+    assert sum(r['median_eV']>.05 for r in contacts)==24
+    orientation=[]
+    for r in prior['orientation_geometry']:
+        ee={(v['approach_A'],v['angle_deg']):v['energy_eV'] for v in r['rows']}
+        effect=(ee[.3,30]-ee[0,30])-(ee[.3,-30]-ee[0,-30])
+        orientation.append(dict(surface=r['surface'],state=r['state'],frame_id=r['frame_id'],effect_eV=effect))
+    assert len(orientation)==31
+    plt.rcParams.update({'font.family':'Arial','font.size':6.5,'font.weight':'normal',
+        'axes.labelsize':6.2,'axes.linewidth':.5,'axes.titleweight':'normal','xtick.labelsize':5.8,
+        'ytick.labelsize':5.8,'text.color':'black','axes.labelcolor':'black','xtick.color':'black','ytick.color':'black',
+        'savefig.facecolor':'white','svg.fonttype':'none','pdf.fonttype':42,'mathtext.fontset':'custom',
+        'mathtext.rm':'Arial','mathtext.it':'Arial:italic','mathtext.bf':'Arial:bold'})
+    fig=plt.figure(figsize=(W/25.4,H/25.4))
+    schematics=[swap_schematic,allocation_schematic,contact_schematic,orientation_schematic]
+    titles=[['Metal identity at C and N sites','Local swaps dominate (24/25)','C-site dominance, one N exception'],
+            ['State-dependent metal allocation','Preference loss in 12/13 pairs','Preference loss on all four surfaces'],
+            ['Selective N-contact weakening','24/26 groups exceed 0.05 eV','Both tests exceed 0.05 eV'],
+            [r'NH$_2$ orientation and C–N approach','Surface-dependent effects','Negative, positive and near-zero']]
+    mid=[];right=[]
+    for row in range(4):
+        x = 3 + (row % 2)*92
+        base = 90 - (row // 2)*78
+        letters = 'abcdefghijkl'[row*3:row*3+3]
+        panel_title(fig, letters[0], x, base+61, titles[row][0])
+        ls = new_axis(fig, x, base+27, 85, 33)
+        ls.set(xlim=(0,64), ylim=(0,26), aspect='equal')
+        ls.axis('off')
+        schematics[row](ls)
+        panel_title(fig, letters[1], x, base+23.5, titles[row][1])
+        panel_title(fig, letters[2], x+42, base+23.5, titles[row][2])
+        mm = new_axis(fig, x+10, base, 27, 21)
+        style(mm)
+        mid.append(mm)
+        right.append(new_axis(fig, x+59, base, 26, 21))
+    # Pack nearby values vertically in log space while keeping each exact ratio.
+    ax=mid[0]
+    ax.set_xscale('log')
+    ax.set_xlim(.55,1400)
+    ax.set_ylim(-.62,1.75)
+    ax.set_xticks([1,10,100,1000],['1','10','100','1,000'])
+    ax.minorticks_off()
+    ax.axvline(1,color='#586970',ls='--',lw=.65)
+    positions=swarm(ax,segments,'ratio')
+    r,y=next((r,y) for r,y in positions if r['ratio']<1)
+    ax.annotate(r'GaMo$_3$(100)',(r['ratio'],y),xytext=(5,-12),
+                textcoords='offset points',fontsize=5.2,
+                arrowprops=dict(arrowstyle='-',lw=.45,color=INK))
+    ax.set_xlabel('Local / remote response',labelpad=2)
+    ax.text(.99,.99,'1,335 frames\n9 surfaces',transform=ax.transAxes,
+            ha='right',va='top',fontsize=5.4)
+    # c: direct end-point contrast; label every perturbation, including remote tests.
+    rs=[];labs=[]
+    for surface in ORDER:
+        for case,short in [('C_exchange','C'),('N_exchange','N'),('far_exchange','Far')]:
+            r=next((v for v in a['all_responses'] if v['surface']==surface and v['case']==case),None)
+            if r:rs.append(r);labs.append(short)
+    ax=right[0]
+    pairs(ax,rs,'ML_response_eV','DFT_response_eV',labs,(-2.7,1.08),[-2,-1,0,1],
+          'Energy shift (eV)')
+    for i,r in enumerate(rs):
+        y=len(rs)-1-i
+        if i and r['surface']!=rs[i-1]['surface']:
+            ax.axhline(y+.5,color='#DCE4E4',lw=.45,zorder=0)
+        if r['surface']=='CoGa3_101' and r['case']=='N_exchange':
+            ax.text(-.28,y,'Opposite signs',ha='right',va='center',
+                    fontsize=4.9,color=INK)
+    for surface in ORDER:
+        positions = [len(rs)-1-i for i,r in enumerate(rs) if r['surface']==surface]
+        if not positions:
+            continue
+        low, high = min(positions)-.32, max(positions)+.32
+        coords = ax.get_yaxis_transform()
+        ax.plot([-.27,-.32,-.32,-.27],[low,low,high,high],
+                transform=coords,clip_on=False,color=LIGHT,lw=.65)
+        ax.text(-.35,(low+high)/2,SURFACE[surface],transform=coords,
+                ha='right',va='center',fontsize=5.2)
+        # e: plot the physical loss directly; retain the single negative pair.
+    ax=mid[1];ax.axvline(0,color='black',ls='--',lw=.6);ax.set_xlim(-.25,4.05);pp=swarm(ax,endpoints,'loss');ax.set_xticks([0,1,2,3,4])
+    ax.set_xlabel('Preference loss (eV)',labelpad=2)
+    r,y=next((r,y) for r,y in pp if r['loss']<0)
+    ax.annotate('CuPd, CO: -0.016 eV',(r['loss'],y),xytext=(.6,1.62),fontsize=5.5,
+        arrowprops=dict(arrowstyle='-',lw=.4),ha='left')
+    ax.text(.98,.03,'13 endpoint pairs',transform=ax.transAxes,ha='right',fontsize=5.4)
+    # f: DFT reproduces preference losses; the physical reversal is made explicit in d.
+    tr=[next(r for r in a['all_tradeoffs'] if r['surface']==s) for s in ORDER]
+    pairs(right[1],tr,'ML_tradeoff_eV','DFT_tradeoff_eV',[SURFACE[s] for s in ORDER],(-.08,3.16),[0,1,2],
+          'Preference loss (eV)',True)
+
+    # h: all 26 valid surface-route summaries, no NA-as-zero or correlated frames.
+    ax=mid[2];ax.axvspan(.05,.51,color=PALE,zorder=0);ax.axvline(.05,color='black',ls='--',lw=.6)
+    ax.set_xlim(-.055,.51);pp=swarm(ax,contacts,'median_eV');ax.set_xticks([0,.2,.4]);ax.set_xlabel('N-contact penalty (eV)',labelpad=2)
+    for state,tx,ty in [('CHO_NH2',.095,-.54),('CO_NH2',.11,1.66)]:
+        r,y=next((r,y) for r,y in pp if r['surface']=='AlCo_111' and r['state']==state)
+        ax.annotate('AlCo: '+f"{r['median_eV']:+.4f}",(r['median_eV'],y),xytext=(tx,ty),fontsize=5.4,
+            arrowprops=dict(arrowstyle='-',lw=.4),ha='left')
+    # i: the two locked tests, with the true 0.05 eV threshold labelled.
+    cc=[dict(r,ML=r['ML']['penalty_eV'],DFT=r['DFT']['penalty_eV']) for r in a['contact_bundles']]
+    pairs(right[2],cc,'ML','DFT',[SURFACE[r['surface']]+'\n'+('CO route' if r['state']=='CO_NH2' else 'CHO route') for r in cc],
+        (0,.49),[0,.2,.4],'N-contact penalty (eV)',True)
+    right[2].axvline(.05,color='black',ls='--',lw=.6)
+    right[2].text(.055,.53,'0.05 eV\ncriterion',fontsize=5.3,va='center')
+    # k: all 31 endpoints; positive / negative have an explicit energy interpretation.
+    ax=mid[3];ax.axvspan(-.03,.03,color=PALE,zorder=0);ax.axvline(0,color='black',lw=.5)
+    ax.set_xlim(-.25,.25);pp=swarm(ax,orientation,'effect_eV');ax.set_xticks([-.2,0,.2]);ax.set_xlabel(r'Approach cost (eV)',labelpad=2)
+    selected=[(r['surface'],r['state']) for r in a['orientation_bundles']]
+    for r,y in pp:
+        if (r['surface'],r['state']) not in selected:continue
+        ax.plot(r['effect_eV'],y,'D',ms=4.2,mfc=TEAL,mec='black',mew=.65,zorder=4)
+        tx,ty={'AlCo_111':(-.22,-.55),'AuGa2_111':(.055,-.55),'AlNi3_110':(.04,1.64)}[r['surface']]
+        ax.annotate(SURFACE[r['surface']],(r['effect_eV'],y),xytext=(tx,ty),fontsize=5.3,
+            arrowprops=dict(arrowstyle='-',lw=.4),ha='left')
+    # l: sign-contrasting DFT tests; the null band is descriptive, not a confidence interval.
+    oo=[dict(r,ML=r['ML']['D_eV'],DFT=r['DFT']['D_eV']) for r in a['orientation_bundles']]
+    pairs(right[3],oo,'ML','DFT',[SURFACE[r['surface']] for r in oo],(-.43,.25),[-.2,0,.1],
+        r'Approach cost (eV)',True)
+    right[3].axvspan(-.03,.03,color=PALE,zorder=0)
+    handles=[Line2D([],[],color=TEAL,marker='D',lw=0,ms=3.8,label='ML'),
+             Line2D([],[],color=PLUM,lw=2.8,label='Matched DFT')]
+    right[3].set_ylim(-1.2, 2.6)
+    right[3].legend(handles=handles, loc='lower left', ncol=1,
+                    frameon=False,
+                    fontsize=5.3, handlelength=1.15, handletextpad=.4,
+                    labelspacing=.3, borderpad=.3, borderaxespad=.35)
+    fig.canvas.draw()
+    for artist in fig.findobj(match=matplotlib.text.Text):
+        artist.set_fontsize(11.04 if artist.get_text() in list("abcdefghijkl") else 7.5)
+    OUT.mkdir(exist_ok=True);fig.canvas.draw();renderer=fig.canvas.get_renderer()
+    texts=[t for t in fig.findobj(match=lambda x:isinstance(x,matplotlib.text.Text)) if t.get_visible() and t.get_text()]
+    overflow=[]
+    for t in texts:
+        b=t.get_window_extent(renderer)
+        if b.x0<0 or b.y0<0 or b.x1>fig.bbox.width or b.y1>fig.bbox.height:overflow.append(t.get_text())
+    assert not overflow,overflow
+    assert all(t.get_fontweight() not in ['bold',700] or t.get_text() in list('abcdefghijkl') for t in texts)
+    for ext in ['png','svg','pdf']:fig.savefig(OUT/('MECHANISTIC_EVIDENCE.'+ext),dpi=600)
+    plt.close(fig)
+    assert hashes=={p.name:sha(p) for p in sources},'Source data changed during plotting'
+    paneldata=dict(b=segments,c=rs,e=endpoints,f=tr,h=contacts,i=cc,k=orientation,l=oo)
+    save(OUT/'PANEL_SOURCE_DATA.json',dict(source_sha256=hashes,panels=paneldata,
+        graphical_notes=dict(schematics='Flat protocol schematics, not optimized geometries. Panel d illustrates the observed preferred assignments of the AlNi3 CHO example.',
+        jitter='Deterministic display offsets only; each value shown without fitting.',
+        ratios='Per successful calculation segment: median |local allocation energy difference| divided by median |remote allocation energy difference|.',
+        force_threshold='No force threshold, source filtering, model result or DFT result changed.',
+        uncertainty='No error bars: individual matched contrasts, no independent replicates; pale orientation band is descriptive +/-0.03 eV.',
+        interpretation='3 families supported in selected fixed-geometry tests; H1 partial with opposite-sign CoGa3 N response. No barrier or activity claims.')))
+    save(OUT/'LAYOUT_QA.json',dict(width_mm=W,height_mm=H,text_sizes_pt=[7.5],panel_labels_pt=11.04,
+        all_text_black=False,only_panel_labels_bold=True,source_numbers_unchanged=True,canvas_overflow=[],
+        source_hashes_unchanged=True,panel_colors=dict(ML=TEAL,DFT=PLUM),
+        Nature_guides=['https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/',
+            'https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/']))
+    guide='See the figure README for panel descriptions and source data.'
+    (OUT/'READING_GUIDE_ZH.txt').write_text(guide,encoding='utf-8')
+    caption='''Model interventions reveal testable endpoint-stability hypotheses.
+(a-c) Metal-identity perturbations compare local C-site, N-site and remote exchanges at fixed composition and coordinates. (b) Each point represents a successful calculation-segment median ratio of local to remote allocation-energy response; 24 of 25 segments exceed unity (1,335 frames, nine surfaces). These segments are clustered observations, not independent catalyst replicates. (c) Matched ML and DFT endpoint double differences for four representatives, including remote controls only where computed. The CoGa3 N-site response has opposite ML/DFT signs, qualifying this hypothesis as partially supported.
+(d-f) State dependence of local metal allocation. (d) AlNi3 CHO-route example of the lower-energy assignments from fixed-geometry DFT: Ni at C/Al at N in the coadsorbed state, reversing in the bonded state. This is an allocation comparison, not a simulated migration path. (e) Loss of the original coadsorption-preferred allocation advantage in 13 endpoint pairs; 12 are positive, retaining the CuPd CO exception. (f) ML/DFT preference-loss contrasts for four representatives; labels are DFT values.
+(g-i) Selective N-contact weakening relative to matched lateral-motion controls. (g) The NH2 fragment is rigidly rotated while retaining C-N distance and fixed C/O/substrate coordinates. (h) Hierarchical median penalties from 498 eligible frames across 17 surfaces; 24 of 26 surface-route groups exceed the predeclared 0.05 eV threshold. (i) Both prospectively selected DFT penalties pass this criterion.
+(j-l) Surface-dependent coupling between NH2 azimuth and C-N approach. (j) Three azimuths and two C-N distances define each six-point bundle. (k) All 31 final endpoint contrasts, with the three DFT-selected representatives outlined. Negative values indicate lower approach cost at +30 degrees; positive values indicate lower cost at -30 degrees. (l) Matched negative, positive and near-zero DFT responses. Pale shading denotes a descriptive +/-0.03 eV band, not numerical uncertainty.
+Teal diamonds show ML predictions. Plum bars extend from zero to the matched DFT single-point result. Point displacement in population panels is for display only; no fitted trends or replicate error bars are shown. Schematics are not relaxed structures. H1/H2 share energy calculations. Results support three hypothesis families in selected fixed-geometry tests and partially support one; they do not establish reaction barriers or catalytic activity. Single-endpoint energy errors can reach 2.05 eV despite cancellation in endpoint differences.
+'''
+    (OUT/'FIGURE_CAPTION_EN.txt').write_text(caption,encoding='utf-8')
+    print(json.dumps(dict(output=str(OUT),panels=12,ML_segments=25,endpoint_pairs=13,contact_groups=26,orientation_endpoints=31,
+        sources_unchanged=True),ensure_ascii=False))
+
+if __name__=='__main__':build()

@@ -1,0 +1,116 @@
+{
+  "counts": {
+    "updated_at": "2026-10-10T06:57:10.880147+00:00",
+    "hypothesis_families_tested": 4,
+    "ML_supported_families": 4,
+    "representative_fixed_geometry_DFT_supported_families": 3,
+    "partially_supported_families": 1,
+    "core_trends_supported_families": 4,
+    "mixed_or_failed_families": 0,
+    "pending_DFT_families": 0,
+    "established_kinetic_or_electronic_mechanisms": 0,
+    "completed_DFT_job_runs": 53,
+    "new_DFT_job_runs": 19,
+    "count_unit": "hypothesis family; not frame, panel, independent mechanism or statistical validation rate",
+    "dependency": "H1/H2 share 28 job runs; H3 includes an original shared with H1/H2. Job totals count campaign runs, not necessarily unique structures."
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "[omitted source metadata]",
+      "ML_status": "SUPPORTED_DESCRIPTIVE",
+      "DFT_status": "PARTIAL_SUPPORT_WITH_COUNTEREXAMPLE",
+      "ML_evidence": "[omitted source metadata]",
+      "DFT_evidence": "[omitted source metadata]",
+      "decision_type": "retrospective descriptive evidence, not a preregistered population test",
+      "falsifier": "[omitted source metadata]",
+      "source_ids": [
+        "ML:allocation_scan",
+        "DFT:element_exchange_16",
+        "DFT:CoGa3_101__CO_NH2__original",
+        "DFT:CoGa3_101__CO_NH2__C_exchange",
+        "DFT:CoGa3_101__CO_NH2__N_exchange",
+        "DFT:CoGa3_101__CONH2__original",
+        "DFT:CoGa3_101__CONH2__C_exchange",
+        "DFT:CoGa3_101__CONH2__N_exchange",
+        "DFT:AlNi3_110__CHO_NH2__original",
+        "DFT:AlNi3_110__CHO_NH2__C_exchange",
+        "DFT:AlNi3_110__CHO_NH2__N_exchange",
+        "DFT:AlNi3_110__HCONH2__original",
+        "DFT:AlNi3_110__HCONH2__C_exchange",
+        "DFT:AlNi3_110__HCONH2__N_exchange"
+      ],
+      "shared_DFT_with": [
+        "H2"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "[omitted source metadata]",
+      "ML_status": "SUPPORTED_DESCRIPTIVE",
+      "DFT_status": "REPRESENTATIVE_FIXED_GEOMETRY_SUPPORTED",
+      "ML_evidence": "[omitted source metadata]",
+      "DFT_evidence": "[omitted source metadata]",
+      "decision_type": "retrospective descriptive evidence; fixed paired metal identities",
+      "falsifier": "[omitted source metadata]",
+      "source_ids": [
+        "ML:endpoint_allocation",
+        "DFT:element_exchange_16",
+        "DFT:CoGa3_101__CO_NH2__original",
+        "DFT:CoGa3_101__CO_NH2__C_exchange",
+        "DFT:CoGa3_101__CO_NH2__N_exchange",
+        "DFT:CoGa3_101__CONH2__original",
+        "DFT:CoGa3_101__CONH2__C_exchange",
+        "DFT:CoGa3_101__CONH2__N_exchange",
+        "DFT:AlNi3_110__CHO_NH2__original",
+        "DFT:AlNi3_110__CHO_NH2__C_exchange",
+        "DFT:AlNi3_110__CHO_NH2__N_exchange",
+        "DFT:AlNi3_110__HCONH2__original",
+        "DFT:AlNi3_110__HCONH2__C_exchange",
+        "DFT:AlNi3_110__HCONH2__N_exchange"
+      ],
+      "shared_DFT_with": [
+        "H1"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "[omitted source metadata]",
+      "ML_status": "SUPPORTED_PREDECLARED_RULE",
+      "DFT_status": "REPRESENTATIVE_FIXED_GEOMETRY_SUPPORTED",
+      "ML_evidence": "[omitted source metadata]",
+      "DFT_evidence": "[omitted source metadata]",
+      "decision_type": "geometric guards and 70% support rule locked before inference",
+      "falsifier": "[omitted source metadata]",
+      "source_ids": [
+        "ML:contact_release_664",
+        "DFT:AlNi3_110__CHO_NH2__original",
+        "DFT:Ni3Zn_100__CO_NH2__original",
+        "DFT:Ni3Zn_100__CO_NH2__h030_lift",
+        "DFT:Ni3Zn_100__CO_NH2__h030_yaw_plus",
+        "DFT:Ni3Zn_100__CO_NH2__h030_yaw_minus",
+        "DFT:AlNi3_110__CHO_NH2__h030_lift",
+        "DFT:AlNi3_110__CHO_NH2__h030_yaw_plus",
+        "DFT:AlNi3_110__CHO_NH2__h030_yaw_minus"
+      ],
+      "shared_DFT_with": []
+    },
+    {
+      "id": "H4",
+      "name": "[omitted source metadata]",
+      "ML_status": "SUPPORTED_EXPLORATORY",
+      "DFT_status": "REPRESENTATIVE_FIXED_GEOMETRY_SUPPORTED",
+      "ML_evidence": "[omitted source metadata]",
+      "DFT_evidence": "[omitted source metadata]",
+      "decision_type": "exploratory selection followed by prospective DFT; adaptive protocol amendment recorded",
+      "falsifier": "[omitted source metadata]",
+      "source_ids": [
+        "ML:orientation_190",
+        "DFT:orientation_18"
+      ],
+      "shared_DFT_with": []
+    }
+  ],
+  "sources": {},
+  "precise_summary": "[omitted source metadata]"
+}

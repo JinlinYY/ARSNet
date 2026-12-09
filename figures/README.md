@@ -1,6 +1,6 @@
 # Paper figures
 
-The PNG, SVG, and PDF versions use the same paper artwork. The SVG and PDF embed the original-resolution raster image. Each figure directory links to the associated data and plotting code.
+The PNG, SVG, and PDF versions use the same paper artwork. Figures 1, 4, 5, and 6 include the current SVG and PDF artwork exported from their figure sources. The SVG and PDF editions of Figures 2 and 3 embed the original-resolution raster image. Each figure directory links to the associated data and plotting code.
 
 | Figure | PNG | SVG | PDF |
 |---|---|---|---|
